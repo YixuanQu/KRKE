@@ -1,0 +1,15 @@
+# NCQ N4: Is any image rendering recorded without an outcome?
+# Expected answer: No.
+# Purpose: Every rendering must say what happened to the image.
+# KG pattern: ImageRendering needs exactly one outcome.
+# Expected result: 0 rows.
+# Test data rows: 0
+# Bad data rows: 1
+
+PREFIX :     <https://example.org/imagery#>
+
+SELECT ?rendering
+WHERE {
+  ?rendering a :ImageRendering .
+  FILTER NOT EXISTS { ?rendering :outcome ?outcome }
+}

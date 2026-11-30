@@ -1,0 +1,19 @@
+# CQ A1: Which source images are omitted in each translation, and how many per translator?
+# Purpose: Count omitted images per translator.
+# KG pattern: ImageRendering -> outcome -> Omitted; ImageRendering -> inTranslation -> Translation -> translator
+# Expected result: One row per translator with the number of omitted images.
+# Test data rows: 1
+
+PREFIX :     <https://example.org/imagery#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?translatorLabel (COUNT(?rendering) AS ?omitted)
+WHERE {
+  ?rendering a :ImageRendering ;
+             :inTranslation ?translation ;
+             :outcome :Omitted .
+  ?translation :translator ?translator .
+  ?translator rdfs:label ?translatorLabel .
+}
+GROUP BY ?translatorLabel
+ORDER BY DESC(?omitted)

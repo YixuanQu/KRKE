@@ -1,0 +1,16 @@
+# NCQ N2: Is any added image given a source realization?
+# Expected answer: No.
+# Purpose: An addition is a target image with no counterpart in the source text.
+# KG pattern: ImageRendering with outcome Added must not have sourceRealization.
+# Expected result: 0 rows.
+# Test data rows: 0
+# Bad data rows: 1
+
+PREFIX :     <https://example.org/imagery#>
+
+SELECT ?rendering
+WHERE {
+  ?rendering a :ImageRendering ;
+             :outcome :Added ;
+             :sourceRealization ?source .
+}

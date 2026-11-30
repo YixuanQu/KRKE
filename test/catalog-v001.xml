@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+  <!-- Lets Protégé resolve the ontology import offline when example-test-data.ttl is opened from this folder. -->
+  <uri name="https://example.org/imagery" uri="../ontology/imagery.ttl"/>
+</catalog>

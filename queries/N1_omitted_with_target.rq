@@ -1,0 +1,16 @@
+# NCQ N1: Is any omitted image given a target realization?
+# Expected answer: No.
+# Purpose: An omission means the image has no counterpart in the translation.
+# KG pattern: ImageRendering with outcome Omitted must not have targetRealization.
+# Expected result: 0 rows.
+# Test data rows: 0
+# Bad data rows: 1
+
+PREFIX :     <https://example.org/imagery#>
+
+SELECT ?rendering
+WHERE {
+  ?rendering a :ImageRendering ;
+             :outcome :Omitted ;
+             :targetRealization ?target .
+}

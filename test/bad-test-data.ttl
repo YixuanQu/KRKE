@@ -1,0 +1,28 @@
+@prefix :     <https://example.org/imagery#> .
+@prefix bad:  <https://example.org/bad/> .
+
+# =====================================================================
+# DELIBERATELY WRONG TEST DATA.
+# Each rendering below breaks exactly one rule, so that the negative
+# competency queries (queries/N*.rq) can be shown to catch it.
+# Not research data.
+# =====================================================================
+
+bad:src a :ImageRealization .
+bad:tgt a :ImageRealization .
+bad:tr  a :Translation .
+
+# Breaks N1: omitted, but has a target realization
+bad:R1 a :ImageRendering ; :inTranslation bad:tr ;
+    :sourceRealization bad:src ; :targetRealization bad:tgt ; :outcome :Omitted .
+
+# Breaks N2: added, but has a source realization
+bad:R2 a :ImageRendering ; :inTranslation bad:tr ;
+    :sourceRealization bad:src ; :outcome :Added .
+
+# Breaks N3: neither source nor target
+bad:R3 a :ImageRendering ; :inTranslation bad:tr ; :outcome :Retained .
+
+# Breaks N4: no outcome
+bad:R4 a :ImageRendering ; :inTranslation bad:tr ;
+    :sourceRealization bad:src ; :targetRealization bad:tgt .

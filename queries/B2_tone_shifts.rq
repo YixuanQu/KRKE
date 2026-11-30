@@ -1,0 +1,22 @@
+# CQ B2: Which tone shifts occur between source and translation?
+# Purpose: List images whose contextual tone differs between source and target realization.
+# KG pattern: ImageRendering -> sourceRealization / targetRealization -> contextualTone (shift is derived, not stored)
+# Expected result: One row per image rendering with a differing tone.
+# Test data rows: 1
+
+PREFIX :     <https://example.org/imagery#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?imageLabel ?fromTone ?toTone
+WHERE {
+  ?rendering a :ImageRendering ;
+             :sourceRealization ?source ;
+             :targetRealization ?target .
+  ?source :realizesImage ?image ;
+          :contextualTone ?fromTone .
+  ?target :contextualTone ?toTone .
+  FILTER(?fromTone != ?toTone)
+  ?image rdfs:label ?imageLabel .
+  FILTER(lang(?imageLabel) = "en")
+}
+ORDER BY ?imageLabel

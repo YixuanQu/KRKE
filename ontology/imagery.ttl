@@ -1,0 +1,291 @@
+@prefix :        <https://example.org/imagery#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix foaf:    <http://xmlns.com/foaf/0.1/> .
+
+# =====================================================================
+# Imagery in Tang poems and their English translations
+# Draft v0.1. Namespace is a placeholder; replace before publishing.
+# Theory sources (see docs/imagery-theory-synthesis.md):
+#   S1 Zhou et al. 2019; S2 Yuan Xingpei; S3 Sun Shaozhen 2015.
+# Schema labels are English. Chinese appears only as language-tagged
+# labels (@zh) and in instance data.
+# =====================================================================
+
+<https://example.org/imagery> a owl:Ontology ;
+    rdfs:label "Imagery in Tang poems and English translations"@en ;
+    rdfs:comment "Models images (意象) as language-neutral concepts, their realizations in a source text and in translations, and what happens to each image in translation."@en ;
+    owl:versionInfo "0.1-draft" ;
+    dcterms:source "S1 Zhou et al. 2019; S2 Yuan Xingpei; S3 Sun Shaozhen 2015" .
+
+# ---------------------------------------------------------------------
+# 1. Core classes: works, texts, lines
+# ---------------------------------------------------------------------
+
+:Poem a owl:Class ;
+    rdfs:label "Poem"@en, "诗"@zh ;
+    rdfs:comment "The poem as a work, independent of language. Its texts (the Chinese source and translations) hang off it."@en .
+
+:Text a owl:Class ;
+    rdfs:label "Text"@en ;
+    rdfs:comment "One expression of a poem: the Chinese source or a translation."@en .
+
+:SourceText a owl:Class ;
+    rdfs:subClassOf :Text ;
+    rdfs:label "Source text"@en, "原文"@zh .
+
+:Translation a owl:Class ;
+    rdfs:subClassOf :Text ;
+    rdfs:label "Translation"@en, "译本"@zh ;
+    rdfs:comment "Plays the role of the 'version' node in S1 (figure 2): one poem, several versions, each with its own author and source."@en .
+
+:Line a owl:Class ;
+    rdfs:label "Line"@en, "诗行"@zh .
+
+:Image a owl:Class ;
+    rdfs:label "Image"@en, "意象"@zh ;
+    rdfs:comment "A language-neutral image concept, e.g. the moon. Meaning in a particular text is recorded on its realizations, not here (S3). Link to Wikidata or WordNet with skos:exactMatch / skos:closeMatch."@en .
+
+# Provenance superclass for everything that is annotated by a person or tool.
+:Annotation a owl:Class ;
+    rdfs:label "Annotation"@en ;
+    rdfs:comment "Anything an annotator creates. Carries provenance (hybrid workflow: manual, LLM-drafted, human-verified)."@en .
+
+:ImageRealization a owl:Class ;
+    rdfs:subClassOf :Annotation ;
+    rdfs:label "Image realization"@en ;
+    rdfs:comment "A concrete expression of an Image in one line of one text (e.g. '明月' in line 1, or 'moonlight' in a translation line)."@en .
+
+:ImageRendering a owl:Class ;
+    rdfs:subClassOf :Annotation ;
+    rdfs:label "Image rendering"@en ;
+    rdfs:comment "What happens to one source image in one translation. Needed as a separate node because an omitted image has no target realization. An added image has no source realization."@en .
+
+:LineRendering a owl:Class ;
+    rdfs:subClassOf :Annotation ;
+    rdfs:label "Line rendering"@en ;
+    rdfs:comment "What happens to line-level features (juxtaposition, emotional turn, parallelism) when a source line or couplet is translated."@en .
+
+# People: reuse foaf:Person for poets, translators, annotators of record.
+foaf:Person rdfs:label "Person"@en .
+
+# ---------------------------------------------------------------------
+# 2. Controlled vocabularies (classes + named individuals)
+# ---------------------------------------------------------------------
+
+# 2.1 Referent category (S2 five types; Person added after S3)
+:ReferentCategory a owl:Class ; rdfs:label "Referent category"@en ;
+    rdfs:comment "Coarse index of what an image refers to. Not a statement about meaning (S3 criticizes classifying images by object)."@en .
+:Natural        a :ReferentCategory ; rdfs:label "natural"@en, "自然界"@zh .
+:Social         a :ReferentCategory ; rdfs:label "social life"@en, "社会生活"@zh .
+:HumanBodyOrMind a :ReferentCategory ; rdfs:label "human body or mind"@en, "人类自身"@zh .
+:Artifact       a :ReferentCategory ; rdfs:label "artifact"@en, "人的创造物"@zh .
+:Imagined       a :ReferentCategory ; rdfs:label "imagined"@en, "人的虚构物"@zh .
+:PersonFigure   a :ReferentCategory ; rdfs:label "person figure"@en, "人物"@zh ;
+    rdfs:comment "Added after S3: persons in the scene (渔翁, 伊人) are images but not objects."@en .
+
+# 2.2 Symbolism (S2: 象征义, conventional vs personal)
+:SymbolismType a owl:Class ; rdfs:label "Symbolism type"@en .
+:NoSymbolism  a :SymbolismType ; rdfs:label "none"@en .
+:ConventionalSymbol a :SymbolismType ; rdfs:label "conventional"@en, "公认象征"@zh .
+:PersonalSymbol a :SymbolismType ; rdfs:label "personal"@en, "个人象征"@zh .
+
+# 2.3 Sensory modality (S3)
+:SensoryModality a owl:Class ; rdfs:label "Sensory modality"@en .
+:Visual       a :SensoryModality ; rdfs:label "visual"@en, "视觉"@zh .
+:Auditory     a :SensoryModality ; rdfs:label "auditory"@en, "听觉"@zh .
+:Olfactory    a :SensoryModality ; rdfs:label "olfactory"@en, "嗅觉"@zh .
+:Tactile      a :SensoryModality ; rdfs:label "tactile"@en, "触觉"@zh .
+:Gustatory    a :SensoryModality ; rdfs:label "gustatory"@en, "味觉"@zh .
+:Synesthetic  a :SensoryModality ; rdfs:label "synesthetic"@en, "通感"@zh .
+:Bodily       a :SensoryModality ; rdfs:label "bodily"@en, "统觉"@zh .
+
+# 2.4 Presentation mode (S2)
+:PresentationMode a owl:Class ; rdfs:label "Presentation mode"@en .
+:Descriptive a :PresentationMode ; rdfs:label "descriptive (static)"@en, "描写性"@zh .
+:Narrative   a :PresentationMode ; rdfs:label "narrative (dynamic)"@en, "叙述性"@zh .
+:Metaphoric  a :PresentationMode ; rdfs:label "metaphoric"@en, "比喻性"@zh .
+:Symbolic    a :PresentationMode ; rdfs:label "symbolic"@en, "象征性"@zh .
+
+# 2.5 Tone (PROVISIONAL: replace with the list frozen after the pilot round)
+:Tone a owl:Class ; rdfs:label "Tone"@en ;
+    rdfs:comment "Affective colour of an image. The value list is provisional and must be fixed on the pilot set."@en .
+:Lonely     a :Tone ; rdfs:label "lonely"@en .
+:Nostalgic  a :Tone ; rdfs:label "nostalgic"@en .
+:Desolate   a :Tone ; rdfs:label "desolate"@en .
+:Serene     a :Tone ; rdfs:label "serene"@en .
+:Lofty      a :Tone ; rdfs:label "lofty"@en .
+:Joyful     a :Tone ; rdfs:label "joyful"@en .
+:Anxious    a :Tone ; rdfs:label "anxious"@en .
+:Grieving   a :Tone ; rdfs:label "grieving"@en .
+
+# 2.6 Line-level vocabularies (S2, S3)
+:ConnectionMode a owl:Class ; rdfs:label "Connection mode"@en .
+:Juxtaposed a :ConnectionMode ; rdfs:label "juxtaposed"@en, "意象并置"@zh .
+:Connected  a :ConnectionMode ; rdfs:label "connected"@en .
+
+:ConnectingDevice a owl:Class ; rdfs:label "Connecting device"@en .
+:Parallelism    a :ConnectingDevice ; rdfs:label "parallelism"@en, "对偶"@zh .
+:Bi             a :ConnectingDevice ; rdfs:label "bi (analogy)"@en, "比"@zh .
+:Xing           a :ConnectingDevice ; rdfs:label "xing (evocation)"@en, "兴"@zh .
+:Repetition     a :ConnectingDevice ; rdfs:label "repetition"@en, "重复"@zh .
+:EmotionalThread a :ConnectingDevice ; rdfs:label "emotional thread"@en, "意脉"@zh .
+
+:ParadoxicalLogic a owl:Class ; rdfs:label "Paradoxical logic"@en ;
+    rdfs:comment "无理而妙 (S3): emotional logic overriding rational logic."@en .
+:NoParadox       a :ParadoxicalLogic ; rdfs:label "none"@en .
+:SpaceTimeStretch a :ParadoxicalLogic ; rdfs:label "space-time stretch"@en .
+:SenseReversal   a :ParadoxicalLogic ; rdfs:label "sense reversal"@en .
+:LogicViolation  a :ParadoxicalLogic ; rdfs:label "logic violation"@en .
+
+# 2.7 Rendering outcome (project's own derivation; to be tested on the pilot)
+:RenderingOutcome a owl:Class ; rdfs:label "Rendering outcome"@en ;
+    rdfs:comment "What happened to a source image in a translation. Derived by the project from the theory, not taken from the sources."@en .
+:Retained    a :RenderingOutcome ; rdfs:label "retained"@en .
+:Substituted a :RenderingOutcome ; rdfs:label "substituted"@en .
+:Omitted     a :RenderingOutcome ; rdfs:label "omitted"@en .
+:Added       a :RenderingOutcome ; rdfs:label "added"@en ;
+    rdfs:comment "Target image with no source counterpart. The ImageRendering then has no sourceRealization."@en .
+:Explicated  a :RenderingOutcome ; rdfs:label "explicated"@en ;
+    rdfs:comment "Image kept but glossed or made explicit."@en .
+:Generalized a :RenderingOutcome ; rdfs:label "generalized"@en .
+:Specified   a :RenderingOutcome ; rdfs:label "specified"@en .
+
+# 2.8 Annotation method
+:AnnotationMethod a owl:Class ; rdfs:label "Annotation method"@en .
+:Manual        a :AnnotationMethod ; rdfs:label "manual"@en .
+:LLMDrafted    a :AnnotationMethod ; rdfs:label "LLM-drafted"@en .
+:HumanVerified a :AnnotationMethod ; rdfs:label "human-verified"@en .
+
+# ---------------------------------------------------------------------
+# 3. Object properties: structure
+# ---------------------------------------------------------------------
+
+:hasText a owl:ObjectProperty ; rdfs:label "has text"@en ;
+    rdfs:domain :Poem ; rdfs:range :Text .
+:hasLine a owl:ObjectProperty ; rdfs:label "has line"@en ;
+    rdfs:domain :Text ; rdfs:range :Line .
+:author a owl:ObjectProperty ; rdfs:label "author"@en ;
+    rdfs:domain :Poem ; rdfs:range foaf:Person ;
+    rdfs:comment "Link to CBDB or Wikidata with owl:sameAs."@en .
+:translator a owl:ObjectProperty ; rdfs:label "translator"@en ;
+    rdfs:domain :Translation ; rdfs:range foaf:Person .
+:translationOf a owl:ObjectProperty ; rdfs:label "translation of"@en ;
+    rdfs:domain :Translation ; rdfs:range :Poem .
+:derivedFrom a owl:ObjectProperty ; rdfs:label "derived from"@en ;
+    rdfs:subPropertyOf prov:wasDerivedFrom ;
+    rdfs:domain :Translation ; rdfs:range :Text ;
+    rdfs:comment "E.g. a translation based on another translation or on an intermediate version (S2: Pound via Fenollosa's notes)."@en .
+:alignsTo a owl:ObjectProperty ; rdfs:label "aligns to"@en ;
+    rdfs:domain :Line ; rdfs:range :Line ;
+    rdfs:comment "A translation line aligned to a source line. Many-to-many alignments are allowed."@en .
+
+# ---------------------------------------------------------------------
+# 4. Object properties: images and renderings
+# ---------------------------------------------------------------------
+
+:inLine a owl:ObjectProperty ; rdfs:label "in line"@en ;
+    rdfs:domain :ImageRealization ; rdfs:range :Line .
+:realizesImage a owl:ObjectProperty ; rdfs:label "realizes image"@en ;
+    rdfs:domain :ImageRealization ; rdfs:range :Image .
+
+:inTranslation a owl:ObjectProperty ; rdfs:label "in translation"@en ;
+    rdfs:range :Translation ;
+    rdfs:comment "Used on ImageRendering and LineRendering."@en .
+:sourceRealization a owl:ObjectProperty ; rdfs:label "source realization"@en ;
+    rdfs:domain :ImageRendering ; rdfs:range :ImageRealization .
+:targetRealization a owl:ObjectProperty ; rdfs:label "target realization"@en ;
+    rdfs:domain :ImageRendering ; rdfs:range :ImageRealization .
+:outcome a owl:ObjectProperty ; rdfs:label "outcome"@en ;
+    rdfs:domain :ImageRendering ; rdfs:range :RenderingOutcome .
+
+:sourceLine a owl:ObjectProperty ; rdfs:label "source line"@en ;
+    rdfs:domain :LineRendering ; rdfs:range :Line .
+:targetLine a owl:ObjectProperty ; rdfs:label "target line"@en ;
+    rdfs:domain :LineRendering ; rdfs:range :Line .
+
+# Image-concept properties
+:referentCategory a owl:ObjectProperty ; rdfs:label "referent category"@en ;
+    rdfs:domain :Image ; rdfs:range :ReferentCategory .
+:symbolism a owl:ObjectProperty ; rdfs:label "symbolism"@en ;
+    rdfs:domain :Image ; rdfs:range :SymbolismType .
+:conventionalConnotation a owl:ObjectProperty ; rdfs:label "conventional connotation"@en ;
+    rdfs:domain :Image ; rdfs:range :Tone ;
+    rdfs:comment "The traditional association of the image (S2, 情韵义). Compare with contextualTone to test the S2/S3 disagreement."@en .
+
+# Realization properties
+:sensoryModality a owl:ObjectProperty ; rdfs:label "sensory modality"@en ;
+    rdfs:domain :ImageRealization ; rdfs:range :SensoryModality .
+:presentationMode a owl:ObjectProperty ; rdfs:label "presentation mode"@en ;
+    rdfs:domain :ImageRealization ; rdfs:range :PresentationMode .
+:contextualTone a owl:ObjectProperty ; rdfs:label "contextual tone"@en ;
+    rdfs:domain :ImageRealization ; rdfs:range :Tone ;
+    rdfs:comment "The tone in this text, set by the annotator (S3)."@en .
+
+# Line properties
+:connectionMode a owl:ObjectProperty ; rdfs:label "connection mode"@en ;
+    rdfs:domain :Line ; rdfs:range :ConnectionMode .
+:connectingDevice a owl:ObjectProperty ; rdfs:label "connecting device"@en ;
+    rdfs:domain :Line ; rdfs:range :ConnectingDevice .
+:paradoxicalLogic a owl:ObjectProperty ; rdfs:label "paradoxical logic"@en ;
+    rdfs:domain :Line ; rdfs:range :ParadoxicalLogic .
+
+# Provenance
+:annotationMethod a owl:ObjectProperty ; rdfs:label "annotation method"@en ;
+    rdfs:domain :Annotation ; rdfs:range :AnnotationMethod .
+
+# ---------------------------------------------------------------------
+# 5. Datatype properties
+# ---------------------------------------------------------------------
+
+:lineNumber a owl:DatatypeProperty ; rdfs:label "line number"@en ;
+    rdfs:domain :Line ; rdfs:range xsd:integer .
+:text a owl:DatatypeProperty ; rdfs:label "text"@en ;
+    rdfs:domain :Line ; rdfs:range rdf:langString ;
+    rdfs:comment "Use a language tag: @zh for source, @en for translations."@en .
+:surfaceForm a owl:DatatypeProperty ; rdfs:label "surface form"@en ;
+    rdfs:domain :ImageRealization ; rdfs:range rdf:langString .
+:year a owl:DatatypeProperty ; rdfs:label "year"@en ;
+    rdfs:domain :Translation ; rdfs:range xsd:gYear .
+:publicDomain a owl:DatatypeProperty ; rdfs:label "public domain"@en ;
+    rdfs:domain :Text ; rdfs:range xsd:boolean ;
+    rdfs:comment "Whether line text may be stored and quoted in full."@en .
+:allusionSource a owl:DatatypeProperty ; rdfs:label "allusion source"@en ;
+    rdfs:domain :Image ; rdfs:range xsd:string .
+
+:hasEmotionalTurn a owl:DatatypeProperty ; rdfs:label "has emotional turn"@en ;
+    rdfs:domain :Line ; rdfs:range xsd:boolean ;
+    rdfs:comment "意脉 turn (S3). Describe it in turnDescription."@en .
+:turnDescription a owl:DatatypeProperty ; rdfs:label "turn description"@en ;
+    rdfs:domain :Line ; rdfs:range xsd:string .
+:hasParallelism a owl:DatatypeProperty ; rdfs:label "has parallelism"@en ;
+    rdfs:domain :Line ; rdfs:range xsd:boolean .
+
+# Facets on ImageRendering (modality and tone shifts are NOT stored:
+# derive them by comparing source and target realizations)
+:symbolismLost a owl:DatatypeProperty ; rdfs:label "symbolism lost"@en ;
+    rdfs:domain :ImageRendering ; rdfs:range xsd:boolean .
+:symbolismExplained a owl:DatatypeProperty ; rdfs:label "symbolism explained"@en ;
+    rdfs:domain :ImageRendering ; rdfs:range xsd:boolean .
+
+# Facets on LineRendering
+:juxtapositionBroken a owl:DatatypeProperty ; rdfs:label "juxtaposition broken"@en ;
+    rdfs:domain :LineRendering ; rdfs:range xsd:boolean .
+:addedConnective a owl:DatatypeProperty ; rdfs:label "added connective"@en ;
+    rdfs:domain :LineRendering ; rdfs:range rdf:langString ;
+    rdfs:comment "The English connective that now joins images that were juxtaposed."@en .
+:turnLost a owl:DatatypeProperty ; rdfs:label "turn lost"@en ;
+    rdfs:domain :LineRendering ; rdfs:range xsd:boolean .
+:parallelismLost a owl:DatatypeProperty ; rdfs:label "parallelism lost"@en ;
+    rdfs:domain :LineRendering ; rdfs:range xsd:boolean .
+
+# Provenance (annotator as free text; no personal data in the graph)
+:annotator a owl:DatatypeProperty ; rdfs:label "annotator"@en ;
+    rdfs:domain :Annotation ; rdfs:range xsd:string .
+:annotationNote a owl:DatatypeProperty ; rdfs:label "annotation note"@en ;
+    rdfs:domain :Annotation ; rdfs:range xsd:string .

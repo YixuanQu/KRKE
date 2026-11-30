@@ -1,0 +1,16 @@
+# NCQ N3: Is any image rendering recorded with neither a source nor a target realization?
+# Expected answer: No.
+# Purpose: A rendering must refer to at least one image realization.
+# KG pattern: ImageRendering needs sourceRealization or targetRealization.
+# Expected result: 0 rows.
+# Test data rows: 0
+# Bad data rows: 1
+
+PREFIX :     <https://example.org/imagery#>
+
+SELECT ?rendering
+WHERE {
+  ?rendering a :ImageRendering .
+  FILTER NOT EXISTS { ?rendering :sourceRealization ?source }
+  FILTER NOT EXISTS { ?rendering :targetRealization ?target }
+}

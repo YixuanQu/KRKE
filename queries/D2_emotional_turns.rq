@@ -1,0 +1,17 @@
+# CQ D2: Which emotional turns in the Chinese poem are kept or lost in each translation?
+# Purpose: For every source line with an emotional turn, show whether the translation lost it.
+# KG pattern: Line -> hasEmotionalTurn; LineRendering -> sourceLine, turnLost
+# Expected result: One row per source line with a turn and its rendering.
+# Test data rows: 1
+
+PREFIX :     <https://example.org/imagery#>
+
+SELECT ?sourceText ?turnLost
+WHERE {
+  ?line :hasEmotionalTurn true ;
+        :text ?sourceText .
+  ?lineRendering a :LineRendering ;
+                 :sourceLine ?line ;
+                 :turnLost ?turnLost .
+}
+ORDER BY ?sourceText

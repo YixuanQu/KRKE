@@ -1,0 +1,17 @@
+# CQ D1: In which lines are juxtaposed images joined by an English connective, and which one?
+# Purpose: List source lines whose juxtaposition was broken in translation, with the added connective.
+# KG pattern: LineRendering -> juxtapositionBroken, addedConnective, sourceLine -> text
+# Expected result: One row per broken juxtaposition.
+# Test data rows: 1
+
+PREFIX :     <https://example.org/imagery#>
+
+SELECT ?sourceText ?connective
+WHERE {
+  ?lineRendering a :LineRendering ;
+                 :juxtapositionBroken true ;
+                 :addedConnective ?connective ;
+                 :sourceLine ?line .
+  ?line :text ?sourceText .
+}
+ORDER BY ?sourceText

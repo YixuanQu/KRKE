@@ -1,0 +1,5 @@
+.DS_Store
+**/.DS_Store
+
+# Source PDFs are scans or copies of copyrighted works. Keep them locally, do not publish them.
+sources/*.pdf

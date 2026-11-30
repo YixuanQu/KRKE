@@ -1,0 +1,140 @@
+@prefix :     <https://example.org/imagery#> .
+@prefix poem: <https://example.org/poem/> .
+@prefix img:  <https://example.org/image/> .
+@prefix per:  <https://example.org/person/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+
+<https://example.org/imagery-test-data> a owl:Ontology ;
+    rdfs:label "Imagery ontology: invented test data"@en ;
+    owl:imports <https://example.org/imagery> .
+
+# =====================================================================
+# TEST DATA ONLY.
+# The "translation" below is INVENTED to exercise the schema and the
+# sketch queries. It is not a real translation and the annotations are
+# not research results.
+# =====================================================================
+
+per:LiBai a foaf:Person ; rdfs:label "李白"@zh, "Li Bai"@en .
+per:TestTranslator a foaf:Person ; rdfs:label "Test Translator A"@en .
+
+img:Moon  a :Image ; rdfs:label "月"@zh, "moon"@en ;
+    :referentCategory :Natural ; :symbolism :NoSymbolism ;
+    :conventionalConnotation :Nostalgic .
+img:Frost a :Image ; rdfs:label "霜"@zh, "frost"@en ;
+    :referentCategory :Natural ; :symbolism :NoSymbolism .
+
+# --- poem and source text (Chinese) ---------------------------------
+poem:JingYeSi a :Poem ;
+    rdfs:label "静夜思"@zh, "Quiet Night Thought"@en ;
+    :author per:LiBai ;
+    :hasText poem:JingYeSi_zh, poem:JingYeSi_enTest .
+
+poem:JingYeSi_zh a :SourceText ;
+    :hasLine poem:JingYeSi_zh_L1, poem:JingYeSi_zh_L2, poem:JingYeSi_zh_L3, poem:JingYeSi_zh_L4 ;
+    :publicDomain true .
+
+poem:JingYeSi_zh_L1 a :Line ; :lineNumber 1 ; :text "床前明月光"@zh .
+poem:JingYeSi_zh_L2 a :Line ; :lineNumber 2 ; :text "疑是地上霜"@zh .
+poem:JingYeSi_zh_L3 a :Line ; :lineNumber 3 ; :text "举头望明月"@zh ;
+    :connectionMode :Juxtaposed .
+poem:JingYeSi_zh_L4 a :Line ; :lineNumber 4 ; :text "低头思故乡"@zh ;
+    :hasEmotionalTurn true ;
+    :turnDescription "Looking up at the moon turns into looking down in longing."@en .
+
+poem:JingYeSi_zh_L1_moon a :ImageRealization ;
+    :inLine poem:JingYeSi_zh_L1 ; :surfaceForm "明月"@zh ;
+    :realizesImage img:Moon ;
+    :sensoryModality :Visual ; :presentationMode :Descriptive ;
+    :contextualTone :Lonely ;
+    :annotationMethod :Manual ; :annotator "test" .
+
+poem:JingYeSi_zh_L2_frost a :ImageRealization ;
+    :inLine poem:JingYeSi_zh_L2 ; :surfaceForm "霜"@zh ;
+    :realizesImage img:Frost ;
+    :sensoryModality :Visual ; :presentationMode :Metaphoric ;
+    :contextualTone :Desolate ;
+    :annotationMethod :Manual ; :annotator "test" .
+
+poem:JingYeSi_zh_L3_moon a :ImageRealization ;
+    :inLine poem:JingYeSi_zh_L3 ; :surfaceForm "明月"@zh ;
+    :realizesImage img:Moon ;
+    :sensoryModality :Visual ; :presentationMode :Descriptive ;
+    :contextualTone :Nostalgic ;
+    :annotationMethod :Manual ; :annotator "test" .
+
+# --- invented translation -------------------------------------------
+poem:JingYeSi_enTest a :Translation ;
+    rdfs:label "Invented test translation"@en ;
+    :translationOf poem:JingYeSi ;
+    :translator per:TestTranslator ;
+    :year "1900"^^xsd:gYear ;
+    :publicDomain true ;
+    :hasLine poem:JingYeSi_enTest_L1, poem:JingYeSi_enTest_L2, poem:JingYeSi_enTest_L3, poem:JingYeSi_enTest_L4 .
+
+poem:JingYeSi_enTest_L1 a :Line ; :lineNumber 1 ; :alignsTo poem:JingYeSi_zh_L1 ;
+    :text "Moonlight lies bright before my bed"@en .
+poem:JingYeSi_enTest_L2 a :Line ; :lineNumber 2 ; :alignsTo poem:JingYeSi_zh_L2 ;
+    :text "Is it frost upon the ground?"@en .
+poem:JingYeSi_enTest_L3 a :Line ; :lineNumber 3 ; :alignsTo poem:JingYeSi_zh_L3 ;
+    :text "I raise my head and look away"@en .
+poem:JingYeSi_enTest_L4 a :Line ; :lineNumber 4 ; :alignsTo poem:JingYeSi_zh_L4 ;
+    :text "Then bow it, thinking of my home"@en .
+
+poem:JingYeSi_enTest_L1_light a :ImageRealization ;
+    :inLine poem:JingYeSi_enTest_L1 ; :surfaceForm "moonlight"@en ;
+    :realizesImage img:Moon ;
+    :sensoryModality :Visual ; :presentationMode :Descriptive ;
+    :contextualTone :Serene ;
+    :annotationMethod :Manual ; :annotator "test" .
+
+poem:JingYeSi_enTest_L2_frost a :ImageRealization ;
+    :inLine poem:JingYeSi_enTest_L2 ; :surfaceForm "frost"@en ;
+    :realizesImage img:Frost ;
+    :sensoryModality :Tactile ; :presentationMode :Metaphoric ;
+    :contextualTone :Desolate ;
+    :annotationMethod :Manual ; :annotator "test" .
+
+# --- renderings -----------------------------------------------------
+# Line 1: moon -> "moonlight": substituted, tone changed
+poem:R1 a :ImageRendering ;
+    :inTranslation poem:JingYeSi_enTest ;
+    :sourceRealization poem:JingYeSi_zh_L1_moon ;
+    :targetRealization poem:JingYeSi_enTest_L1_light ;
+    :outcome :Substituted ;
+    :annotationMethod :Manual ; :annotator "test" .
+
+# Line 2: frost retained, modality differs (tactile in translation)
+poem:R2 a :ImageRendering ;
+    :inTranslation poem:JingYeSi_enTest ;
+    :sourceRealization poem:JingYeSi_zh_L2_frost ;
+    :targetRealization poem:JingYeSi_enTest_L2_frost ;
+    :outcome :Retained ;
+    :annotationMethod :Manual ; :annotator "test" .
+
+# Line 3: moon omitted (no target realization)
+poem:R3 a :ImageRendering ;
+    :inTranslation poem:JingYeSi_enTest ;
+    :sourceRealization poem:JingYeSi_zh_L3_moon ;
+    :outcome :Omitted ;
+    :annotationMethod :Manual ; :annotator "test" .
+
+# Line 4: the turn is kept as a downward look, but weakened (test of LineRendering)
+poem:LR4 a :LineRendering ;
+    :inTranslation poem:JingYeSi_enTest ;
+    :sourceLine poem:JingYeSi_zh_L4 ;
+    :targetLine poem:JingYeSi_enTest_L4 ;
+    :turnLost false ;
+    :annotationMethod :Manual ; :annotator "test" .
+
+# Line 3 lost its explicit pairing with the moon
+poem:LR3 a :LineRendering ;
+    :inTranslation poem:JingYeSi_enTest ;
+    :sourceLine poem:JingYeSi_zh_L3 ;
+    :targetLine poem:JingYeSi_enTest_L3 ;
+    :juxtapositionBroken true ;
+    :addedConnective "and"@en ;
+    :annotationMethod :Manual ; :annotator "test" .

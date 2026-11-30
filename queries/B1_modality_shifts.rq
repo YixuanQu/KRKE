@@ -1,0 +1,22 @@
+# CQ B1: Do translations change the sensory modality of an image (e.g. smell rendered as sight)?
+# Purpose: List images whose sensory modality differs between source and target realization.
+# KG pattern: ImageRendering -> sourceRealization / targetRealization -> sensoryModality (shift is derived, not stored)
+# Expected result: One row per image rendering with a differing modality.
+# Test data rows: 1
+
+PREFIX :     <https://example.org/imagery#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?imageLabel ?fromModality ?toModality
+WHERE {
+  ?rendering a :ImageRendering ;
+             :sourceRealization ?source ;
+             :targetRealization ?target .
+  ?source :realizesImage ?image ;
+          :sensoryModality ?fromModality .
+  ?target :sensoryModality ?toModality .
+  FILTER(?fromModality != ?toModality)
+  ?image rdfs:label ?imageLabel .
+  FILTER(lang(?imageLabel) = "en")
+}
+ORDER BY ?imageLabel

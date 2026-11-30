@@ -1,0 +1,20 @@
+# CQ B3: For images with a traditional connotation, how often does the contextual tone in a text differ from it?
+# Purpose: Test the disagreement between Yuan (meaning fixed by tradition) and Sun (meaning set by context).
+# KG pattern: Image -> conventionalConnotation; ImageRealization -> realizesImage + contextualTone
+# Expected result: One row per realization whose contextual tone differs from the image's conventional connotation.
+# Test data rows: 2
+
+PREFIX :     <https://example.org/imagery#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?imageLabel ?conventionalTone ?contextualTone
+WHERE {
+  ?realization a :ImageRealization ;
+               :realizesImage ?image ;
+               :contextualTone ?contextualTone .
+  ?image :conventionalConnotation ?conventionalTone ;
+         rdfs:label ?imageLabel .
+  FILTER(?conventionalTone != ?contextualTone)
+  FILTER(lang(?imageLabel) = "en")
+}
+ORDER BY ?imageLabel
