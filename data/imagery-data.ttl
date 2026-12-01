@@ -126,21 +126,25 @@ line:denggao_zh_L8 a :Line ;
     :lineNumber 8 ;
     :text "潦倒新停浊酒杯"@zh .
 
-line:fengqiaoyebo_zh_L1 a :Line ;
+line:fengqiaoyebo_en_L1 a :Line ;
+    :alignsTo line:fengqiaoyebo_zh_L1 ;
     :lineNumber 1 ;
-    :text "月落乌啼霜满天"@zh .
+    :text "a crow caws through the frost"@en .
 
-line:fengqiaoyebo_zh_L2 a :Line ;
+line:fengqiaoyebo_en_L2 a :Line ;
+    :alignsTo line:fengqiaoyebo_zh_L2 ;
     :lineNumber 2 ;
-    :text "江枫渔火对愁眠"@zh .
+    :text "a fisherman moves with his torch"@en .
 
-line:fengqiaoyebo_zh_L3 a :Line ;
+line:fengqiaoyebo_en_L3 a :Line ;
+    :alignsTo line:fengqiaoyebo_zh_L3 ;
     :lineNumber 3 ;
-    :text "姑苏城外寒山寺"@zh .
+    :text "the temple on Cold Mountain"@en .
 
-line:fengqiaoyebo_zh_L4 a :Line ;
+line:fengqiaoyebo_en_L4 a :Line ;
+    :alignsTo line:fengqiaoyebo_zh_L4 ;
     :lineNumber 4 ;
-    :text "夜半钟声到客船"@zh .
+    :text "here in my boat the midnight bell"@en .
 
 line:guohuaqinggong_zh_L1 a :Line ;
     :lineNumber 1 ;
@@ -190,21 +194,25 @@ line:jiangxue_zh_L4 a :Line ;
     :lineNumber 4 ;
     :text "独钓寒江雪"@zh .
 
-line:jingyesi_zh_L1 a :Line ;
+line:jingyesi_en_L1 a :Line ;
+    :alignsTo line:jingyesi_zh_L1 ;
     :lineNumber 1 ;
-    :text "床前明月光"@zh .
+    :text "So bright a gleam"@en .
 
-line:jingyesi_zh_L2 a :Line ;
+line:jingyesi_en_L2 a :Line ;
+    :alignsTo line:jingyesi_zh_L2 ;
     :lineNumber 2 ;
-    :text "疑是地上霜"@zh .
+    :text "Could there have been a frost"@en .
 
-line:jingyesi_zh_L3 a :Line ;
+line:jingyesi_en_L3 a :Line ;
+    :alignsTo line:jingyesi_zh_L3 ;
     :lineNumber 3 ;
-    :text "举头望明月"@zh .
+    :text "I found that it was moonlight"@en .
 
-line:jingyesi_zh_L4 a :Line ;
+line:jingyesi_en_L4 a :Line ;
+    :alignsTo line:jingyesi_zh_L4 ;
     :lineNumber 4 ;
-    :text "低头思故乡"@zh .
+    :text "I thought suddenly of home"@en .
 
 line:niaomingjian_zh_L1 a :Line ;
     :lineNumber 1 ;
@@ -238,37 +246,45 @@ line:qiuxi_zh_L4 a :Line ;
     :lineNumber 4 ;
     :text "卧看牵牛织女星"@zh .
 
-line:shangshanzaoxing_zh_L1 a :Line ;
+line:shangshanzaoxing_en_L1 a :Line ;
+    :alignsTo line:shangshanzaoxing_zh_L1 ;
     :lineNumber 1 ;
-    :text "晨起动征铎"@zh .
+    :text "disturbs the journeying bells"@en .
 
-line:shangshanzaoxing_zh_L2 a :Line ;
+line:shangshanzaoxing_en_L2 a :Line ;
+    :alignsTo line:shangshanzaoxing_zh_L2 ;
     :lineNumber 2 ;
-    :text "客行悲故乡"@zh .
+    :text "The traveler grieves for leaving home"@en .
 
-line:shangshanzaoxing_zh_L3 a :Line ;
+line:shangshanzaoxing_en_L3 a :Line ;
+    :alignsTo line:shangshanzaoxing_zh_L3 ;
     :lineNumber 3 ;
-    :text "鸡声茅店月"@zh .
+    :text "Cocks crow small inn and the moon"@en .
 
-line:shangshanzaoxing_zh_L4 a :Line ;
+line:shangshanzaoxing_en_L4 a :Line ;
+    :alignsTo line:shangshanzaoxing_zh_L4 ;
     :lineNumber 4 ;
-    :text "人迹板桥霜"@zh .
+    :text "Footprints boards of bridge and the frost"@en .
 
-line:shangshanzaoxing_zh_L5 a :Line ;
+line:shangshanzaoxing_en_L5 a :Line ;
+    :alignsTo line:shangshanzaoxing_zh_L5 ;
     :lineNumber 5 ;
-    :text "槲叶落山路"@zh .
+    :text "Leaves of Mongolian oak fall"@en .
 
-line:shangshanzaoxing_zh_L6 a :Line ;
+line:shangshanzaoxing_en_L6 a :Line ;
+    :alignsTo line:shangshanzaoxing_zh_L6 ;
     :lineNumber 6 ;
-    :text "枳花明驿墙"@zh .
+    :text "Citron flowers brighten the walls"@en .
 
-line:shangshanzaoxing_zh_L7 a :Line ;
+line:shangshanzaoxing_en_L7 a :Line ;
+    :alignsTo line:shangshanzaoxing_zh_L7 ;
     :lineNumber 7 ;
-    :text "因思杜陵梦"@zh .
+    :text "the dream in Duling Tomb"@en .
 
-line:shangshanzaoxing_zh_L8 a :Line ;
+line:shangshanzaoxing_en_L8 a :Line ;
+    :alignsTo line:shangshanzaoxing_zh_L8 ;
     :lineNumber 8 ;
-    :text "凫雁满回塘"@zh .
+    :text "bobbing ducks filling the curving pool"@en .
 
 line:shanjuqiuming_zh_L1 a :Line ;
     :lineNumber 1 ;
@@ -318,45 +334,55 @@ line:xiangsi_zh_L4 a :Line ;
     :lineNumber 4 ;
     :text "此物最相思"@zh .
 
-line:xiariannantingxinda_zh_L1 a :Line ;
+line:xiariannantingxinda_en_L1 a :Line ;
+    :alignsTo line:xiariannantingxinda_zh_L1 ;
     :lineNumber 1 ;
-    :text "山光忽西落"@zh .
+    :text "The mountain-light suddenly fails"@en .
 
-line:xiariannantingxinda_zh_L10 a :Line ;
+line:xiariannantingxinda_en_L10 a :Line ;
+    :alignsTo line:xiariannantingxinda_zh_L10 ;
     :lineNumber 10 ;
-    :text "中宵劳梦想"@zh .
+    :text "O troubler of my midnight dreams"@en .
 
-line:xiariannantingxinda_zh_L2 a :Line ;
+line:xiariannantingxinda_en_L2 a :Line ;
+    :alignsTo line:xiariannantingxinda_zh_L2 ;
     :lineNumber 2 ;
-    :text "池月渐东上"@zh .
+    :text "from the lake the slow moon rises"@en .
 
-line:xiariannantingxinda_zh_L3 a :Line ;
+line:xiariannantingxinda_en_L3 a :Line ;
+    :alignsTo line:xiariannantingxinda_zh_L3 ;
     :lineNumber 3 ;
-    :text "散发乘夕凉"@zh .
+    :text "loosen my hair to enjoy the evening coolness"@en .
 
-line:xiariannantingxinda_zh_L4 a :Line ;
+line:xiariannantingxinda_en_L4 a :Line ;
+    :alignsTo line:xiariannantingxinda_zh_L4 ;
     :lineNumber 4 ;
-    :text "开轩卧闲敞"@zh .
+    :text "open my window and lie down"@en .
 
-line:xiariannantingxinda_zh_L5 a :Line ;
+line:xiariannantingxinda_en_L5 a :Line ;
+    :alignsTo line:xiariannantingxinda_zh_L5 ;
     :lineNumber 5 ;
-    :text "荷风送香气"@zh .
+    :text "The wind brings me odours of lotuses"@en .
 
-line:xiariannantingxinda_zh_L6 a :Line ;
+line:xiariannantingxinda_en_L6 a :Line ;
+    :alignsTo line:xiariannantingxinda_zh_L6 ;
     :lineNumber 6 ;
-    :text "竹露滴清响"@zh .
+    :text "bamboo-leaves drip with a music of dew"@en .
 
-line:xiariannantingxinda_zh_L7 a :Line ;
+line:xiariannantingxinda_en_L7 a :Line ;
+    :alignsTo line:xiariannantingxinda_zh_L7 ;
     :lineNumber 7 ;
-    :text "欲取鸣琴弹"@zh .
+    :text "I would take up my lute"@en .
 
-line:xiariannantingxinda_zh_L8 a :Line ;
+line:xiariannantingxinda_en_L8 a :Line ;
+    :alignsTo line:xiariannantingxinda_zh_L8 ;
     :lineNumber 8 ;
-    :text "恨无知音赏"@zh .
+    :text "alas who here would understand"@en .
 
-line:xiariannantingxinda_zh_L9 a :Line ;
+line:xiariannantingxinda_en_L9 a :Line ;
+    :alignsTo line:xiariannantingxinda_zh_L9 ;
     :lineNumber 9 ;
-    :text "感此怀故人"@zh .
+    :text "I think of you old friend"@en .
 
 line:yeyujibei_zh_L1 a :Line ;
     :lineNumber 1 ;
@@ -820,6 +846,10 @@ tr:fengqiaoyebo_en a :Translation ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     dcterms:source <https://www.cn-poetry.com/zhang-ji/a-night-mooring-near-maple-bridge/> ;
     rdfs:comment "No translator named on the page (checked 2026-12-01). Wording appears to match Witter Bynner, The Jade Mountain (1929); not yet checked against a printed copy."@en ;
+    :hasLine line:fengqiaoyebo_en_L1,
+        line:fengqiaoyebo_en_L2,
+        line:fengqiaoyebo_en_L3,
+        line:fengqiaoyebo_en_L4 ;
     :translationOf poem:fengqiaoyebo .
 
 tr:guohuaqinggong_en a :Translation ;
@@ -848,6 +878,10 @@ tr:jingyesi_en a :Translation ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     dcterms:source <https://www.cn-poetry.com/li-bai/thoughts-in-the-silent-night/> ;
     rdfs:comment "No translator named on the page (checked 2026-12-01). Wording appears to match Witter Bynner, The Jade Mountain (1929); not yet checked against a printed copy."@en ;
+    :hasLine line:jingyesi_en_L1,
+        line:jingyesi_en_L2,
+        line:jingyesi_en_L3,
+        line:jingyesi_en_L4 ;
     :translationOf poem:jingyesi .
 
 tr:niaomingjian_en a :Translation ;
@@ -869,6 +903,14 @@ tr:shangshanzaoxing_en a :Translation ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     dcterms:source <https://www.cn-poetry.com/wen-tingyun/early-departure-at-shang-mountain/> ;
     rdfs:comment "No translator named on the page (checked 2026-12-01). Translator not identified."@en ;
+    :hasLine line:shangshanzaoxing_en_L1,
+        line:shangshanzaoxing_en_L2,
+        line:shangshanzaoxing_en_L3,
+        line:shangshanzaoxing_en_L4,
+        line:shangshanzaoxing_en_L5,
+        line:shangshanzaoxing_en_L6,
+        line:shangshanzaoxing_en_L7,
+        line:shangshanzaoxing_en_L8 ;
     :translationOf poem:shangshanzaoxing .
 
 tr:shanjuqiuming_en a :Translation ;
@@ -890,6 +932,16 @@ tr:xiariannantingxinda_en a :Translation ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     dcterms:source <https://www.cn-poetry.com/meng-haoran/thinking-of-xin-in-south-pavilion-on-a-summers-day/> ;
     rdfs:comment "Page credit: \"Poem translator: Kiang Kanghu\" (checked 2026-12-01). Kiang Kanghu worked with Witter Bynner on The Jade Mountain (1929); not yet checked against the book."@en ;
+    :hasLine line:xiariannantingxinda_en_L1,
+        line:xiariannantingxinda_en_L10,
+        line:xiariannantingxinda_en_L2,
+        line:xiariannantingxinda_en_L3,
+        line:xiariannantingxinda_en_L4,
+        line:xiariannantingxinda_en_L5,
+        line:xiariannantingxinda_en_L6,
+        line:xiariannantingxinda_en_L7,
+        line:xiariannantingxinda_en_L8,
+        line:xiariannantingxinda_en_L9 ;
     :translationOf poem:xiariannantingxinda ;
     :translator per:kiang-kanghu .
 
@@ -927,6 +979,110 @@ tr:zhulikuan_en a :Translation ;
     dcterms:source <https://www.cn-poetry.com/wang-wei/in-a-retreat-among-bamboos/> ;
     rdfs:comment "No translator named on the page (checked 2026-12-01). Wording appears to match Witter Bynner, The Jade Mountain (1929); not yet checked against a printed copy."@en ;
     :translationOf poem:zhulikuan .
+
+line:fengqiaoyebo_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "月落乌啼霜满天"@zh .
+
+line:fengqiaoyebo_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "江枫渔火对愁眠"@zh .
+
+line:fengqiaoyebo_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "姑苏城外寒山寺"@zh .
+
+line:fengqiaoyebo_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "夜半钟声到客船"@zh .
+
+line:jingyesi_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "床前明月光"@zh .
+
+line:jingyesi_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "疑是地上霜"@zh .
+
+line:jingyesi_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "举头望明月"@zh .
+
+line:jingyesi_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "低头思故乡"@zh .
+
+line:shangshanzaoxing_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "晨起动征铎"@zh .
+
+line:shangshanzaoxing_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "客行悲故乡"@zh .
+
+line:shangshanzaoxing_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "鸡声茅店月"@zh .
+
+line:shangshanzaoxing_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "人迹板桥霜"@zh .
+
+line:shangshanzaoxing_zh_L5 a :Line ;
+    :lineNumber 5 ;
+    :text "槲叶落山路"@zh .
+
+line:shangshanzaoxing_zh_L6 a :Line ;
+    :lineNumber 6 ;
+    :text "枳花明驿墙"@zh .
+
+line:shangshanzaoxing_zh_L7 a :Line ;
+    :lineNumber 7 ;
+    :text "因思杜陵梦"@zh .
+
+line:shangshanzaoxing_zh_L8 a :Line ;
+    :lineNumber 8 ;
+    :text "凫雁满回塘"@zh .
+
+line:xiariannantingxinda_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "山光忽西落"@zh .
+
+line:xiariannantingxinda_zh_L10 a :Line ;
+    :lineNumber 10 ;
+    :text "中宵劳梦想"@zh .
+
+line:xiariannantingxinda_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "池月渐东上"@zh .
+
+line:xiariannantingxinda_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "散发乘夕凉"@zh .
+
+line:xiariannantingxinda_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "开轩卧闲敞"@zh .
+
+line:xiariannantingxinda_zh_L5 a :Line ;
+    :lineNumber 5 ;
+    :text "荷风送香气"@zh .
+
+line:xiariannantingxinda_zh_L6 a :Line ;
+    :lineNumber 6 ;
+    :text "竹露滴清响"@zh .
+
+line:xiariannantingxinda_zh_L7 a :Line ;
+    :lineNumber 7 ;
+    :text "欲取鸣琴弹"@zh .
+
+line:xiariannantingxinda_zh_L8 a :Line ;
+    :lineNumber 8 ;
+    :text "恨无知音赏"@zh .
+
+line:xiariannantingxinda_zh_L9 a :Line ;
+    :lineNumber 9 ;
+    :text "感此怀故人"@zh .
 
 per:du-mu a foaf:Person ;
     rdfs:label "Du Mu"@en,
