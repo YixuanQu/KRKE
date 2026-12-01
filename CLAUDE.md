@@ -22,7 +22,7 @@ Open `ontology/imagery.ttl` in Protégé; `test/catalog-v001.xml` resolves the i
 - `data/*.csv` is the ABox in working form, one file per class (`data/README.md` lists columns and status). `data/check_data.py` validates them; `data/csv_to_rdf.py` generates `data/imagery-data.ttl`, which is never edited by hand and must be regenerated after every CSV change (a test checks it).
 - `queries/` holds one file per competency question (`A1`, `B1`, ...) and negative queries (`N1`-`N4`). The header comments state the expected row counts; the files are authoritative, the sketches in `docs/competency-questions.md` are copies.
 - Modality and tone shifts are **derived** by comparing source and target realizations, not stored. An omitted image has no target realization; an added image has no source realization.
-- Outcome and facet values are the project's own derivation, to be tested on the pilot (`extraction/codebook-outcome.md`).
+- Outcome and facet values are the project's own derivation, to be tested on the pilot (`extraction/codebook.md`, section 7).
 - One English translation per poem, taken from cn-poetry.com; translators differ between poems. The `Translation` records `dcterms:source`, `dcterms:license` (the licence the site states), `translator` where the page names one or the printed source confirms it, and `translator_basis` (required: how the translator was established, or why it is unknown).
 
 ## Code Style & Conventions

@@ -21,12 +21,14 @@ Rules for what to label are in `codebook.md`; this section only says how to work
 | Step | Table | What to do |
 |------|-------|------------|
 | 1 | `translation_lines.csv` | **Already done by B for the four pilot poems** (shared, in `data/`). Use it as it is; do not align again. If you think a row is wrong, do not edit it: log it in your section of this log. |
-| 2 | `images.csv`, `realizations.csv` (zh) | Mark source images (`codebook.md` sections 1-6). |
+| 2 | `images.csv`, `realizations.csv` (zh) | Mark source images (`codebook.md` sections 1-6). Leave `referent_category` empty. |
 | 3 | `realizations.csv` (en) | Mark the English word or phrase for each source image. |
-| 4 | `renderings.csv` | One row per source image: outcome (section 7), symbolism facets. |
+| 4 | `renderings.csv` | One row per source image: outcome (section 7.1), symbolism facets (section 4.2). Then the pass for Added images (section 7.2). |
 | 5 | `lines.csv`, `line_renderings.csv` | Connection mode, emotional turn, then what the translation did to them (section 8). |
 
-**IDs.** `image_id` is the pinyin of the head noun (`yue`, `shuang`). Realizations are `<poem>_zh_L<n>_<pinyin>` and `<poem>_en_L<n>_<pinyin>`. Annotators are compared on line plus surface form, not on IDs, so small ID differences do not matter.
+**IDs.** `image_id` is the pinyin of the head word in `label_zh` (`yue`, `shuang`, `jisheng`); homophones of different concepts get an English suffix (`zhu_bamboo`, `zhu_islet`); see `codebook.md` section 2. Realizations are `<poem>_zh_L<n>_<image_id>` and `<poem>_en_L<n>_<image_id>`; renderings are `<poem>_r_L<n>_<image_id>`.
+
+**How annotators are compared.** Two Chinese realizations count as the same item when they are on the **same line** and their surface forms **share at least one Chinese character** (明月 and 月 match; 竹露 and 清响 do not). IDs and the exact extent of the surface form are not compared, so small differences there do not lower agreement.
 
 **Do in every case**
 
@@ -42,7 +44,7 @@ Rules for what to label are in `codebook.md`; this section only says how to work
 | 静夜思 | 床 (what the translation does with it); 霜 (metaphor in L2); 月 in L1 and L3 (one image, two realizations); 故乡 (BORDERLINE) | 1, 4, 7 |
 | 商山早行 | L3-L4 juxtaposition and whether English adds connectives; the many images in L1-L8; 杜陵 (BORDERLINE); where the turn is | 1, 8 |
 | 枫桥夜泊 | 乌啼 and 月落 (open decision 2); 霜满天 (modality); 寒山寺 (BORDERLINE); 愁眠 (not an image) | 1, 5 |
-| 夏日南亭怀辛大 | 荷风送香气 (Olfactory in English?); 竹露滴清响; 鸣琴 and 知音 (allusion, `symbolism_lost`, `symbolism_explained`); the turn at L7-L8 | 4, 5, 8 |
+| 夏日南亭怀辛大 | 荷风送香气 and 竹露滴清响 (two images each: section 1); 散发 (BORDERLINE); 鸣琴 and 知音 (allusion, `symbolism_lost`, `symbolism_explained`); the turn at L7-L8 | 4, 5, 8 |
 
 **Hand in** (before the meeting): your folder (it must pass `check_data.py`), your section of this log, and a list of your BORDERLINE items.
 
@@ -91,11 +93,12 @@ One row per open decision in `codebook.md` section 10. Fill in after the meeting
 
 | # | Question | Decision | Rule text for v1 |
 |---|----------|----------|------------------|
-| 1 | Do place names, allusions and abstract nouns count? | | |
+| 1 | Do place names, allusions, abstract nouns and bodily actions count? | | |
 | 2 | How to split subject-predicate sound and motion pairs | | |
 | 3 | Boundaries of Generalized, Specified, Substituted, Explicated | | |
 | 4 | Final tone list and definitions | | |
 | 5 | `symbolism` on the concept or on each realization | | |
 | 6 | One or two modalities per image | | |
+| 7 | Own value list for `conventional_connotation` (associations that are not feelings) | | |
 
 Agreement figures go in `extraction/evaluation.md`, not here.
