@@ -10,7 +10,7 @@ Rules for what to label are in `codebook.md`; this section only says how to work
 
 **Setup**
 
-1. Copy the tables into your own folder: `cp -r data extraction/pilot/annotator-X` (X = A, B or C). Edit only your copy, and write only in your own section of this log.
+1. Run `git pull` first, so that `data/translation_lines.csv` holds the shared alignment. Then copy the tables into your own folder: `cp -r data extraction/pilot/annotator-X` (X = A, B or C). Edit only your copy, and write only in your own section of this log.
 2. Check your copy at any time with `python3 data/check_data.py extraction/pilot/annotator-X`.
 3. Every row gets `annotation_method=Manual` and your `annotator` code.
 4. Read the English text only from `extraction/source-translations/` (run `python3 extraction/fetch_translations.py` if it is empty). In the tables, quote at most 8 words.
@@ -20,7 +20,7 @@ Rules for what to label are in `codebook.md`; this section only says how to work
 
 | Step | Table | What to do |
 |------|-------|------------|
-| 1 | `translation_lines.csv` | Align each English line to the Chinese line(s) it renders. One-to-many and many-to-one are allowed. |
+| 1 | `translation_lines.csv` | **Already done by B for the four pilot poems** (shared, in `data/`). Use it as it is; do not align again. If you think a row is wrong, do not edit it: log it in your section of this log. |
 | 2 | `images.csv`, `realizations.csv` (zh) | Mark source images (`codebook.md` sections 1-6). |
 | 3 | `realizations.csv` (en) | Mark the English word or phrase for each source image. |
 | 4 | `renderings.csv` | One row per source image: outcome (section 7), symbolism facets. |
