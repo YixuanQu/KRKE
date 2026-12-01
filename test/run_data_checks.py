@@ -55,6 +55,7 @@ def m_no_outcome(t):       row(t, "renderings", "r1")["outcome"] = ""
 def m_no_annotator(t):     row(t, "realizations", "z1_moon")["annotator"] = ""
 def m_bad_url(t):          row(t, "translations", "jingyesi_en")["source_url"] = "https://example.com/x"
 def m_neither(t):          row(t, "renderings", "r5")["target_realization_id"] = ""
+def m_no_basis(t):         row(t, "translations", "jingyesi_en")["translator_basis"] = ""
 
 MUTATIONS = [
     ("unknown poem_id", m_unknown_poem, "unknown poem_id"),
@@ -73,6 +74,7 @@ MUTATIONS = [
     ("annotation without annotator", m_no_annotator, "missing value in 'annotator'"),
     ("source_url not from cn-poetry.com", m_bad_url, "cn-poetry.com address"),
     ("neither source nor target (N3)", m_neither, "(N3)"),
+    ("translation without translator_basis", m_no_basis, "missing value in 'translator_basis'"),
 ]
 
 

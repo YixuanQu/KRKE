@@ -42,7 +42,7 @@
 :Translation a owl:Class ;
     rdfs:subClassOf :Text ;
     rdfs:label "Translation"@en, "译本"@zh ;
-    rdfs:comment "Plays the role of the 'version' node in S1 (figure 2): one poem, several versions. The project uses a single translation per poem, taken from cn-poetry.com. Record its web address with dcterms:source and its licence (CC BY-NC 4.0) with dcterms:license; credit the site when quoting."@en .
+    rdfs:comment "Plays the role of the 'version' node in S1 (figure 2): one poem, several versions. The project uses one translation per poem, taken from cn-poetry.com; translators differ between poems. Record its web address with dcterms:source and its licence (CC BY-NC 4.0) with dcterms:license; credit the site when quoting."@en .
 
 :Line a owl:Class ;
     rdfs:label "Line"@en, "诗行"@zh .
@@ -175,7 +175,7 @@ foaf:Person rdfs:label "Person"@en .
     rdfs:comment "Link to CBDB or Wikidata with owl:sameAs."@en .
 :translator a owl:ObjectProperty ; rdfs:label "translator"@en ;
     rdfs:domain :Translation ; rdfs:range foaf:Person ;
-    rdfs:comment "Optional. Record it only where the cn-poetry.com page names one (e.g. 'Poem translator: ...'); otherwise leave it out and do not invent a person."@en .
+    rdfs:comment "Optional. Record it where the cn-poetry.com page names one (e.g. 'Poem translator: ...') or where it has been confirmed against the printed source; otherwise leave it out and do not guess. The basis is given as rdfs:comment on the Translation."@en .
 :translationOf a owl:ObjectProperty ; rdfs:label "translation of"@en ;
     rdfs:domain :Translation ; rdfs:range :Poem .
 :derivedFrom a owl:ObjectProperty ; rdfs:label "derived from"@en ;

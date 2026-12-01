@@ -126,6 +126,8 @@ def build_graph(tables):
             g.add((tr, DCTERMS.date, Literal(r["retrieved_on"], datatype=XSD.date)))
         if r["translator"]:
             g.add((tr, NS.translator, person("", r["translator"])))
+        if r["translator_basis"]:
+            g.add((tr, RDFS.comment, Literal(r["translator_basis"], lang="en")))
         if r["year"]:
             g.add((tr, NS.year, Literal(r["year"], datatype=XSD.gYear)))
     for r in tables["translation_lines"]["rows"]:

@@ -14,8 +14,8 @@ The validator checks columns, unique IDs, references between tables, line number
 | File | Content | Status |
 |------|---------|--------|
 | `poems.csv` | 20 poems: titles, poet, genre, line count | filled |
-| `lines.csv` | 100 Chinese lines; line-level feature columns (`connection_mode`, `connecting_device`, `has_emotional_turn`, `turn_description`, `has_parallelism`, `paradoxical_logic`) | text filled, features empty |
-| `translations.csv` | One row per poem: cn-poetry.com address, licence, retrieval date, translator if the page names one | filled |
+| `lines.csv` | 110 Chinese lines; line-level feature columns (`connection_mode`, `connecting_device`, `has_emotional_turn`, `turn_description`, `has_parallelism`, `paradoxical_logic`) | text filled, features empty |
+| `translations.csv` | One row per poem: cn-poetry.com address, licence stated by the site, retrieval date, translator where known, and `translator_basis` (required: how the translator was established, or why it is unknown) | filled |
 | `translation_lines.csv` | Translation lines aligned to source lines; only a short quotation (at most 8 words), the full text stays local (`extraction/source-translations/`) | empty |
 | `images.csv` | Image concepts | empty |
 | `realizations.csv` | Image realizations in source and translation lines | empty |
@@ -26,12 +26,12 @@ IDs: `<poem>_zh` is the Chinese text, `<poem>_en` the translation, `<poem>_zh_L<
 
 Chinese text was copied on 2026-12-01 from the simplified-character version on cn-poetry.com (the poems themselves are public domain). Lines are split at punctuation; punctuation is not stored.
 
-English texts: kept locally in `extraction/source-translations/` (git-ignored, recreate with `python3 extraction/fetch_translations.py`). Only poems whose page names no translator are in the set: 蝉 (李商隐) and 夏日南亭怀辛大 named one (Xu Yuan-chong, Kiang Kanghu) and were replaced by 虞世南《蝉》 and 李白《客中行》. Leave `translator` empty.
+English texts: kept locally in `extraction/source-translations/` (git-ignored, recreate with `python3 extraction/fetch_translations.py`). Translators: two pages name one (李商隐《蝉》: Xu Yuan-chong; 夏日南亭怀辛大: Kiang Kanghu), and `translator` is filled for those. The other 18 pages name no translator, so `translator` is empty; `translator_basis` says whether the wording appears to match Witter Bynner's *The Jade Mountain* (1929). Fill `translator` for those only after checking the book, and cite the edition and page in `translator_basis`.
 
 Rules:
 
 - Every annotation records its method (`Manual`, `LLMDrafted`, `HumanVerified`).
-- English text comes only from cn-poetry.com (CC BY-NC 4.0). Every `Translation` carries `dcterms:source` (web address) and `dcterms:license`; credit the site when publishing. Record the translator only where the page names one; do not invent a translator or year.
+- English text comes only from cn-poetry.com (CC BY-NC 4.0). Every `Translation` carries `dcterms:source` (web address) and `dcterms:license`; credit the site when publishing. Record a translator only where the page names one or the printed source confirms it, always with a `translator_basis`; do not guess a translator or year.
 - Annotator disagreements are settled in the spreadsheet; the graph holds only the final value. Keep the agreement report in `extraction/evaluation.md`.
 - First version: annotate only the labels that Core questions need; leave Stretch labels empty.
 - Run `python3 test/run_queries.py` after changes. Invented data stays in `test/`, never here.

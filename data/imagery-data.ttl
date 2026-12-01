@@ -14,21 +14,37 @@
     rdfs:label "Imagery in Tang poems: annotation data (generated from data/*.csv)"@en ;
     owl:imports <https://example.org/imagery> .
 
-line:chan_yushinan_zh_L1 a :Line ;
+line:chan_zh_L1 a :Line ;
     :lineNumber 1 ;
-    :text "垂緌饮清露"@zh .
+    :text "本以高难饱"@zh .
 
-line:chan_yushinan_zh_L2 a :Line ;
+line:chan_zh_L2 a :Line ;
     :lineNumber 2 ;
-    :text "流响出疏桐"@zh .
+    :text "徒劳恨费声"@zh .
 
-line:chan_yushinan_zh_L3 a :Line ;
+line:chan_zh_L3 a :Line ;
     :lineNumber 3 ;
-    :text "居高声自远"@zh .
+    :text "五更疏欲断"@zh .
 
-line:chan_yushinan_zh_L4 a :Line ;
+line:chan_zh_L4 a :Line ;
     :lineNumber 4 ;
-    :text "非是藉秋风"@zh .
+    :text "一树碧无情"@zh .
+
+line:chan_zh_L5 a :Line ;
+    :lineNumber 5 ;
+    :text "薄宦梗犹泛"@zh .
+
+line:chan_zh_L6 a :Line ;
+    :lineNumber 6 ;
+    :text "故园芜已平"@zh .
+
+line:chan_zh_L7 a :Line ;
+    :lineNumber 7 ;
+    :text "烦君最相警"@zh .
+
+line:chan_zh_L8 a :Line ;
+    :lineNumber 8 ;
+    :text "我亦举家清"@zh .
 
 line:chunwang_zh_L1 a :Line ;
     :lineNumber 1 ;
@@ -190,22 +206,6 @@ line:jingyesi_zh_L4 a :Line ;
     :lineNumber 4 ;
     :text "低头思故乡"@zh .
 
-line:kezhongxing_zh_L1 a :Line ;
-    :lineNumber 1 ;
-    :text "兰陵美酒郁金香"@zh .
-
-line:kezhongxing_zh_L2 a :Line ;
-    :lineNumber 2 ;
-    :text "玉椀盛来琥珀光"@zh .
-
-line:kezhongxing_zh_L3 a :Line ;
-    :lineNumber 3 ;
-    :text "但使主人能醉客"@zh .
-
-line:kezhongxing_zh_L4 a :Line ;
-    :lineNumber 4 ;
-    :text "不知何处是他乡"@zh .
-
 line:niaomingjian_zh_L1 a :Line ;
     :lineNumber 1 ;
     :text "人闲桂花落"@zh .
@@ -318,6 +318,46 @@ line:xiangsi_zh_L4 a :Line ;
     :lineNumber 4 ;
     :text "此物最相思"@zh .
 
+line:xiariannantingxinda_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "山光忽西落"@zh .
+
+line:xiariannantingxinda_zh_L10 a :Line ;
+    :lineNumber 10 ;
+    :text "中宵劳梦想"@zh .
+
+line:xiariannantingxinda_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "池月渐东上"@zh .
+
+line:xiariannantingxinda_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "散发乘夕凉"@zh .
+
+line:xiariannantingxinda_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "开轩卧闲敞"@zh .
+
+line:xiariannantingxinda_zh_L5 a :Line ;
+    :lineNumber 5 ;
+    :text "荷风送香气"@zh .
+
+line:xiariannantingxinda_zh_L6 a :Line ;
+    :lineNumber 6 ;
+    :text "竹露滴清响"@zh .
+
+line:xiariannantingxinda_zh_L7 a :Line ;
+    :lineNumber 7 ;
+    :text "欲取鸣琴弹"@zh .
+
+line:xiariannantingxinda_zh_L8 a :Line ;
+    :lineNumber 8 ;
+    :text "恨无知音赏"@zh .
+
+line:xiariannantingxinda_zh_L9 a :Line ;
+    :lineNumber 9 ;
+    :text "感此怀故人"@zh .
+
 line:yeyujibei_zh_L1 a :Line ;
     :lineNumber 1 ;
     :text "君问归期未有期"@zh .
@@ -418,37 +458,31 @@ per:he-zhizhang a foaf:Person ;
     rdfs:label "He Zhizhang"@en,
         "贺知章"@zh .
 
-per:li-shangyin a foaf:Person ;
-    rdfs:label "Li Shangyin"@en,
-        "李商隐"@zh .
+per:kiang-kanghu a foaf:Person ;
+    rdfs:label "Kiang Kanghu"@en .
 
 per:liu-zongyuan a foaf:Person ;
     rdfs:label "Liu Zongyuan"@en,
         "柳宗元"@zh .
 
-per:meng-haoran a foaf:Person ;
-    rdfs:label "Meng Haoran"@en,
-        "孟浩然"@zh .
-
 per:wen-tingyun a foaf:Person ;
     rdfs:label "Wen Tingyun"@en,
         "温庭筠"@zh .
 
-per:yu-shinan a foaf:Person ;
-    rdfs:label "Yu Shinan"@en,
-        "虞世南"@zh .
+per:xu-yuan-chong a foaf:Person ;
+    rdfs:label "Xu Yuan-chong"@en .
 
 per:zhang-ji a foaf:Person ;
     rdfs:label "Zhang Ji"@en,
         "张继"@zh .
 
-poem:chan_yushinan a :Poem ;
-    rdfs:label "To the Cicada"@en,
+poem:chan a :Poem ;
+    rdfs:label "A Cicada"@en,
         "蝉"@zh ;
-    :author per:yu-shinan ;
-    :genre "五言绝句" ;
-    :hasText txt:chan_yushinan_zh,
-        tr:chan_yushinan_en .
+    :author per:li-shangyin ;
+    :genre "五言律诗" ;
+    :hasText txt:chan_zh,
+        tr:chan_en .
 
 poem:chunwang a :Poem ;
     rdfs:label "A Spring View"@en,
@@ -514,14 +548,6 @@ poem:jingyesi a :Poem ;
     :hasText txt:jingyesi_zh,
         tr:jingyesi_en .
 
-poem:kezhongxing a :Poem ;
-    rdfs:label "While Journeying"@en,
-        "客中行"@zh ;
-    :author per:li-bai ;
-    :genre "七言绝句" ;
-    :hasText txt:kezhongxing_zh,
-        tr:kezhongxing_en .
-
 poem:niaomingjian a :Poem ;
     rdfs:label "Birds Calling in the Ravine"@en,
         "鸟鸣涧"@zh ;
@@ -561,6 +587,14 @@ poem:xiangsi a :Poem ;
     :genre "五言绝句" ;
     :hasText txt:xiangsi_zh,
         tr:xiangsi_en .
+
+poem:xiariannantingxinda a :Poem ;
+    rdfs:label "Thinking of Xin in South Pavilion on a Summer's Day"@en,
+        "夏日南亭怀辛大"@zh ;
+    :author per:meng-haoran ;
+    :genre "五言古诗" ;
+    :hasText txt:xiariannantingxinda_zh,
+        tr:xiariannantingxinda_en .
 
 poem:yeyujibei a :Poem ;
     rdfs:label "Note On a Rainy Night to a Friend in the North"@en,
@@ -602,11 +636,15 @@ poem:zhulikuan a :Poem ;
     :hasText txt:zhulikuan_zh,
         tr:zhulikuan_en .
 
-txt:chan_yushinan_zh a :SourceText ;
-    :hasLine line:chan_yushinan_zh_L1,
-        line:chan_yushinan_zh_L2,
-        line:chan_yushinan_zh_L3,
-        line:chan_yushinan_zh_L4 .
+txt:chan_zh a :SourceText ;
+    :hasLine line:chan_zh_L1,
+        line:chan_zh_L2,
+        line:chan_zh_L3,
+        line:chan_zh_L4,
+        line:chan_zh_L5,
+        line:chan_zh_L6,
+        line:chan_zh_L7,
+        line:chan_zh_L8 .
 
 txt:chunwang_zh a :SourceText ;
     :hasLine line:chunwang_zh_L1,
@@ -664,12 +702,6 @@ txt:jingyesi_zh a :SourceText ;
         line:jingyesi_zh_L3,
         line:jingyesi_zh_L4 .
 
-txt:kezhongxing_zh a :SourceText ;
-    :hasLine line:kezhongxing_zh_L1,
-        line:kezhongxing_zh_L2,
-        line:kezhongxing_zh_L3,
-        line:kezhongxing_zh_L4 .
-
 txt:niaomingjian_zh a :SourceText ;
     :hasLine line:niaomingjian_zh_L1,
         line:niaomingjian_zh_L2,
@@ -708,6 +740,18 @@ txt:xiangsi_zh a :SourceText ;
         line:xiangsi_zh_L3,
         line:xiangsi_zh_L4 .
 
+txt:xiariannantingxinda_zh a :SourceText ;
+    :hasLine line:xiariannantingxinda_zh_L1,
+        line:xiariannantingxinda_zh_L10,
+        line:xiariannantingxinda_zh_L2,
+        line:xiariannantingxinda_zh_L3,
+        line:xiariannantingxinda_zh_L4,
+        line:xiariannantingxinda_zh_L5,
+        line:xiariannantingxinda_zh_L6,
+        line:xiariannantingxinda_zh_L7,
+        line:xiariannantingxinda_zh_L8,
+        line:xiariannantingxinda_zh_L9 .
+
 txt:yeyujibei_zh a :SourceText ;
     :hasLine line:yeyujibei_zh_L1,
         line:yeyujibei_zh_L2,
@@ -742,129 +786,159 @@ txt:zhulikuan_zh a :SourceText ;
         line:zhulikuan_zh_L3,
         line:zhulikuan_zh_L4 .
 
-tr:chan_yushinan_en a :Translation ;
+tr:chan_en a :Translation ;
     dcterms:date "2026-12-01"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
-    dcterms:source <https://www.cn-poetry.com/yu-shinan/to-the-cicada/> ;
-    :translationOf poem:chan_yushinan .
+    dcterms:source <https://www.cn-poetry.com/li-shangyin/a-cicada/> ;
+    rdfs:comment "Page credit: \"Poem translator:Xu Yuan-chong (许渊冲)\" (checked 2026-12-01)."@en ;
+    :translationOf poem:chan ;
+    :translator per:xu-yuan-chong .
 
 tr:chunwang_en a :Translation ;
     dcterms:date "2026-12-01"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     dcterms:source <https://www.cn-poetry.com/du-fu/a-spring-view/> ;
+    rdfs:comment "No translator named on the page (checked 2026-12-01). Wording appears to match Witter Bynner, The Jade Mountain (1929); not yet checked against a printed copy."@en ;
     :translationOf poem:chunwang .
 
 tr:chunxiao_en a :Translation ;
     dcterms:date "2026-12-01"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     dcterms:source <https://www.cn-poetry.com/meng-haoran/a-spring-morning/> ;
+    rdfs:comment "No translator named on the page (checked 2026-12-01). Wording appears to match Witter Bynner, The Jade Mountain (1929); not yet checked against a printed copy."@en ;
     :translationOf poem:chunxiao .
 
 tr:denggao_en a :Translation ;
     dcterms:date "2026-12-01"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     dcterms:source <https://www.cn-poetry.com/du-fu/a-long-climb-climbing-high/> ;
+    rdfs:comment "No translator named on the page (checked 2026-12-01). Wording appears to match Witter Bynner, The Jade Mountain (1929); not yet checked against a printed copy."@en ;
     :translationOf poem:denggao .
 
 tr:fengqiaoyebo_en a :Translation ;
     dcterms:date "2026-12-01"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     dcterms:source <https://www.cn-poetry.com/zhang-ji/a-night-mooring-near-maple-bridge/> ;
+    rdfs:comment "No translator named on the page (checked 2026-12-01). Wording appears to match Witter Bynner, The Jade Mountain (1929); not yet checked against a printed copy."@en ;
     :translationOf poem:fengqiaoyebo .
 
 tr:guohuaqinggong_en a :Translation ;
     dcterms:date "2026-12-01"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     dcterms:source <https://www.cn-poetry.com/du-mu/the-spring-palace-i/> ;
+    rdfs:comment "No translator named on the page (checked 2026-12-01). Translator not identified."@en ;
     :translationOf poem:guohuaqinggong .
 
 tr:huanghelousong_en a :Translation ;
     dcterms:date "2026-12-01"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     dcterms:source <https://www.cn-poetry.com/li-bai/a-farewell-to-meng-haoran-on-his-way-to-yangzhou/> ;
+    rdfs:comment "No translator named on the page (checked 2026-12-01). Wording appears to match Witter Bynner, The Jade Mountain (1929); not yet checked against a printed copy."@en ;
     :translationOf poem:huanghelousong .
 
 tr:jiangxue_en a :Translation ;
     dcterms:date "2026-12-01"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     dcterms:source <https://www.cn-poetry.com/liu-zongyuan/river-snow/> ;
+    rdfs:comment "No translator named on the page (checked 2026-12-01). Wording appears to match Witter Bynner, The Jade Mountain (1929); not yet checked against a printed copy."@en ;
     :translationOf poem:jiangxue .
 
 tr:jingyesi_en a :Translation ;
     dcterms:date "2026-12-01"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     dcterms:source <https://www.cn-poetry.com/li-bai/thoughts-in-the-silent-night/> ;
+    rdfs:comment "No translator named on the page (checked 2026-12-01). Wording appears to match Witter Bynner, The Jade Mountain (1929); not yet checked against a printed copy."@en ;
     :translationOf poem:jingyesi .
-
-tr:kezhongxing_en a :Translation ;
-    dcterms:date "2026-12-01"^^xsd:date ;
-    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
-    dcterms:source <https://www.cn-poetry.com/li-bai/while-journeying/> ;
-    :translationOf poem:kezhongxing .
 
 tr:niaomingjian_en a :Translation ;
     dcterms:date "2026-12-01"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     dcterms:source <https://www.cn-poetry.com/wang-wei/birds-calling-in-the-ravine/> ;
+    rdfs:comment "No translator named on the page (checked 2026-12-01). Translator not identified."@en ;
     :translationOf poem:niaomingjian .
 
 tr:qiuxi_en a :Translation ;
     dcterms:date "2026-12-01"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     dcterms:source <https://www.cn-poetry.com/du-mu/in-the-autumn-night/> ;
+    rdfs:comment "No translator named on the page (checked 2026-12-01). Wording appears to match Witter Bynner, The Jade Mountain (1929); not yet checked against a printed copy."@en ;
     :translationOf poem:qiuxi .
 
 tr:shangshanzaoxing_en a :Translation ;
     dcterms:date "2026-12-01"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     dcterms:source <https://www.cn-poetry.com/wen-tingyun/early-departure-at-shang-mountain/> ;
+    rdfs:comment "No translator named on the page (checked 2026-12-01). Translator not identified."@en ;
     :translationOf poem:shangshanzaoxing .
 
 tr:shanjuqiuming_en a :Translation ;
     dcterms:date "2026-12-01"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     dcterms:source <https://www.cn-poetry.com/wang-wei/an-autumn-evening-in-the-mountains/> ;
+    rdfs:comment "No translator named on the page (checked 2026-12-01). Wording appears to match Witter Bynner, The Jade Mountain (1929); not yet checked against a printed copy."@en ;
     :translationOf poem:shanjuqiuming .
 
 tr:xiangsi_en a :Translation ;
     dcterms:date "2026-12-01"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     dcterms:source <https://www.cn-poetry.com/wang-wei/lovesickness/> ;
+    rdfs:comment "No translator named on the page (checked 2026-12-01). Wording appears to match Witter Bynner, The Jade Mountain (1929); not yet checked against a printed copy."@en ;
     :translationOf poem:xiangsi .
+
+tr:xiariannantingxinda_en a :Translation ;
+    dcterms:date "2026-12-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dcterms:source <https://www.cn-poetry.com/meng-haoran/thinking-of-xin-in-south-pavilion-on-a-summers-day/> ;
+    rdfs:comment "Page credit: \"Poem translator: Kiang Kanghu\" (checked 2026-12-01). Kiang Kanghu worked with Witter Bynner on The Jade Mountain (1929); not yet checked against the book."@en ;
+    :translationOf poem:xiariannantingxinda ;
+    :translator per:kiang-kanghu .
 
 tr:yeyujibei_en a :Translation ;
     dcterms:date "2026-12-01"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     dcterms:source <https://www.cn-poetry.com/li-shangyin/note-on-a-rainy-night-to-a-friend-in-the-north/> ;
+    rdfs:comment "No translator named on the page (checked 2026-12-01). Wording appears to match Witter Bynner, The Jade Mountain (1929); not yet checked against a printed copy."@en ;
     :translationOf poem:yeyujibei .
 
 tr:yongliu_en a :Translation ;
     dcterms:date "2026-12-01"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     dcterms:source <https://www.cn-poetry.com/he-zhizhang/an-ode-to-the-willow/> ;
+    rdfs:comment "No translator named on the page (checked 2026-12-01). Translator not identified."@en ;
     :translationOf poem:yongliu .
 
 tr:yueyeyishedi_en a :Translation ;
     dcterms:date "2026-12-01"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     dcterms:source <https://www.cn-poetry.com/du-fu/remembering-my-brothers-on-a-moonlight-night/> ;
+    rdfs:comment "No translator named on the page (checked 2026-12-01). Wording appears to match Witter Bynner, The Jade Mountain (1929); not yet checked against a printed copy."@en ;
     :translationOf poem:yueyeyishedi .
 
 tr:zaofabaidicheng_en a :Translation ;
     dcterms:date "2026-12-01"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     dcterms:source <https://www.cn-poetry.com/li-bai/early-departure-from-baidi-city/> ;
+    rdfs:comment "No translator named on the page (checked 2026-12-01). Translator not identified."@en ;
     :translationOf poem:zaofabaidicheng .
 
 tr:zhulikuan_en a :Translation ;
     dcterms:date "2026-12-01"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     dcterms:source <https://www.cn-poetry.com/wang-wei/in-a-retreat-among-bamboos/> ;
+    rdfs:comment "No translator named on the page (checked 2026-12-01). Wording appears to match Witter Bynner, The Jade Mountain (1929); not yet checked against a printed copy."@en ;
     :translationOf poem:zhulikuan .
 
 per:du-mu a foaf:Person ;
     rdfs:label "Du Mu"@en,
         "杜牧"@zh .
+
+per:li-shangyin a foaf:Person ;
+    rdfs:label "Li Shangyin"@en,
+        "李商隐"@zh .
+
+per:meng-haoran a foaf:Person ;
+    rdfs:label "Meng Haoran"@en,
+        "孟浩然"@zh .
 
 per:du-fu a foaf:Person ;
     rdfs:label "Du Fu"@en,

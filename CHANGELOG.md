@@ -15,6 +15,10 @@
 - Two poems whose page names a translator (李商隐《蝉》, 夏日南亭怀辛大) replaced by 虞世南《蝉》 and 李白《客中行》; the pilot set is now 100 Chinese lines.
 - English texts are fetched into a git-ignored local folder (`extraction/source-translations/`); the repository holds only links and short quotations until the site confirms provenance. `fetch_translations.py` reports an error for a page that names a translator.
 
+- Phase 0 (translators). Reverted the poem swap: 李商隐《蝉》 (`chan`) and 夏日南亭怀辛大 (`xiariannantingxinda`) are back in the set, 虞世南《蝉》 and 李白《客中行》 are out; Chinese text restored exactly as in commit 22425a8 (checked against cn-poetry.com on 2026-12-01). The pilot set is again 110 Chinese lines.
+- A translator named on a page is no longer a reason to drop a poem. `translations.csv`: `translator` filled for the two credited pages (Xu Yuan-chong, Kiang Kanghu); new required column `translator_basis` for every poem (13 pages appear to match Witter Bynner's *The Jade Mountain*, 1929, still to be confirmed against the book; 5 unidentified). Validator, converter (`rdfs:comment` on the `Translation`), fixture and a new broken-variant test updated. `fetch_translations.py` records the page's translator credit instead of failing.
+- Documents and ontology comments updated to match.
+
 ## 0.1.0 (draft)
 
 - Theory synthesis and annotation scheme (`docs/imagery-theory-synthesis.md`).

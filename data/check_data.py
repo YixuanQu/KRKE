@@ -23,7 +23,8 @@ TABLES = {
     "poems": (["poem_id", "title_zh", "title_en_site", "poet_zh", "poet_en", "genre_zh", "line_count", "dynasty"], "poem_id"),
     "lines": (["line_id", "poem_id", "text_id", "line_no", "text_zh", "connection_mode", "connecting_device",
                "has_emotional_turn", "turn_description", "has_parallelism", "paradoxical_logic"], "line_id"),
-    "translations": (["translation_id", "poem_id", "source_url", "translator", "year", "license", "retrieved_on"], "translation_id"),
+    "translations": (["translation_id", "poem_id", "source_url", "translator", "translator_basis", "year", "license",
+                      "retrieved_on"], "translation_id"),
     "translation_lines": (["line_id", "translation_id", "line_no", "aligns_to_line_id", "short_quote"], "line_id"),
     "images": (["image_id", "label_zh", "label_en", "referent_category", "symbolism", "conventional_connotation",
                 "allusion_source", "wikidata_or_wordnet"], "image_id"),
@@ -60,7 +61,7 @@ BOOLEANS = {
 REQUIRED = {
     "poems": ["title_zh", "poet_zh", "poet_en", "line_count"],
     "lines": ["poem_id", "text_id", "line_no", "text_zh"],
-    "translations": ["poem_id", "source_url", "license"],
+    "translations": ["poem_id", "source_url", "translator_basis", "license"],
     "translation_lines": ["translation_id", "line_no"],
     "images": ["label_zh"],
     "realizations": ["text_id", "line_id", "image_id", "surface_form", "lang", "annotation_method", "annotator"],

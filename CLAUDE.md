@@ -23,7 +23,7 @@ Open `ontology/imagery.ttl` in Protégé; `test/catalog-v001.xml` resolves the i
 - `queries/` holds one file per competency question (`A1`, `B1`, ...) and negative queries (`N1`-`N4`). The header comments state the expected row counts; the files are authoritative, the sketches in `docs/competency-questions.md` are copies.
 - Modality and tone shifts are **derived** by comparing source and target realizations, not stored. An omitted image has no target realization; an added image has no source realization.
 - Outcome and facet values are the project's own derivation, to be tested on the pilot (`extraction/codebook-outcome.md`).
-- One English translation per poem, from cn-poetry.com (CC BY-NC 4.0). The `Translation` records `dcterms:source` and `dcterms:license`; `translator` only where the page names one.
+- One English translation per poem, taken from cn-poetry.com; translators differ between poems. The `Translation` records `dcterms:source`, `dcterms:license` (the licence the site states), `translator` where the page names one or the printed source confirms it, and `translator_basis` (required: how the translator was established, or why it is unknown).
 
 ## Code Style & Conventions
 
@@ -35,13 +35,13 @@ Open `ontology/imagery.ttl` in Protégé; `test/catalog-v001.xml` resolves the i
 ## Common Tasks
 
 - **Run tests**: `python3 test/run_queries.py` and `python3 test/run_data_checks.py`. After changing a query, update its `# Test data rows:` header and commit the regenerated `test/results/*.csv`.
-- **Fetch English texts**: `python3 extraction/fetch_translations.py` (writes `extraction/source-translations/`, local only; 3 s between requests; it reports an error for a page that names a translator).
+- **Fetch English texts**: `python3 extraction/fetch_translations.py` (writes `extraction/source-translations/`, local only; 3 s between requests; it records the translator credit shown on the page).
 - **Annotate a poem**: copy `case-notes/_TEMPLATE.md`, fill the CSV tables, run `python3 data/csv_to_rdf.py` (validates, then regenerates the Turtle), then both test scripts.
 
 ## Copyright (important)
 
 - Chinese Tang poems are public domain.
-- Do **not** commit or publish full English translations. `extraction/source-translations/` and `sources/*.pdf` are git-ignored. The site states CC BY-NC 4.0 but has not confirmed provenance; some texts may be reworked from earlier published translations. Use only poems whose cn-poetry.com page names **no** translator.
+- Do **not** commit or publish full English translations. `extraction/source-translations/` and `sources/*.pdf` are git-ignored. The site states CC BY-NC 4.0 but has not confirmed provenance; the site's Translators page names Witter Bynner, Kiang Kanghu, Arthur Waley and Herbert A. Giles as sources, and many texts appear to be Bynner's (*The Jade Mountain*, 1929; still under copyright in the EU). A translator named on a page is recorded in `data/translations.csv`; it is not a reason to drop the poem.
 - `sources/*.pdf` (the theory books and articles) are git-ignored and must never be committed.
 - Quotations from translations inside the CSV tables stay short (at most 8 words).
 
@@ -57,4 +57,4 @@ Open `ontology/imagery.ttl` in Protégé; `test/catalog-v001.xml` resolves the i
 - Namespace is a placeholder; no `LICENSE` or author list yet.
 - No SHACL shapes; no axioms beyond domain, range and one functional property.
 - Core queries A2, A3, A4, C1, C2, E3 are not written yet.
-- Provenance of the cn-poetry.com translations should be confirmed with the site (some may be reworked from earlier published translations).
+- Translators: confirm the 13 tentative Witter Bynner attributions against *The Jade Mountain* (cite edition and page in `translator_basis`) and try to identify the 5 unidentified ones (see `data/translations.csv`).
