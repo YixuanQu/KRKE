@@ -1,0 +1,6 @@
+rendering_id,translation_id,source_realization_id,target_realization_id,outcome,symbolism_lost,symbolism_explained,annotation_method,annotator,note
+r1,jingyesi_en,z1_moon,e1_light,Substituted,,,Manual,test,
+r2,jingyesi_en,z2_frost,e2_frost,Retained,,,Manual,test,
+r3,jingyesi_en,z3_moon,,Omitted,,,Manual,test,
+r4,jingyesi_en,z4_home,e4_home,Retained,,,Manual,test,
+r5,jingyesi_en,,e4_roof,Added,,,Manual,test,

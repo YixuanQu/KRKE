@@ -89,7 +89,7 @@ Supplementary poems, also found on the site (images they add that the first seve
 | 夜雨寄北 | `li-shangyin/note-on-a-rainy-night-to-a-friend-in-the-north` | 雨, 秋池, 烛 (again), repetition as connecting device |
 | 相思 | `wang-wei/lovesickness` | 红豆 (conventional symbol) |
 | 春望 | `du-fu/a-spring-view` | 草木, 花溅泪, 鸟惊心 (personification), 烽火, 家书; war and society |
-| 蝉 | `li-shangyin/a-cicada` | 蝉 (personal symbol, self-comparison), 树, 故园 |
+| 蝉 (虞世南) | `yu-shinan/to-the-cicada` | 蝉 (conventional symbol of integrity), 清露, 疏桐; replaces 李商隐《蝉》, whose page names a translator |
 | 鸟鸣涧 | `wang-wei/birds-calling-in-the-ravine` | 桂花, 山鸟, 春涧; sound against silence |
 | 山居秋暝 | `wang-wei/an-autumn-evening-in-the-mountains` | 松, 清泉, 竹, 浣女, 莲, 渔舟; parallelism |
 | 竹里馆 | `wang-wei/in-a-retreat-among-bamboos` | 幽篁, 琴, 长啸; 月 again |
@@ -97,11 +97,11 @@ Supplementary poems, also found on the site (images they add that the first seve
 | 黄鹤楼送孟浩然之广陵 | `li-bai/a-farewell-to-meng-haoran-on-his-way-to-yangzhou` | 烟花, 孤帆, 长江; farewell |
 | 枫桥夜泊 | `zhang-ji/a-night-mooring-near-maple-bridge` | 乌啼, 江枫, 渔火, 寒山寺钟声 (sound reaching the boat), 愁眠; 月/霜 again |
 | 月夜忆舍弟 | `du-fu/remembering-my-brothers-on-a-moonlight-night` | 戍鼓, 雁 (conventional symbol), 露, 月是故乡明; frontier war, family |
-| 夏日南亭怀辛大 | `meng-haoran/thinking-of-xin-in-south-pavilion-on-a-summers-day` | 荷风送香气 (**olfactory**), 竹露滴清响, 夕凉 (tactile), 池月, 鸣琴 |
+| 客中行 | `li-bai/while-journeying` | 兰陵美酒, 郁金香 (**olfactory**, also taste), 玉椀, 琥珀光; replaces 夏日南亭怀辛大, whose page names a translator |
 
-Careful: the site's "Deer Enclosure" (`wang-wei/deer-enclosure`) is 木兰柴, not 鹿柴. Check the Chinese text on each page before use. Reserve candidates seen on the site (not in the set): 渭城曲 (`wang-wei/a-song-at-weicheng`), 凉州词二首·其一 (`wang-han/a-song-of-liangzhou`), and frontier, wine and Zen poems: 关山月 (`li-bai/the-moon-at-the-fortified-pass`), 将进酒 (`li-bai/invitation-to-wine`), 山中问答 (`li-bai/question-and-answer-in-the-mountains`).
+Careful: the site's "Deer Enclosure" (`wang-wei/deer-enclosure`) is 木兰柴, not 鹿柴. Check the Chinese text on each page before use. Reserve candidates seen on the site (not in the set; check for a translator credit first): 李商隐《蝉》 and 夏日南亭怀辛大 (both credited, so excluded), 渭城曲 (`wang-wei/a-song-at-weicheng`), 凉州词二首·其一 (`wang-han/a-song-of-liangzhou`), and frontier, wine and Zen poems: 关山月 (`li-bai/the-moon-at-the-fortified-pass`), 将进酒 (`li-bai/invitation-to-wine`), 山中问答 (`li-bai/question-and-answer-in-the-mountains`).
 
-Licence note: the site footer states CC BY-NC 4.0, but its Copyright page says translations are "curated and refined" by the editorial team "unless otherwise stated". Most pages show no translator; some do (e.g. 夏日南亭怀辛大: "Poem translator: Kiang Kanghu"), so record `translator` where the page names one. Some English texts may be reworked from earlier published translations. Before publishing full text, ask the site (Contact page) about provenance, or store only short quotations and the link.
+Licence note: the site footer states CC BY-NC 4.0, but its Copyright page says translations are "curated and refined" by the editorial team "unless otherwise stated", and the site has not confirmed where they come from. Poems whose page names a translator are excluded from the set (two were found and replaced: 蝉 by 李商隐 and 夏日南亭怀辛大). An unnamed translator does not prove the text is free of third-party rights, so the full English texts stay in a git-ignored local folder and the repository holds only links and short quotations.
 
 ## Sketch queries
 

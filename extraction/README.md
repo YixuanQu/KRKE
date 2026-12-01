@@ -19,4 +19,4 @@ Rules:
 - Report agreement at least for `contextualTone`, `hasEmotionalTurn` and `outcome`.
 - The LLM sees the Chinese text and the cn-poetry.com translation only; it does not decide the final label.
 
-English texts: run `python3 extraction/fetch_translations.py`. The files in `source-translations/` are working copies for annotation and LLM drafting; they are git-ignored because the translations may be third-party copyright. Quote only short phrases in the repository.
+English texts: run `python3 extraction/fetch_translations.py`. It writes `extraction/source-translations/<poem_id>.txt` (local only, git-ignored; each file has the source address and the licence the site states) and reports an error for a page that names a translator. The folder is empty in a fresh clone: run the script to recreate it.

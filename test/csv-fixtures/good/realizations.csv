@@ -1,0 +1,9 @@
+realization_id,text_id,line_id,image_id,surface_form,lang,sensory_modality,presentation_mode,contextual_tone,annotation_method,annotator,note
+z1_moon,jingyesi_zh,jingyesi_zh_L1,moon,明月,zh,Visual,Descriptive,Lonely,Manual,test,TEST DATA
+z2_frost,jingyesi_zh,jingyesi_zh_L2,frost,霜,zh,Visual,Metaphoric,Desolate,Manual,test,
+z3_moon,jingyesi_zh,jingyesi_zh_L3,moon,明月,zh,Visual,Descriptive,Nostalgic,Manual,test,
+z4_home,jingyesi_zh,jingyesi_zh_L4,home,故乡,zh,Bodily,Descriptive,Nostalgic,Manual,test,
+e1_light,jingyesi_en,jingyesi_en_L1,moon,moonlight,en,Visual,Descriptive,Serene,Manual,test,
+e2_frost,jingyesi_en,jingyesi_en_L2,frost,frost,en,Tactile,Metaphoric,Desolate,Manual,test,
+e4_home,jingyesi_en,jingyesi_en_L4,home,home,en,Bodily,Descriptive,Nostalgic,Manual,test,
+e4_roof,jingyesi_en,jingyesi_en_L4,frost,roof,en,Visual,Descriptive,Serene,Manual,test,invented added image

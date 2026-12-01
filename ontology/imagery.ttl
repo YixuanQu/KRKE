@@ -257,6 +257,9 @@ foaf:Person rdfs:label "Person"@en .
     rdfs:comment "Optional. cn-poetry.com gives no year."@en .
 :allusionSource a owl:DatatypeProperty ; rdfs:label "allusion source"@en ;
     rdfs:domain :Image ; rdfs:range xsd:string .
+:genre a owl:DatatypeProperty ; rdfs:label "genre"@en ;
+    rdfs:domain :Poem ; rdfs:range xsd:string ;
+    rdfs:comment "Form of the poem in Chinese, e.g. 五言绝句 or 七言律诗."@en .
 
 :hasEmotionalTurn a owl:DatatypeProperty ; rdfs:label "has emotional turn"@en ;
     rdfs:domain :Line ; rdfs:range xsd:boolean ;

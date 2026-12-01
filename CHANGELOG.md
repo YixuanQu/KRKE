@@ -10,6 +10,10 @@
 - Pilot set of 20 poems chosen (7 from the theory sources, 13 added to cover more images, senses and themes); availability on cn-poetry.com checked.
 - `data/`: `poems.csv`, `lines.csv` (110 Chinese lines) and `translations.csv` filled; headers for the five annotation tables.
 - `extraction/fetch_translations.py` saves the English texts into a git-ignored local folder.
+- `data/check_data.py` (validator) and `data/csv_to_rdf.py` (converter, writes `data/imagery-data.ttl`); `test/run_data_checks.py` with a CSV fixture and 16 broken variants.
+- Ontology: new datatype property `genre` on `Poem`.
+- Two poems whose page names a translator (李商隐《蝉》, 夏日南亭怀辛大) replaced by 虞世南《蝉》 and 李白《客中行》; the pilot set is now 100 Chinese lines.
+- English texts are fetched into a git-ignored local folder (`extraction/source-translations/`); the repository holds only links and short quotations until the site confirms provenance. `fetch_translations.py` reports an error for a page that names a translator.
 
 ## 0.1.0 (draft)
 

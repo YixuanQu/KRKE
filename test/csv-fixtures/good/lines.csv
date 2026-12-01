@@ -1,0 +1,5 @@
+line_id,poem_id,text_id,line_no,text_zh,connection_mode,connecting_device,has_emotional_turn,turn_description,has_parallelism,paradoxical_logic
+jingyesi_zh_L1,jingyesi,jingyesi_zh,1,床前明月光,,,,,,
+jingyesi_zh_L2,jingyesi,jingyesi_zh,2,疑是地上霜,,,,,,
+jingyesi_zh_L3,jingyesi,jingyesi_zh,3,举头望明月,Juxtaposed,Parallelism,,,true,
+jingyesi_zh_L4,jingyesi,jingyesi_zh,4,低头思故乡,,,true,TEST: look up turns into look down,false,

@@ -1,9 +1,10 @@
 """Fetch the English translation of each pilot poem from cn-poetry.com into a LOCAL folder.
 
-The output (extraction/source-translations/) is git-ignored: the texts may be
-under third-party copyright and must not be committed or published. They are
-working copies for annotation and for the LLM drafting step only. Quote only
-short phrases in the repository.
+The output (extraction/source-translations/) is git-ignored. The site states CC BY-NC 4.0,
+but it has not confirmed where the translations come from, so the texts stay on this
+machine: they are working copies for annotation and the LLM drafting step. Only poems
+whose page names no translator belong in the set; the script reports an error if a page
+does name one. Quote only short phrases in the repository.
 
 Reads data/translations.csv (poem_id, source_url). Standard library only.
 Usage (from the repository root):  python3 extraction/fetch_translations.py
@@ -81,9 +82,13 @@ def main():
             print(f"FAIL  {pid}: no English block found")
             bad += 1
             continue
+        if credit:
+            print(f"FAIL  {pid}: the page names a translator ({credit[0]}); replace this poem")
+            bad += 1
+            continue
         header = [f"# {pid}", f"# source: {url}", f"# fetched: {time.strftime('%Y-%m-%d')}",
-                  "# LOCAL WORKING COPY. Do not commit or publish."]
-        header += [f"# credit: {c}" for c in credit]
+                  "# credit: CN-Poetry.com editorial team (translator not named on the page)",
+                  "# licence stated by the site: CC BY-NC 4.0 (provenance unconfirmed)", "# LOCAL WORKING COPY. Do not commit or publish."]
         (OUT / f"{pid}.txt").write_text("\n".join(header + [""] + text) + "\n", encoding="utf-8")
         print(f"OK    {pid:22s} {len(text)} paragraphs")
     print("\nAll fetched." if not bad else f"\n{bad} failed.")

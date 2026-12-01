@@ -4,5 +4,5 @@
 # Source PDFs are scans or copies of copyrighted works. Keep them locally, do not publish them.
 sources/*.pdf
 
-# English translations fetched from cn-poetry.com: working copies only, may be third-party copyright.
+# English translations fetched from cn-poetry.com: local working copies only, third-party rights not confirmed.
 extraction/source-translations/

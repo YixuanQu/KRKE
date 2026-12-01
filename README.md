@@ -10,13 +10,13 @@ Status: draft v0.1. The ontology and queries are in place. The pilot set of 20 p
 | Path | Description |
 |------|-------------|
 | `ontology/imagery.ttl` | The TBox: classes, controlled vocabularies, object and datatype properties. Schema labels are English; Chinese appears as `@zh` labels. |
-| `data/` | The ABox as CSV files (one per ontology class). Poems, Chinese lines and translation sources are filled; annotation tables are empty. See `data/README.md`. |
+| `data/` | The ABox as CSV files (one per ontology class), `check_data.py` (validator), `csv_to_rdf.py` (converter) and the generated `imagery-data.ttl`. Poems, Chinese lines and translation sources are filled; annotation tables are empty. See `data/README.md`. |
 | `queries/` | One SPARQL file per competency question (`A1`, `B1`, ...) and per negative competency question (`N1`-`N4`). Each file has a header with the question, purpose, graph pattern and expected result. |
 | `test/` | Invented test data, deliberately wrong data, a catalog for offline import resolution, a test runner and the stored results. See "Tests" below. |
 | `case-notes/` | One note per annotated poem: which passages, which decisions, and why. Start from `_TEMPLATE.md`. |
 | `docs/imagery-theory-synthesis.md` | Which parts of the imagery theory become labels, and where each label comes from. |
 | `docs/competency-questions.md` | The competency questions, the pilot poems and open design points. |
-| `extraction/` | Prompts, raw LLM output and evaluation of the extraction step, the script that fetches the English texts into a git-ignored local folder, and the outcome codebook. See "Extraction workflow". |
+| `extraction/` | Prompts, raw LLM output and evaluation of the extraction step, the script that fetches the English texts, and the outcome codebook. See "Extraction workflow". |
 | `sources/` | Local copies of the source articles and books (PDF). Git-ignored: they are copyrighted and must not be published. |
 | `CHANGELOG.md` | What changed in each version. |
 
@@ -29,19 +29,22 @@ Open `ontology/imagery.ttl` in [Protégé](https://protege.stanford.edu/). To op
 1. **Collect**: the Chinese text is in `data/lines.csv`; `python3 extraction/fetch_translations.py` saves the English texts into `extraction/source-translations/` (local only, git-ignored).
 2. **Draft**: an LLM proposes image realizations, labels and renderings from the ontology and a few worked examples. Keep the prompt in `extraction/prompts/` and the raw output in `extraction/raw/`.
 3. **Verify**: a person checks every draft against the text. Disagreements are settled in the CSV files; only the final value goes into the graph (`HumanVerified`).
-4. **Convert**: the CSV files are converted into Turtle (`data/imagery-data.ttl`).
+4. **Convert**: `python3 data/check_data.py` validates the CSV files and `python3 data/csv_to_rdf.py` writes `data/imagery-data.ttl` (nothing is written if validation fails).
 5. **Evaluate**: compare drafts with the verified annotations and report agreement in `extraction/evaluation.md`.
 
 ## Tests
 
 ```bash
-python3 test/run_queries.py
+python3 test/run_queries.py       # queries against the ontology and invented test data
+python3 test/run_data_checks.py    # CSV validator and CSV-to-Turtle converter
 ```
 
 The runner needs `rdflib`. It runs every query in `queries/`:
 
 - On `test/example-test-data.ttl` each query must return the row count stated in its header (`# Test data rows: N`). The results are written to `test/results/`.
 - Each negative query (`N*.rq`) must also return the row count stated in `# Bad data rows: N` on `test/bad-test-data.ttl`, which breaks one rule per query. This shows that the negative queries really detect the violation.
+
+`test/run_data_checks.py` checks that the real tables in `data/` are valid and that `data/imagery-data.ttl` is up to date, converts a small invented fixture (`test/csv-fixtures/good`) and runs A1 and N1-N4 on it, and confirms that 16 deliberately broken variants are rejected.
 
 The test data are invented. They exercise the schema and queries; they are not research results.
 
@@ -57,7 +60,7 @@ The repository structure was informed by two earlier course projects (Lector in 
 
 ## Textual materials and copyright
 
-Chinese poems of the Tang period are in the public domain. The English translations come from cn-poetry.com, which publishes them under CC BY-NC 4.0 (check the licence statement in the site footer before publishing). That licence allows non-commercial reuse with credit, so each `Translation` records its web address (`dcterms:source`) and licence (`dcterms:license`), and any published text must credit the site. Most pages do not name the translator; where one is named, record it. The English texts fetched by `extraction/fetch_translations.py` stay in a git-ignored local folder, because some translations may still be under third-party copyright; the repository holds only links and short quotations. Do not copy text from any other source into the repository without checking its licence.
+Chinese poems of the Tang period are in the public domain. The English translations come from cn-poetry.com, which publishes them under CC BY-NC 4.0 (check the licence statement in the site footer before publishing). That licence allows non-commercial reuse with credit, so each `Translation` records its web address (`dcterms:source`) and licence (`dcterms:license`), and any published text must credit the site. Most pages do not name the translator; where one is named, record it. The English texts fetched by `extraction/fetch_translations.py` stay in a git-ignored local folder (`extraction/source-translations/`). The site states CC BY-NC 4.0, but it has not confirmed where the translations come from, and some may be reworked from earlier published translations, so the repository holds only links and short quotations (at most 8 words in the tables). Only poems whose page names no translator are used. Do not copy text from any other source into the repository without checking its licence.
 
 ## License and authors
 

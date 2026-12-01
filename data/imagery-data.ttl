@@ -1,0 +1,880 @@
+@prefix : <https://example.org/imagery#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix line: <https://example.org/data/line/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix per: <https://example.org/data/person/> .
+@prefix poem: <https://example.org/data/poem/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tr: <https://example.org/data/translation/> .
+@prefix txt: <https://example.org/data/text/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://example.org/imagery-data> a owl:Ontology ;
+    rdfs:label "Imagery in Tang poems: annotation data (generated from data/*.csv)"@en ;
+    owl:imports <https://example.org/imagery> .
+
+line:chan_yushinan_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "垂緌饮清露"@zh .
+
+line:chan_yushinan_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "流响出疏桐"@zh .
+
+line:chan_yushinan_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "居高声自远"@zh .
+
+line:chan_yushinan_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "非是藉秋风"@zh .
+
+line:chunwang_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "国破山河在"@zh .
+
+line:chunwang_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "城春草木深"@zh .
+
+line:chunwang_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "感时花溅泪"@zh .
+
+line:chunwang_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "恨别鸟惊心"@zh .
+
+line:chunwang_zh_L5 a :Line ;
+    :lineNumber 5 ;
+    :text "烽火连三月"@zh .
+
+line:chunwang_zh_L6 a :Line ;
+    :lineNumber 6 ;
+    :text "家书抵万金"@zh .
+
+line:chunwang_zh_L7 a :Line ;
+    :lineNumber 7 ;
+    :text "白头搔更短"@zh .
+
+line:chunwang_zh_L8 a :Line ;
+    :lineNumber 8 ;
+    :text "浑欲不胜簪"@zh .
+
+line:chunxiao_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "春眠不觉晓"@zh .
+
+line:chunxiao_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "处处闻啼鸟"@zh .
+
+line:chunxiao_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "夜来风雨声"@zh .
+
+line:chunxiao_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "花落知多少"@zh .
+
+line:denggao_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "风急天高猿啸哀"@zh .
+
+line:denggao_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "渚清沙白鸟飞回"@zh .
+
+line:denggao_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "无边落木萧萧下"@zh .
+
+line:denggao_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "不尽长江滚滚来"@zh .
+
+line:denggao_zh_L5 a :Line ;
+    :lineNumber 5 ;
+    :text "万里悲秋常作客"@zh .
+
+line:denggao_zh_L6 a :Line ;
+    :lineNumber 6 ;
+    :text "百年多病独登台"@zh .
+
+line:denggao_zh_L7 a :Line ;
+    :lineNumber 7 ;
+    :text "艰难苦恨繁霜鬓"@zh .
+
+line:denggao_zh_L8 a :Line ;
+    :lineNumber 8 ;
+    :text "潦倒新停浊酒杯"@zh .
+
+line:fengqiaoyebo_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "月落乌啼霜满天"@zh .
+
+line:fengqiaoyebo_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "江枫渔火对愁眠"@zh .
+
+line:fengqiaoyebo_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "姑苏城外寒山寺"@zh .
+
+line:fengqiaoyebo_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "夜半钟声到客船"@zh .
+
+line:guohuaqinggong_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "长安回望绣成堆"@zh .
+
+line:guohuaqinggong_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "山顶千门次第开"@zh .
+
+line:guohuaqinggong_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "一骑红尘妃子笑"@zh .
+
+line:guohuaqinggong_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "无人知是荔枝来"@zh .
+
+line:huanghelousong_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "故人西辞黄鹤楼"@zh .
+
+line:huanghelousong_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "烟花三月下扬州"@zh .
+
+line:huanghelousong_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "孤帆远影碧空尽"@zh .
+
+line:huanghelousong_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "唯见长江天际流"@zh .
+
+line:jiangxue_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "千山鸟飞绝"@zh .
+
+line:jiangxue_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "万径人踪灭"@zh .
+
+line:jiangxue_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "孤舟蓑笠翁"@zh .
+
+line:jiangxue_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "独钓寒江雪"@zh .
+
+line:jingyesi_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "床前明月光"@zh .
+
+line:jingyesi_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "疑是地上霜"@zh .
+
+line:jingyesi_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "举头望明月"@zh .
+
+line:jingyesi_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "低头思故乡"@zh .
+
+line:kezhongxing_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "兰陵美酒郁金香"@zh .
+
+line:kezhongxing_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "玉椀盛来琥珀光"@zh .
+
+line:kezhongxing_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "但使主人能醉客"@zh .
+
+line:kezhongxing_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "不知何处是他乡"@zh .
+
+line:niaomingjian_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "人闲桂花落"@zh .
+
+line:niaomingjian_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "夜静春山空"@zh .
+
+line:niaomingjian_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "月出惊山鸟"@zh .
+
+line:niaomingjian_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "时鸣春涧中"@zh .
+
+line:qiuxi_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "银烛秋光冷画屏"@zh .
+
+line:qiuxi_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "轻罗小扇扑流萤"@zh .
+
+line:qiuxi_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "天阶夜色凉如水"@zh .
+
+line:qiuxi_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "卧看牵牛织女星"@zh .
+
+line:shangshanzaoxing_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "晨起动征铎"@zh .
+
+line:shangshanzaoxing_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "客行悲故乡"@zh .
+
+line:shangshanzaoxing_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "鸡声茅店月"@zh .
+
+line:shangshanzaoxing_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "人迹板桥霜"@zh .
+
+line:shangshanzaoxing_zh_L5 a :Line ;
+    :lineNumber 5 ;
+    :text "槲叶落山路"@zh .
+
+line:shangshanzaoxing_zh_L6 a :Line ;
+    :lineNumber 6 ;
+    :text "枳花明驿墙"@zh .
+
+line:shangshanzaoxing_zh_L7 a :Line ;
+    :lineNumber 7 ;
+    :text "因思杜陵梦"@zh .
+
+line:shangshanzaoxing_zh_L8 a :Line ;
+    :lineNumber 8 ;
+    :text "凫雁满回塘"@zh .
+
+line:shanjuqiuming_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "空山新雨后"@zh .
+
+line:shanjuqiuming_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "天气晚来秋"@zh .
+
+line:shanjuqiuming_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "明月松间照"@zh .
+
+line:shanjuqiuming_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "清泉石上流"@zh .
+
+line:shanjuqiuming_zh_L5 a :Line ;
+    :lineNumber 5 ;
+    :text "竹喧归浣女"@zh .
+
+line:shanjuqiuming_zh_L6 a :Line ;
+    :lineNumber 6 ;
+    :text "莲动下渔舟"@zh .
+
+line:shanjuqiuming_zh_L7 a :Line ;
+    :lineNumber 7 ;
+    :text "随意春芳歇"@zh .
+
+line:shanjuqiuming_zh_L8 a :Line ;
+    :lineNumber 8 ;
+    :text "王孙自可留"@zh .
+
+line:xiangsi_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "红豆生南国"@zh .
+
+line:xiangsi_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "春来发几枝"@zh .
+
+line:xiangsi_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "愿君多采撷"@zh .
+
+line:xiangsi_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "此物最相思"@zh .
+
+line:yeyujibei_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "君问归期未有期"@zh .
+
+line:yeyujibei_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "巴山夜雨涨秋池"@zh .
+
+line:yeyujibei_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "何当共剪西窗烛"@zh .
+
+line:yeyujibei_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "却话巴山夜雨时"@zh .
+
+line:yongliu_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "碧玉妆成一树高"@zh .
+
+line:yongliu_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "万条垂下绿丝绦"@zh .
+
+line:yongliu_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "不知细叶谁裁出"@zh .
+
+line:yongliu_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "二月春风似剪刀"@zh .
+
+line:yueyeyishedi_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "戍鼓断人行"@zh .
+
+line:yueyeyishedi_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "边秋一雁声"@zh .
+
+line:yueyeyishedi_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "露从今夜白"@zh .
+
+line:yueyeyishedi_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "月是故乡明"@zh .
+
+line:yueyeyishedi_zh_L5 a :Line ;
+    :lineNumber 5 ;
+    :text "有弟皆分散"@zh .
+
+line:yueyeyishedi_zh_L6 a :Line ;
+    :lineNumber 6 ;
+    :text "无家问死生"@zh .
+
+line:yueyeyishedi_zh_L7 a :Line ;
+    :lineNumber 7 ;
+    :text "寄书长不达"@zh .
+
+line:yueyeyishedi_zh_L8 a :Line ;
+    :lineNumber 8 ;
+    :text "况乃未休兵"@zh .
+
+line:zaofabaidicheng_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "朝辞白帝彩云间"@zh .
+
+line:zaofabaidicheng_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "千里江陵一日还"@zh .
+
+line:zaofabaidicheng_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "两岸猿声啼不住"@zh .
+
+line:zaofabaidicheng_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "轻舟已过万重山"@zh .
+
+line:zhulikuan_zh_L1 a :Line ;
+    :lineNumber 1 ;
+    :text "独坐幽篁里"@zh .
+
+line:zhulikuan_zh_L2 a :Line ;
+    :lineNumber 2 ;
+    :text "弹琴复长啸"@zh .
+
+line:zhulikuan_zh_L3 a :Line ;
+    :lineNumber 3 ;
+    :text "深林人不知"@zh .
+
+line:zhulikuan_zh_L4 a :Line ;
+    :lineNumber 4 ;
+    :text "明月来相照"@zh .
+
+per:he-zhizhang a foaf:Person ;
+    rdfs:label "He Zhizhang"@en,
+        "贺知章"@zh .
+
+per:li-shangyin a foaf:Person ;
+    rdfs:label "Li Shangyin"@en,
+        "李商隐"@zh .
+
+per:liu-zongyuan a foaf:Person ;
+    rdfs:label "Liu Zongyuan"@en,
+        "柳宗元"@zh .
+
+per:meng-haoran a foaf:Person ;
+    rdfs:label "Meng Haoran"@en,
+        "孟浩然"@zh .
+
+per:wen-tingyun a foaf:Person ;
+    rdfs:label "Wen Tingyun"@en,
+        "温庭筠"@zh .
+
+per:yu-shinan a foaf:Person ;
+    rdfs:label "Yu Shinan"@en,
+        "虞世南"@zh .
+
+per:zhang-ji a foaf:Person ;
+    rdfs:label "Zhang Ji"@en,
+        "张继"@zh .
+
+poem:chan_yushinan a :Poem ;
+    rdfs:label "To the Cicada"@en,
+        "蝉"@zh ;
+    :author per:yu-shinan ;
+    :genre "五言绝句" ;
+    :hasText txt:chan_yushinan_zh,
+        tr:chan_yushinan_en .
+
+poem:chunwang a :Poem ;
+    rdfs:label "A Spring View"@en,
+        "春望"@zh ;
+    :author per:du-fu ;
+    :genre "五言律诗" ;
+    :hasText txt:chunwang_zh,
+        tr:chunwang_en .
+
+poem:chunxiao a :Poem ;
+    rdfs:label "A Spring Morning"@en,
+        "春晓"@zh ;
+    :author per:meng-haoran ;
+    :genre "五言绝句" ;
+    :hasText txt:chunxiao_zh,
+        tr:chunxiao_en .
+
+poem:denggao a :Poem ;
+    rdfs:label "A Long Climb ( Climbing High )"@en,
+        "登高"@zh ;
+    :author per:du-fu ;
+    :genre "七言律诗" ;
+    :hasText txt:denggao_zh,
+        tr:denggao_en .
+
+poem:fengqiaoyebo a :Poem ;
+    rdfs:label "A Night-mooring Near Maple Bridge"@en,
+        "枫桥夜泊"@zh ;
+    :author per:zhang-ji ;
+    :genre "七言绝句" ;
+    :hasText txt:fengqiaoyebo_zh,
+        tr:fengqiaoyebo_en .
+
+poem:guohuaqinggong a :Poem ;
+    rdfs:label "The Spring Palace I"@en,
+        "过华清宫绝句·其一"@zh ;
+    :author per:du-mu ;
+    :genre "七言绝句" ;
+    :hasText txt:guohuaqinggong_zh,
+        tr:guohuaqinggong_en .
+
+poem:huanghelousong a :Poem ;
+    rdfs:label "A Farewell to Meng Haoran on His Way to Yangzhou"@en,
+        "黄鹤楼送孟浩然之广陵"@zh ;
+    :author per:li-bai ;
+    :genre "七言绝句" ;
+    :hasText txt:huanghelousong_zh,
+        tr:huanghelousong_en .
+
+poem:jiangxue a :Poem ;
+    rdfs:label "River-snow"@en,
+        "江雪"@zh ;
+    :author per:liu-zongyuan ;
+    :genre "五言绝句" ;
+    :hasText txt:jiangxue_zh,
+        tr:jiangxue_en .
+
+poem:jingyesi a :Poem ;
+    rdfs:label "Thoughts in the Silent Night"@en,
+        "静夜思"@zh ;
+    :author per:li-bai ;
+    :genre "五言绝句" ;
+    :hasText txt:jingyesi_zh,
+        tr:jingyesi_en .
+
+poem:kezhongxing a :Poem ;
+    rdfs:label "While Journeying"@en,
+        "客中行"@zh ;
+    :author per:li-bai ;
+    :genre "七言绝句" ;
+    :hasText txt:kezhongxing_zh,
+        tr:kezhongxing_en .
+
+poem:niaomingjian a :Poem ;
+    rdfs:label "Birds Calling in the Ravine"@en,
+        "鸟鸣涧"@zh ;
+    :author per:wang-wei ;
+    :genre "五言绝句" ;
+    :hasText txt:niaomingjian_zh,
+        tr:niaomingjian_en .
+
+poem:qiuxi a :Poem ;
+    rdfs:label "In the Autumn Night"@en,
+        "秋夕"@zh ;
+    :author per:du-mu ;
+    :genre "七言绝句" ;
+    :hasText txt:qiuxi_zh,
+        tr:qiuxi_en .
+
+poem:shangshanzaoxing a :Poem ;
+    rdfs:label "Early Departure at Shang Mountain"@en,
+        "商山早行"@zh ;
+    :author per:wen-tingyun ;
+    :genre "五言律诗" ;
+    :hasText txt:shangshanzaoxing_zh,
+        tr:shangshanzaoxing_en .
+
+poem:shanjuqiuming a :Poem ;
+    rdfs:label "An Autumn Evening in the Mountains"@en,
+        "山居秋暝"@zh ;
+    :author per:wang-wei ;
+    :genre "五言律诗" ;
+    :hasText txt:shanjuqiuming_zh,
+        tr:shanjuqiuming_en .
+
+poem:xiangsi a :Poem ;
+    rdfs:label "Lovesickness"@en,
+        "相思"@zh ;
+    :author per:wang-wei ;
+    :genre "五言绝句" ;
+    :hasText txt:xiangsi_zh,
+        tr:xiangsi_en .
+
+poem:yeyujibei a :Poem ;
+    rdfs:label "Note On a Rainy Night to a Friend in the North"@en,
+        "夜雨寄北"@zh ;
+    :author per:li-shangyin ;
+    :genre "七言绝句" ;
+    :hasText txt:yeyujibei_zh,
+        tr:yeyujibei_en .
+
+poem:yongliu a :Poem ;
+    rdfs:label "An Ode to the Willow"@en,
+        "咏柳"@zh ;
+    :author per:he-zhizhang ;
+    :genre "七言绝句" ;
+    :hasText txt:yongliu_zh,
+        tr:yongliu_en .
+
+poem:yueyeyishedi a :Poem ;
+    rdfs:label "Remembering My Brothers on a Moonlight Night"@en,
+        "月夜忆舍弟"@zh ;
+    :author per:du-fu ;
+    :genre "五言律诗" ;
+    :hasText txt:yueyeyishedi_zh,
+        tr:yueyeyishedi_en .
+
+poem:zaofabaidicheng a :Poem ;
+    rdfs:label "Early Departure from Baidi City"@en,
+        "早发白帝城"@zh ;
+    :author per:li-bai ;
+    :genre "七言绝句" ;
+    :hasText txt:zaofabaidicheng_zh,
+        tr:zaofabaidicheng_en .
+
+poem:zhulikuan a :Poem ;
+    rdfs:label "In a Retreat Among Bamboos"@en,
+        "竹里馆"@zh ;
+    :author per:wang-wei ;
+    :genre "五言绝句" ;
+    :hasText txt:zhulikuan_zh,
+        tr:zhulikuan_en .
+
+txt:chan_yushinan_zh a :SourceText ;
+    :hasLine line:chan_yushinan_zh_L1,
+        line:chan_yushinan_zh_L2,
+        line:chan_yushinan_zh_L3,
+        line:chan_yushinan_zh_L4 .
+
+txt:chunwang_zh a :SourceText ;
+    :hasLine line:chunwang_zh_L1,
+        line:chunwang_zh_L2,
+        line:chunwang_zh_L3,
+        line:chunwang_zh_L4,
+        line:chunwang_zh_L5,
+        line:chunwang_zh_L6,
+        line:chunwang_zh_L7,
+        line:chunwang_zh_L8 .
+
+txt:chunxiao_zh a :SourceText ;
+    :hasLine line:chunxiao_zh_L1,
+        line:chunxiao_zh_L2,
+        line:chunxiao_zh_L3,
+        line:chunxiao_zh_L4 .
+
+txt:denggao_zh a :SourceText ;
+    :hasLine line:denggao_zh_L1,
+        line:denggao_zh_L2,
+        line:denggao_zh_L3,
+        line:denggao_zh_L4,
+        line:denggao_zh_L5,
+        line:denggao_zh_L6,
+        line:denggao_zh_L7,
+        line:denggao_zh_L8 .
+
+txt:fengqiaoyebo_zh a :SourceText ;
+    :hasLine line:fengqiaoyebo_zh_L1,
+        line:fengqiaoyebo_zh_L2,
+        line:fengqiaoyebo_zh_L3,
+        line:fengqiaoyebo_zh_L4 .
+
+txt:guohuaqinggong_zh a :SourceText ;
+    :hasLine line:guohuaqinggong_zh_L1,
+        line:guohuaqinggong_zh_L2,
+        line:guohuaqinggong_zh_L3,
+        line:guohuaqinggong_zh_L4 .
+
+txt:huanghelousong_zh a :SourceText ;
+    :hasLine line:huanghelousong_zh_L1,
+        line:huanghelousong_zh_L2,
+        line:huanghelousong_zh_L3,
+        line:huanghelousong_zh_L4 .
+
+txt:jiangxue_zh a :SourceText ;
+    :hasLine line:jiangxue_zh_L1,
+        line:jiangxue_zh_L2,
+        line:jiangxue_zh_L3,
+        line:jiangxue_zh_L4 .
+
+txt:jingyesi_zh a :SourceText ;
+    :hasLine line:jingyesi_zh_L1,
+        line:jingyesi_zh_L2,
+        line:jingyesi_zh_L3,
+        line:jingyesi_zh_L4 .
+
+txt:kezhongxing_zh a :SourceText ;
+    :hasLine line:kezhongxing_zh_L1,
+        line:kezhongxing_zh_L2,
+        line:kezhongxing_zh_L3,
+        line:kezhongxing_zh_L4 .
+
+txt:niaomingjian_zh a :SourceText ;
+    :hasLine line:niaomingjian_zh_L1,
+        line:niaomingjian_zh_L2,
+        line:niaomingjian_zh_L3,
+        line:niaomingjian_zh_L4 .
+
+txt:qiuxi_zh a :SourceText ;
+    :hasLine line:qiuxi_zh_L1,
+        line:qiuxi_zh_L2,
+        line:qiuxi_zh_L3,
+        line:qiuxi_zh_L4 .
+
+txt:shangshanzaoxing_zh a :SourceText ;
+    :hasLine line:shangshanzaoxing_zh_L1,
+        line:shangshanzaoxing_zh_L2,
+        line:shangshanzaoxing_zh_L3,
+        line:shangshanzaoxing_zh_L4,
+        line:shangshanzaoxing_zh_L5,
+        line:shangshanzaoxing_zh_L6,
+        line:shangshanzaoxing_zh_L7,
+        line:shangshanzaoxing_zh_L8 .
+
+txt:shanjuqiuming_zh a :SourceText ;
+    :hasLine line:shanjuqiuming_zh_L1,
+        line:shanjuqiuming_zh_L2,
+        line:shanjuqiuming_zh_L3,
+        line:shanjuqiuming_zh_L4,
+        line:shanjuqiuming_zh_L5,
+        line:shanjuqiuming_zh_L6,
+        line:shanjuqiuming_zh_L7,
+        line:shanjuqiuming_zh_L8 .
+
+txt:xiangsi_zh a :SourceText ;
+    :hasLine line:xiangsi_zh_L1,
+        line:xiangsi_zh_L2,
+        line:xiangsi_zh_L3,
+        line:xiangsi_zh_L4 .
+
+txt:yeyujibei_zh a :SourceText ;
+    :hasLine line:yeyujibei_zh_L1,
+        line:yeyujibei_zh_L2,
+        line:yeyujibei_zh_L3,
+        line:yeyujibei_zh_L4 .
+
+txt:yongliu_zh a :SourceText ;
+    :hasLine line:yongliu_zh_L1,
+        line:yongliu_zh_L2,
+        line:yongliu_zh_L3,
+        line:yongliu_zh_L4 .
+
+txt:yueyeyishedi_zh a :SourceText ;
+    :hasLine line:yueyeyishedi_zh_L1,
+        line:yueyeyishedi_zh_L2,
+        line:yueyeyishedi_zh_L3,
+        line:yueyeyishedi_zh_L4,
+        line:yueyeyishedi_zh_L5,
+        line:yueyeyishedi_zh_L6,
+        line:yueyeyishedi_zh_L7,
+        line:yueyeyishedi_zh_L8 .
+
+txt:zaofabaidicheng_zh a :SourceText ;
+    :hasLine line:zaofabaidicheng_zh_L1,
+        line:zaofabaidicheng_zh_L2,
+        line:zaofabaidicheng_zh_L3,
+        line:zaofabaidicheng_zh_L4 .
+
+txt:zhulikuan_zh a :SourceText ;
+    :hasLine line:zhulikuan_zh_L1,
+        line:zhulikuan_zh_L2,
+        line:zhulikuan_zh_L3,
+        line:zhulikuan_zh_L4 .
+
+tr:chan_yushinan_en a :Translation ;
+    dcterms:date "2026-12-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dcterms:source <https://www.cn-poetry.com/yu-shinan/to-the-cicada/> ;
+    :translationOf poem:chan_yushinan .
+
+tr:chunwang_en a :Translation ;
+    dcterms:date "2026-12-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dcterms:source <https://www.cn-poetry.com/du-fu/a-spring-view/> ;
+    :translationOf poem:chunwang .
+
+tr:chunxiao_en a :Translation ;
+    dcterms:date "2026-12-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dcterms:source <https://www.cn-poetry.com/meng-haoran/a-spring-morning/> ;
+    :translationOf poem:chunxiao .
+
+tr:denggao_en a :Translation ;
+    dcterms:date "2026-12-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dcterms:source <https://www.cn-poetry.com/du-fu/a-long-climb-climbing-high/> ;
+    :translationOf poem:denggao .
+
+tr:fengqiaoyebo_en a :Translation ;
+    dcterms:date "2026-12-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dcterms:source <https://www.cn-poetry.com/zhang-ji/a-night-mooring-near-maple-bridge/> ;
+    :translationOf poem:fengqiaoyebo .
+
+tr:guohuaqinggong_en a :Translation ;
+    dcterms:date "2026-12-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dcterms:source <https://www.cn-poetry.com/du-mu/the-spring-palace-i/> ;
+    :translationOf poem:guohuaqinggong .
+
+tr:huanghelousong_en a :Translation ;
+    dcterms:date "2026-12-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dcterms:source <https://www.cn-poetry.com/li-bai/a-farewell-to-meng-haoran-on-his-way-to-yangzhou/> ;
+    :translationOf poem:huanghelousong .
+
+tr:jiangxue_en a :Translation ;
+    dcterms:date "2026-12-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dcterms:source <https://www.cn-poetry.com/liu-zongyuan/river-snow/> ;
+    :translationOf poem:jiangxue .
+
+tr:jingyesi_en a :Translation ;
+    dcterms:date "2026-12-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dcterms:source <https://www.cn-poetry.com/li-bai/thoughts-in-the-silent-night/> ;
+    :translationOf poem:jingyesi .
+
+tr:kezhongxing_en a :Translation ;
+    dcterms:date "2026-12-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dcterms:source <https://www.cn-poetry.com/li-bai/while-journeying/> ;
+    :translationOf poem:kezhongxing .
+
+tr:niaomingjian_en a :Translation ;
+    dcterms:date "2026-12-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dcterms:source <https://www.cn-poetry.com/wang-wei/birds-calling-in-the-ravine/> ;
+    :translationOf poem:niaomingjian .
+
+tr:qiuxi_en a :Translation ;
+    dcterms:date "2026-12-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dcterms:source <https://www.cn-poetry.com/du-mu/in-the-autumn-night/> ;
+    :translationOf poem:qiuxi .
+
+tr:shangshanzaoxing_en a :Translation ;
+    dcterms:date "2026-12-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dcterms:source <https://www.cn-poetry.com/wen-tingyun/early-departure-at-shang-mountain/> ;
+    :translationOf poem:shangshanzaoxing .
+
+tr:shanjuqiuming_en a :Translation ;
+    dcterms:date "2026-12-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dcterms:source <https://www.cn-poetry.com/wang-wei/an-autumn-evening-in-the-mountains/> ;
+    :translationOf poem:shanjuqiuming .
+
+tr:xiangsi_en a :Translation ;
+    dcterms:date "2026-12-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dcterms:source <https://www.cn-poetry.com/wang-wei/lovesickness/> ;
+    :translationOf poem:xiangsi .
+
+tr:yeyujibei_en a :Translation ;
+    dcterms:date "2026-12-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dcterms:source <https://www.cn-poetry.com/li-shangyin/note-on-a-rainy-night-to-a-friend-in-the-north/> ;
+    :translationOf poem:yeyujibei .
+
+tr:yongliu_en a :Translation ;
+    dcterms:date "2026-12-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dcterms:source <https://www.cn-poetry.com/he-zhizhang/an-ode-to-the-willow/> ;
+    :translationOf poem:yongliu .
+
+tr:yueyeyishedi_en a :Translation ;
+    dcterms:date "2026-12-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dcterms:source <https://www.cn-poetry.com/du-fu/remembering-my-brothers-on-a-moonlight-night/> ;
+    :translationOf poem:yueyeyishedi .
+
+tr:zaofabaidicheng_en a :Translation ;
+    dcterms:date "2026-12-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dcterms:source <https://www.cn-poetry.com/li-bai/early-departure-from-baidi-city/> ;
+    :translationOf poem:zaofabaidicheng .
+
+tr:zhulikuan_en a :Translation ;
+    dcterms:date "2026-12-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    dcterms:source <https://www.cn-poetry.com/wang-wei/in-a-retreat-among-bamboos/> ;
+    :translationOf poem:zhulikuan .
+
+per:du-mu a foaf:Person ;
+    rdfs:label "Du Mu"@en,
+        "杜牧"@zh .
+
+per:du-fu a foaf:Person ;
+    rdfs:label "Du Fu"@en,
+        "杜甫"@zh .
+
+per:li-bai a foaf:Person ;
+    rdfs:label "Li Bai"@en,
+        "李白"@zh .
+
+per:wang-wei a foaf:Person ;
+    rdfs:label "Wang Wei"@en,
+        "王维"@zh .
+
