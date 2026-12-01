@@ -61,10 +61,10 @@ Overlaps are expected (渔火 is Artifact or Social). Pick one, no note needed. 
 
 ## 4. Symbolism (S2): `symbolism`, `conventional_connotation`
 
-- **Conventional**: tradition has deposited a meaning in the image through repeated use (情韵义 / 象征义 in S2). Test: could an educated reader hear the same association in other poems? 月 and 故乡, 柳 and parting.
-- **Personal**: the meaning belongs to this poet's own use and has not become shared.
+- **ConventionalSymbol** (S2: conventional): tradition has deposited a meaning in the image through repeated use (情韵义 / 象征义 in S2). Test: could an educated reader hear the same association in other poems? 月 and 故乡, 柳 and parting.
+- **PersonalSymbol** (S2: personal): the meaning belongs to this poet's own use and has not become shared.
 - **NoSymbolism**: the image is only scene.
-- `conventional_connotation`: write the tone value the tradition assigns (one of the tone list). Fill it only when `symbolism=Conventional`.
+- `conventional_connotation`: write the tone value the tradition assigns (one of the tone list). Fill it only when `symbolism=ConventionalSymbol`.
 - Empty if unsure. Do not use this column for what the image means in this poem: that is `contextual_tone`.
 
 Used by C1 and C2 (`symbolism_lost`, `symbolism_explained` are only meaningful when `symbolism` is not NoSymbolism).
