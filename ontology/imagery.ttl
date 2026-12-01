@@ -42,7 +42,7 @@
 :Translation a owl:Class ;
     rdfs:subClassOf :Text ;
     rdfs:label "Translation"@en, "译本"@zh ;
-    rdfs:comment "Plays the role of the 'version' node in S1 (figure 2): one poem, several versions, each with its own author and source."@en .
+    rdfs:comment "Plays the role of the 'version' node in S1 (figure 2): one poem, several versions. The project uses a single translation per poem, taken from cn-poetry.com. Record its web address with dcterms:source and its licence (CC BY-NC 4.0) with dcterms:license; credit the site when quoting."@en .
 
 :Line a owl:Class ;
     rdfs:label "Line"@en, "诗行"@zh .
@@ -174,7 +174,8 @@ foaf:Person rdfs:label "Person"@en .
     rdfs:domain :Poem ; rdfs:range foaf:Person ;
     rdfs:comment "Link to CBDB or Wikidata with owl:sameAs."@en .
 :translator a owl:ObjectProperty ; rdfs:label "translator"@en ;
-    rdfs:domain :Translation ; rdfs:range foaf:Person .
+    rdfs:domain :Translation ; rdfs:range foaf:Person ;
+    rdfs:comment "Optional. Record it only where the cn-poetry.com page names one (e.g. 'Poem translator: ...'); otherwise leave it out and do not invent a person."@en .
 :translationOf a owl:ObjectProperty ; rdfs:label "translation of"@en ;
     rdfs:domain :Translation ; rdfs:range :Poem .
 :derivedFrom a owl:ObjectProperty ; rdfs:label "derived from"@en ;
@@ -195,13 +196,14 @@ foaf:Person rdfs:label "Person"@en .
     rdfs:domain :ImageRealization ; rdfs:range :Image .
 
 :inTranslation a owl:ObjectProperty ; rdfs:label "in translation"@en ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( :ImageRendering :LineRendering ) ] ;
     rdfs:range :Translation ;
     rdfs:comment "Used on ImageRendering and LineRendering."@en .
 :sourceRealization a owl:ObjectProperty ; rdfs:label "source realization"@en ;
     rdfs:domain :ImageRendering ; rdfs:range :ImageRealization .
 :targetRealization a owl:ObjectProperty ; rdfs:label "target realization"@en ;
     rdfs:domain :ImageRendering ; rdfs:range :ImageRealization .
-:outcome a owl:ObjectProperty ; rdfs:label "outcome"@en ;
+:outcome a owl:ObjectProperty, owl:FunctionalProperty ; rdfs:label "outcome"@en ;
     rdfs:domain :ImageRendering ; rdfs:range :RenderingOutcome .
 
 :sourceLine a owl:ObjectProperty ; rdfs:label "source line"@en ;
@@ -251,10 +253,8 @@ foaf:Person rdfs:label "Person"@en .
 :surfaceForm a owl:DatatypeProperty ; rdfs:label "surface form"@en ;
     rdfs:domain :ImageRealization ; rdfs:range rdf:langString .
 :year a owl:DatatypeProperty ; rdfs:label "year"@en ;
-    rdfs:domain :Translation ; rdfs:range xsd:gYear .
-:publicDomain a owl:DatatypeProperty ; rdfs:label "public domain"@en ;
-    rdfs:domain :Text ; rdfs:range xsd:boolean ;
-    rdfs:comment "Whether line text may be stored and quoted in full."@en .
+    rdfs:domain :Translation ; rdfs:range xsd:gYear ;
+    rdfs:comment "Optional. cn-poetry.com gives no year."@en .
 :allusionSource a owl:DatatypeProperty ; rdfs:label "allusion source"@en ;
     rdfs:domain :Image ; rdfs:range xsd:string .
 
@@ -289,3 +289,69 @@ foaf:Person rdfs:label "Person"@en .
     rdfs:domain :Annotation ; rdfs:range xsd:string .
 :annotationNote a owl:DatatypeProperty ; rdfs:label "annotation note"@en ;
     rdfs:domain :Annotation ; rdfs:range xsd:string .
+
+# ---------------------------------------------------------------------
+# 6. SKOS view of the controlled vocabularies
+# Each vocabulary is also a skos:ConceptScheme; its values are skos:Concept.
+# ---------------------------------------------------------------------
+
+:ReferentCategoryScheme a skos:ConceptScheme ; rdfs:label "ReferentCategory vocabulary"@en .
+:SymbolismTypeScheme a skos:ConceptScheme ; rdfs:label "SymbolismType vocabulary"@en .
+:SensoryModalityScheme a skos:ConceptScheme ; rdfs:label "SensoryModality vocabulary"@en .
+:PresentationModeScheme a skos:ConceptScheme ; rdfs:label "PresentationMode vocabulary"@en .
+:ToneScheme a skos:ConceptScheme ; rdfs:label "Tone vocabulary"@en .
+:ConnectionModeScheme a skos:ConceptScheme ; rdfs:label "ConnectionMode vocabulary"@en .
+:ConnectingDeviceScheme a skos:ConceptScheme ; rdfs:label "ConnectingDevice vocabulary"@en .
+:ParadoxicalLogicScheme a skos:ConceptScheme ; rdfs:label "ParadoxicalLogic vocabulary"@en .
+:RenderingOutcomeScheme a skos:ConceptScheme ; rdfs:label "RenderingOutcome vocabulary"@en .
+:AnnotationMethodScheme a skos:ConceptScheme ; rdfs:label "AnnotationMethod vocabulary"@en .
+
+:Artifact a skos:Concept ; skos:inScheme :ReferentCategoryScheme .
+:HumanBodyOrMind a skos:Concept ; skos:inScheme :ReferentCategoryScheme .
+:Imagined a skos:Concept ; skos:inScheme :ReferentCategoryScheme .
+:Natural a skos:Concept ; skos:inScheme :ReferentCategoryScheme .
+:PersonFigure a skos:Concept ; skos:inScheme :ReferentCategoryScheme .
+:Social a skos:Concept ; skos:inScheme :ReferentCategoryScheme .
+:ConventionalSymbol a skos:Concept ; skos:inScheme :SymbolismTypeScheme .
+:NoSymbolism a skos:Concept ; skos:inScheme :SymbolismTypeScheme .
+:PersonalSymbol a skos:Concept ; skos:inScheme :SymbolismTypeScheme .
+:Auditory a skos:Concept ; skos:inScheme :SensoryModalityScheme .
+:Bodily a skos:Concept ; skos:inScheme :SensoryModalityScheme .
+:Gustatory a skos:Concept ; skos:inScheme :SensoryModalityScheme .
+:Olfactory a skos:Concept ; skos:inScheme :SensoryModalityScheme .
+:Synesthetic a skos:Concept ; skos:inScheme :SensoryModalityScheme .
+:Tactile a skos:Concept ; skos:inScheme :SensoryModalityScheme .
+:Visual a skos:Concept ; skos:inScheme :SensoryModalityScheme .
+:Descriptive a skos:Concept ; skos:inScheme :PresentationModeScheme .
+:Metaphoric a skos:Concept ; skos:inScheme :PresentationModeScheme .
+:Narrative a skos:Concept ; skos:inScheme :PresentationModeScheme .
+:Symbolic a skos:Concept ; skos:inScheme :PresentationModeScheme .
+:Anxious a skos:Concept ; skos:inScheme :ToneScheme .
+:Desolate a skos:Concept ; skos:inScheme :ToneScheme .
+:Grieving a skos:Concept ; skos:inScheme :ToneScheme .
+:Joyful a skos:Concept ; skos:inScheme :ToneScheme .
+:Lofty a skos:Concept ; skos:inScheme :ToneScheme .
+:Lonely a skos:Concept ; skos:inScheme :ToneScheme .
+:Nostalgic a skos:Concept ; skos:inScheme :ToneScheme .
+:Serene a skos:Concept ; skos:inScheme :ToneScheme .
+:Connected a skos:Concept ; skos:inScheme :ConnectionModeScheme .
+:Juxtaposed a skos:Concept ; skos:inScheme :ConnectionModeScheme .
+:Bi a skos:Concept ; skos:inScheme :ConnectingDeviceScheme .
+:EmotionalThread a skos:Concept ; skos:inScheme :ConnectingDeviceScheme .
+:Parallelism a skos:Concept ; skos:inScheme :ConnectingDeviceScheme .
+:Repetition a skos:Concept ; skos:inScheme :ConnectingDeviceScheme .
+:Xing a skos:Concept ; skos:inScheme :ConnectingDeviceScheme .
+:LogicViolation a skos:Concept ; skos:inScheme :ParadoxicalLogicScheme .
+:NoParadox a skos:Concept ; skos:inScheme :ParadoxicalLogicScheme .
+:SenseReversal a skos:Concept ; skos:inScheme :ParadoxicalLogicScheme .
+:SpaceTimeStretch a skos:Concept ; skos:inScheme :ParadoxicalLogicScheme .
+:Added a skos:Concept ; skos:inScheme :RenderingOutcomeScheme .
+:Explicated a skos:Concept ; skos:inScheme :RenderingOutcomeScheme .
+:Generalized a skos:Concept ; skos:inScheme :RenderingOutcomeScheme .
+:Omitted a skos:Concept ; skos:inScheme :RenderingOutcomeScheme .
+:Retained a skos:Concept ; skos:inScheme :RenderingOutcomeScheme .
+:Specified a skos:Concept ; skos:inScheme :RenderingOutcomeScheme .
+:Substituted a skos:Concept ; skos:inScheme :RenderingOutcomeScheme .
+:HumanVerified a skos:Concept ; skos:inScheme :AnnotationMethodScheme .
+:LLMDrafted a skos:Concept ; skos:inScheme :AnnotationMethodScheme .
+:Manual a skos:Concept ; skos:inScheme :AnnotationMethodScheme .

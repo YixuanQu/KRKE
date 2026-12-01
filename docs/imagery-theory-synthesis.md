@@ -82,7 +82,7 @@ Tone list: a first set is needed before annotation starts (for example: desolate
 
 | Class or property | Description | Source |
 |-------------------|-------------|--------|
-| `Translation` | An expression of the poem with translator, year, `derivedFrom` (e.g. Pound from Fenollosa's notes), public-domain flag | S1 (the "version" node), S2 (Pound's route) |
+| `Translation` | An expression of the poem. The project uses one translation per poem (cn-poetry.com), recorded with `dcterms:source` (web address) and `dcterms:license` (CC BY-NC 4.0). `translator` and `year` are optional (the site gives neither); `derivedFrom` (e.g. Pound from Fenollosa's notes) is kept for future work | S1 (the "version" node), S2 (Pound's route) |
 | `Line alignsTo Line` | Alignment of translation lines to source lines | project |
 | `ImageRendering` | One node per source image per translation: `sourceRealization`, `inTranslation`, `outcome`, optional `targetRealization` | project |
 
@@ -118,6 +118,6 @@ Yuan's five-way classification of "implied meaning" (双关/情韵/象征/深层
 1. Confirm the bibliographic details of S2 and re-check all quotations against the print.
 2. Verify the Pound and Imagism statements in S2 and S3 against primary sources.
 3. Fix the tone list on the pilot set.
-4. Choose translators and editions; check copyright of each (use public-domain translations where text is quoted). Note that S2 says *Cathay* has only 19 poems (13 by Li Bai), so overlap with the pilot set must be checked before it is included.
+4. **Decided:** the English text is the single translation on cn-poetry.com (CC BY-NC 4.0; most pages do not name the translator, two do). Check that each pilot poem is available there and keep the credit line when quoting. S2's remarks on *Cathay* and Pound are kept as background, not as data.
 5. Decide whether image concepts are linked to WordNet or Wikidata, and what to do with images that have no counterpart in English.
 6. Measure inter-annotator agreement on a sample, at least for `contextualTone`, `hasEmotionalTurn` and `outcome`.

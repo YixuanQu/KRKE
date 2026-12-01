@@ -1,0 +1,22 @@
+# CQ A1: Which source images are omitted in the translation, and how many per poem?
+# Purpose: Count omitted images per poem (the project uses one translation per poem, so there is no per-translator count).
+# KG pattern: ImageRendering -> outcome -> Omitted; ImageRendering -> sourceRealization -> inLine -> Line <- hasLine <- SourceText <- hasText <- Poem
+# Expected result: One row per poem with the number of omitted images.
+# Test data rows: 1
+
+PREFIX :     <https://example.org/imagery#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?poemLabel (COUNT(?rendering) AS ?omitted)
+WHERE {
+  ?rendering a :ImageRendering ;
+             :outcome :Omitted ;
+             :sourceRealization ?realization .
+  ?realization :inLine ?line .
+  ?text :hasLine ?line .
+  ?poem :hasText ?text ;
+        rdfs:label ?poemLabel .
+  FILTER(lang(?poemLabel) = "en")
+}
+GROUP BY ?poemLabel
+ORDER BY DESC(?omitted)

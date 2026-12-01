@@ -4,6 +4,7 @@
 @prefix per:  <https://example.org/person/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix owl:  <http://www.w3.org/2002/07/owl#> .
 
@@ -19,7 +20,6 @@
 # =====================================================================
 
 per:LiBai a foaf:Person ; rdfs:label "李白"@zh, "Li Bai"@en .
-per:TestTranslator a foaf:Person ; rdfs:label "Test Translator A"@en .
 
 img:Moon  a :Image ; rdfs:label "月"@zh, "moon"@en ;
     :referentCategory :Natural ; :symbolism :NoSymbolism ;
@@ -34,8 +34,7 @@ poem:JingYeSi a :Poem ;
     :hasText poem:JingYeSi_zh, poem:JingYeSi_enTest .
 
 poem:JingYeSi_zh a :SourceText ;
-    :hasLine poem:JingYeSi_zh_L1, poem:JingYeSi_zh_L2, poem:JingYeSi_zh_L3, poem:JingYeSi_zh_L4 ;
-    :publicDomain true .
+    :hasLine poem:JingYeSi_zh_L1, poem:JingYeSi_zh_L2, poem:JingYeSi_zh_L3, poem:JingYeSi_zh_L4 .
 
 poem:JingYeSi_zh_L1 a :Line ; :lineNumber 1 ; :text "床前明月光"@zh .
 poem:JingYeSi_zh_L2 a :Line ; :lineNumber 2 ; :text "疑是地上霜"@zh .
@@ -70,9 +69,8 @@ poem:JingYeSi_zh_L3_moon a :ImageRealization ;
 poem:JingYeSi_enTest a :Translation ;
     rdfs:label "Invented test translation"@en ;
     :translationOf poem:JingYeSi ;
-    :translator per:TestTranslator ;
-    :year "1900"^^xsd:gYear ;
-    :publicDomain true ;
+    dcterms:source <https://example.org/invented-source> ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     :hasLine poem:JingYeSi_enTest_L1, poem:JingYeSi_enTest_L2, poem:JingYeSi_enTest_L3, poem:JingYeSi_enTest_L4 .
 
 poem:JingYeSi_enTest_L1 a :Line ; :lineNumber 1 ; :alignsTo poem:JingYeSi_zh_L1 ;

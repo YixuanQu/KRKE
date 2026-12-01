@@ -1,27 +1,36 @@
 # Imagery in Tang Poems and Their English Translations
 
 An ontology and knowledge graph for the course *Knowledge Representation and Extraction*.
-It models **images (意象)** in Tang poems as language-neutral concepts, records how each image is expressed in the Chinese source and in English translations, and records **what happens to each image in translation** (retained, substituted, omitted, added, explained). Questions such as "which images are omitted by which translator?" can then be asked in SPARQL.
+It models **images (意象)** in Tang poems as language-neutral concepts, records how each image is expressed in the Chinese source and in its English translation (one translation per poem, from cn-poetry.com), and records **what happens to each image in translation** (retained, substituted, omitted, added, explained). Questions such as "which images are omitted in each poem?" can then be asked in SPARQL.
 
-Status: draft v0.1. The ontology is a skeleton; no research data has been annotated yet. The only data in the repository are **invented test data**.
+Status: draft v0.1. The ontology and queries are in place. The pilot set of 20 poems is chosen and their Chinese text, line structure and translation sources are in `data/`; the image annotations are **not done yet**. The only annotated data in the repository are **invented test data** in `test/`.
 
 ## Repository contents
 
 | Path | Description |
 |------|-------------|
 | `ontology/imagery.ttl` | The TBox: classes, controlled vocabularies, object and datatype properties. Schema labels are English; Chinese appears as `@zh` labels. |
-| `data/` | The ABox (annotations of real poems and translations). Empty for now, see `data/README.md`. |
+| `data/` | The ABox as CSV files (one per ontology class). Poems, Chinese lines and translation sources are filled; annotation tables are empty. See `data/README.md`. |
 | `queries/` | One SPARQL file per competency question (`A1`, `B1`, ...) and per negative competency question (`N1`-`N4`). Each file has a header with the question, purpose, graph pattern and expected result. |
 | `test/` | Invented test data, deliberately wrong data, a catalog for offline import resolution, a test runner and the stored results. See "Tests" below. |
 | `case-notes/` | One note per annotated poem: which passages, which decisions, and why. Start from `_TEMPLATE.md`. |
 | `docs/imagery-theory-synthesis.md` | Which parts of the imagery theory become labels, and where each label comes from. |
 | `docs/competency-questions.md` | The competency questions, the pilot poems and open design points. |
+| `extraction/` | Prompts, raw LLM output and evaluation of the extraction step, the script that fetches the English texts into a git-ignored local folder, and the outcome codebook. See "Extraction workflow". |
 | `sources/` | Local copies of the source articles and books (PDF). Git-ignored: they are copyrighted and must not be published. |
 | `CHANGELOG.md` | What changed in each version. |
 
 ## Opening the ontology
 
 Open `ontology/imagery.ttl` in [Protégé](https://protege.stanford.edu/). To open the test data, open `test/example-test-data.ttl`; the file `test/catalog-v001.xml` lets Protégé resolve the import of the ontology locally, so keep the folder structure unchanged.
+
+## Extraction workflow
+
+1. **Collect**: the Chinese text is in `data/lines.csv`; `python3 extraction/fetch_translations.py` saves the English texts into `extraction/source-translations/` (local only, git-ignored).
+2. **Draft**: an LLM proposes image realizations, labels and renderings from the ontology and a few worked examples. Keep the prompt in `extraction/prompts/` and the raw output in `extraction/raw/`.
+3. **Verify**: a person checks every draft against the text. Disagreements are settled in the CSV files; only the final value goes into the graph (`HumanVerified`).
+4. **Convert**: the CSV files are converted into Turtle (`data/imagery-data.ttl`).
+5. **Evaluate**: compare drafts with the verified annotations and report agreement in `extraction/evaluation.md`.
 
 ## Tests
 
@@ -48,7 +57,7 @@ The repository structure was informed by two earlier course projects (Lector in 
 
 ## Textual materials and copyright
 
-Chinese poems of the Tang period are in the public domain. Translations are not necessarily so: store and quote full translation text only where the translation is in the public domain (`publicDomain true`). Otherwise record only short quotations, references and annotations. This repository must not be used to redistribute complete copyrighted texts.
+Chinese poems of the Tang period are in the public domain. The English translations come from cn-poetry.com, which publishes them under CC BY-NC 4.0 (check the licence statement in the site footer before publishing). That licence allows non-commercial reuse with credit, so each `Translation` records its web address (`dcterms:source`) and licence (`dcterms:license`), and any published text must credit the site. Most pages do not name the translator; where one is named, record it. The English texts fetched by `extraction/fetch_translations.py` stay in a git-ignored local folder, because some translations may still be under third-party copyright; the repository holds only links and short quotations. Do not copy text from any other source into the repository without checking its licence.
 
 ## License and authors
 
