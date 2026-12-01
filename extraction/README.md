@@ -6,7 +6,9 @@ The LLM-assisted step that drafts annotations before a person verifies them.
 extraction/
 ├── fetch_translations.py   # downloads the English texts into source-translations/
 ├── source-translations/    # LOCAL ONLY, git-ignored: one .txt per poem
-├── codebook-outcome.md     # draft decision order for rendering outcomes
+├── codebook.md             # v0 annotation rules for the pilot (frozen as v1 after it)
+├── codebook-outcome.md     # earlier draft of the outcome order; superseded by codebook.md section 7
+├── pilot-log.md            # rule problems found during the pilot, and the meeting decisions
 ├── prompts/         # the exact prompts used, one file per version
 ├── raw/             # unedited LLM output, one file per poem and prompt version
 └── evaluation.md    # draft vs verified: agreement per label (to be written)
