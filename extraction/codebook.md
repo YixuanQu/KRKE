@@ -1,7 +1,7 @@
-# Codebook v0.1 (pilot draft)
+# Codebook v0.2 (pilot draft)
 
-Status: **v0.1, for the pilot only.** After the pilot meeting this becomes v1 and is frozen: later edits may add examples but not change definitions.
-Supersedes `codebook-outcome.md` (section 7 below contains it). Changes from v0 are listed at the end.
+Status: **v0.2, for the pilot only.** After the pilot meeting this becomes v1 and is frozen: later edits may add examples but not change definitions.
+Supersedes `codebook-outcome.md` (section 7 below contains it). Changes from v0.1 and from v0 are listed at the end.
 
 Scope: only the **Core** labels (see `docs/competency-questions.md`). These columns stay **empty** in the pilot: `referent_category`, `presentation_mode`, `connecting_device`, `has_parallelism`, `parallelism_lost`, `paradoxical_logic`.
 
@@ -11,6 +11,7 @@ General rules
 
 - Leave a cell empty rather than guess. When unsure whether something is an image, annotate it and write `BORDERLINE: <reason>` in `note`. Never skip silently: a skipped item cannot show up as a disagreement.
 - Whenever you choose between two adjacent values, write one sentence of reasoning in `note`.
+- If an AI assistant helped with any judgment (finding English counterparts, choosing a tone or an outcome), say so in your section of `pilot-log.md`, with the rows it concerns. Agreement figures treat those rows separately.
 - Chinese examples come from the 20 poems (public domain). English examples marked *(invented)* are made up to show the rule, not quotations.
 - Order of work for each poem: section 1-6 for the Chinese images, then their English counterparts, then section 7 (one rendering per Chinese image, then the pass for Added images), then section 8.
 
@@ -77,6 +78,7 @@ Overlaps are expected (渔火 is Artifact or Social). Pick one, no note needed.
   - **ConventionalSymbol** (S2: conventional): tradition has deposited a meaning in the image through repeated use (情韵义 / 象征义 in S2). Test: could an educated reader hear the same association in other poems? 月 and 故乡, 柳 and parting.
   - **PersonalSymbol** (S2: personal): the meaning belongs to this poet's own use and has not become shared.
   - **NoSymbolism**: the image is only scene.
+  - A word that **directly names the object of the feeling** (故乡, 家) does not stand for anything else: it is NoSymbolism, even when the poem is about longing for it.
   - Empty if unsure.
 - **`conventional_connotation`**: the tone value (section 6) the tradition assigns. Fill it only when `symbolism=ConventionalSymbol` **and** the association is a feeling in the tone list (月 → Nostalgic). If the association is not a feeling (蝉 → integrity, 柳 → parting, 红豆 → love), leave the cell empty and write `SYMBOL: <association in a few words>` in the `note` of the first Chinese realization. Whether this column needs its own value list is **open decision 7**.
 - Do not use these columns for what the image means in this poem: that is `contextual_tone`.
@@ -91,6 +93,8 @@ Fill these two only when the image's `symbolism` is ConventionalSymbol or Person
 | `symbolism_explained` | the translation **adds words that state** the symbolic meaning or the allusion | no such words are added |
 
 Both can be `false` (association kept implicitly). They cannot both be `true`. Write one sentence in `note` for every `true`.
+
+**Scope: judge each rendering on its aligned English line only.** Do not look ahead to later lines. Whether a symbol survives in the whole poem is **not annotated**: a query derives it from all renderings of that image in the poem (lost in some lines, kept in others). Example: in 静夜思, 明月 in L1 becomes "gleam" (`symbolism_lost=true`: the moon is not named in that line), and 明月 in L3 becomes "moonlight" (`false`); the query reports the moon's symbolism as lost in L1 and kept in L3.
 
 Used by questions C1 and C2.
 
@@ -107,6 +111,8 @@ Judge how the reader **meets the image in this line**, not what the word usually
 | Gustatory | tasted | |
 | Bodily | an internal bodily state: illness, fatigue, drunkenness, felt from inside | |
 | Synesthetic | two senses fused in one image, and neither dominates | |
+
+If an image is **thought of or remembered rather than perceived** (故乡 in 低头思故乡), leave `sensory_modality` empty.
 
 If an image is both seen and felt (霜满天 as cold in the air), choose the dominant one and write the other in `note`. `Synesthetic` only when the line itself fuses them, not when the annotator can think of two. Remember section 1: if the second sense sits in its own noun, that noun is a separate image.
 
@@ -126,12 +132,14 @@ Provisional list (to be revised at the meeting; **write any missing value in the
 | Joyful | pleasure, brightness |
 | Anxious | unrest, worry |
 | Grieving | sorrow, loss |
+| Puzzled | doubt, surprise, wondering what one sees (added in v0.2: a question such as "Could there have been a frost already?") |
 
 Rules:
 
 - One value per realization. If two seem right, take the stronger and mention the other in `note`.
+- If the image itself carries **no feeling** (an object that only places the scene, such as 床 in 床前明月光), leave the cell empty.
 - Judge from the line and its neighbours, not from the poem's title or from your memory of the poem's reputation.
-- Translation realizations get a tone too: judge the English words as a reader with no access to the Chinese.
+- Translation realizations get a tone too. Judge them from the **English line and its English neighbours only**: do not copy the tone you gave the Chinese, and do not use what you know about the original poem. If the English line gives no clear tone, leave the cell empty.
 
 ## 7. Rendering `outcome`
 
@@ -170,9 +178,10 @@ An added word attached to a source image is not Added: see Explicated in 7.1.
 **`connection_mode`** (S2, 意象并置). Judge **each line separately**, looking at how its images are related in the Chinese.
 
 - *Juxtaposed*: the images stand side by side and no verb, preposition or particle states their relation (鸡声茅店月, 人迹板桥霜; 月落乌啼霜满天).
-- *Connected*: a verb or particle states how one image acts on or relates to another (荷风送香气, 夜半钟声到客船).
+- *Connected*: a verb, preposition, particle or **locative word** (前, 上, 下, 中, 外, 边) states how one image acts on or relates to another (荷风送香气, 夜半钟声到客船, 床前明月光).
+- A line with **fewer than two images** has no relation to judge: leave `connection_mode` empty (疑是地上霜, 举头望明月).
 
-**`has_emotional_turn`** (S3, 意脉). `true` on the line where the feeling first changes direction (from observing to missing, from calm to longing). Always add `turn_description`, one sentence. Most poems have one turn at most; do not mark a turn on every line. Leave the column empty on the other lines.
+**`has_emotional_turn`** (S3, 意脉). `true` on the line where the new feeling is **first stated** (from observing to missing, from calm to longing): in 静夜思 that is L4 (思故乡), not L3 (举头), which only leads to it. If an earlier line prepares the turn, mention it in `turn_description`. Always add `turn_description`, one sentence. Most poems have one turn at most; do not mark a turn on every line. Leave the column empty on the other lines.
 
 **Line renderings** (`line_renderings.csv`): one row for each source line that is **Juxtaposed** or has an **emotional turn**. `target_line_id` is the aligned English line from `translation_lines.csv`.
 
@@ -188,23 +197,49 @@ An added word attached to a source image is not Added: see Explicated in 7.1.
 |-------|--------|
 | image definition, five categories, symbolism, juxtaposition | S2 |
 | widened image (persons, senses, bodily states), contextual tone, emotional turn | S3 |
-| outcome values and decision order, `symbolism_lost` and `symbolism_explained`, ID rules | project (to be tested on the pilot) |
+| outcome values and decision order, `symbolism_lost` and `symbolism_explained` (and their line scope), ID rules, the rules added in v0.2 | project (to be tested on the pilot) |
 
 ## 10. Open decisions for the pilot meeting
 
 1. Do place names, allusions, abstract nouns and bodily actions count (BORDERLINE group, section 1)?
 2. How to split subject-predicate pairs whose sensory content is in the verb (乌啼, 月落).
 3. Boundaries of Generalized, Specified, Substituted, Explicated.
-4. Final tone list and its definitions.
+4. Final tone list and its definitions (Puzzled was added in v0.2 for the pilot; keep it or not).
 5. Whether `symbolism` should be decided on the concept or on each realization (月 is nostalgic in 静夜思, closer to serene in 竹里馆).
 6. Whether one image can have two modalities in the data.
 7. Whether `conventional_connotation` needs its own value list for associations that are not feelings (integrity, parting, love), instead of the tone list.
 
 Everything the pilot teaches goes into `extraction/pilot-log.md` first; the codebook is edited once, after the meeting.
 
+**Decided during the pilot (v0.2)**, after B's first poem (静夜思); A and C follow these from now on:
+
+| # | Question | Decision | Section |
+|---|----------|----------|---------|
+| a | Do locative words (前, 上, 下) connect images? | Yes: Connected | 8 |
+| b | Connection mode of a line with one image | Empty | 8 |
+| c | Scope of `symbolism_lost` | The aligned English line; the whole poem is derived by a query | 4.2 |
+| d | A word naming the object of the feeling (故乡) | NoSymbolism | 4.1 |
+| e | Tone of an image that carries no feeling (床) | Empty | 6 |
+| f | Modality of an image only thought of (故乡) | Empty | 5 |
+| g | Line of the emotional turn | Where the new feeling is first stated | 8 |
+| h | Tone of English realizations | From the English line and its English neighbours only; empty if unclear | 6 |
+| i | Missing tone for doubt or surprise | Puzzled added (provisional) | 6 |
+| j | AI help with judgments | Report it in the pilot log | General rules |
+
 ---
 
-## Changes from v0
+## Changes from v0.1
+
+Decided by the group after B annotated 静夜思 (see the table at the end of section 10):
+
+- Section 8: locative words (前, 上, 下, ...) make a line Connected; a line with fewer than two images gets no `connection_mode`; the emotional turn goes on the line where the new feeling is first stated.
+- Section 4.2: `symbolism_lost` and `symbolism_explained` are judged on the aligned English line only; the whole-poem status is derived by a query.
+- Section 4.1: a word that names the object of the feeling (故乡) is NoSymbolism.
+- Section 5: images that are only thought of get no `sensory_modality`.
+- Section 6: images with no feeling get no tone; English tones are judged from the English alone and may be empty; `Puzzled` added to the provisional list (also in the ontology).
+- General rules: AI help with any judgment is reported in the pilot log.
+
+## Changes from v0 to v0.1
 
 - Section 7: the decision order is now a tree on the head word. In v0, Retained came before Explicated with "stop at the first match", so Explicated could never be reached. Added is no longer part of the per-image order: it has its own pass (7.2).
 - Section 4.2: `symbolism_lost` and `symbolism_explained` are defined (they were named but had no rule).

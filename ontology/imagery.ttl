@@ -123,6 +123,7 @@ foaf:Person rdfs:label "Person"@en .
 :Joyful     a :Tone ; rdfs:label "joyful"@en .
 :Anxious    a :Tone ; rdfs:label "anxious"@en .
 :Grieving   a :Tone ; rdfs:label "grieving"@en .
+:Puzzled    a :Tone ; rdfs:label "puzzled"@en ; rdfs:comment "Doubt, surprise, wondering what one sees. Added for the pilot (codebook v0.2)."@en .
 
 # 2.6 Line-level vocabularies (S2, S3)
 :ConnectionMode a owl:Class ; rdfs:label "Connection mode"@en .
@@ -336,6 +337,7 @@ foaf:Person rdfs:label "Person"@en .
 :Lofty a skos:Concept ; skos:inScheme :ToneScheme .
 :Lonely a skos:Concept ; skos:inScheme :ToneScheme .
 :Nostalgic a skos:Concept ; skos:inScheme :ToneScheme .
+:Puzzled a skos:Concept ; skos:inScheme :ToneScheme .
 :Serene a skos:Concept ; skos:inScheme :ToneScheme .
 :Connected a skos:Concept ; skos:inScheme :ConnectionModeScheme .
 :Juxtaposed a skos:Concept ; skos:inScheme :ConnectionModeScheme .
