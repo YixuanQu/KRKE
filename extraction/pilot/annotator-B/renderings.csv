@@ -1,0 +1,51 @@
+rendering_id,translation_id,source_realization_id,target_realization_id,outcome,symbolism_lost,symbolism_explained,annotation_method,annotator,note
+jingyesi_r_L1_chuang,jingyesi_en,jingyesi_zh_L1_chuang,jingyesi_en_L1_chuang,Retained,,,Manual,B,foot of my bed renders 床前
+jingyesi_r_L1_yue,jingyesi_en,jingyesi_zh_L1_yue,jingyesi_en_L1_yue,Generalized,true,false,Manual,B,every moonlight is a gleam but not every gleam is moonlight; the moon is only named in L3
+jingyesi_r_L2_shuang,jingyesi_en,jingyesi_zh_L2_shuang,jingyesi_en_L2_shuang,Retained,false,false,Manual,B,already is added but does not describe the frost; the doubt of 疑是 is kept as a question
+jingyesi_r_L3_yue,jingyesi_en,jingyesi_zh_L3_yue,jingyesi_en_L3_yue,Retained,false,false,Manual,B,modifier lost: 明; the next line (thought of home) keeps the link to home
+jingyesi_r_L4_guxiang,jingyesi_en,jingyesi_zh_L4_guxiang,jingyesi_en_L4_guxiang,Generalized,,,Manual,B,every 故乡 is a home but not every home is a 故乡; Retained also possible (open decision 3)
+shangshanzaoxing_r_L1_zhengduo,shangshanzaoxing_en,shangshanzaoxing_zh_L1_zhengduo,shangshanzaoxing_en_L1_zhengduo,Retained,,,Manual,B,铎 = bells; 征 rendered as journeying
+shangshanzaoxing_r_L1_chen,shangshanzaoxing_en,shangshanzaoxing_zh_L1_chen,shangshanzaoxing_en_L1_chen,Generalized,,,Manual,B,晨 (dawn) becomes early: broader; Omitted also possible
+shangshanzaoxing_r_L2_ke,shangshanzaoxing_en,shangshanzaoxing_zh_L2_ke,shangshanzaoxing_en_L2_ke,Retained,,,Manual,B,
+shangshanzaoxing_r_L2_guxiang,shangshanzaoxing_en,shangshanzaoxing_zh_L2_guxiang,shangshanzaoxing_en_L2_guxiang,Generalized,,,Manual,B,every 故乡 is a home but not every home is a 故乡 (as in jingyesi)
+shangshanzaoxing_r_L3_jisheng,shangshanzaoxing_en,shangshanzaoxing_zh_L3_jisheng,shangshanzaoxing_en_L3_jisheng,Retained,,,Manual,B,
+shangshanzaoxing_r_L3_maodian,shangshanzaoxing_en,shangshanzaoxing_zh_L3_maodian,shangshanzaoxing_en_L3_maodian,Retained,,,Manual,B,modifier changed: 茅 (thatched) becomes small
+shangshanzaoxing_r_L3_yue,shangshanzaoxing_en,shangshanzaoxing_zh_L3_yue,shangshanzaoxing_en_L3_yue,Retained,false,false,Manual,B,
+shangshanzaoxing_r_L4_renji,shangshanzaoxing_en,shangshanzaoxing_zh_L4_renji,shangshanzaoxing_en_L4_renji,Retained,,,Manual,B,
+shangshanzaoxing_r_L4_banqiao,shangshanzaoxing_en,shangshanzaoxing_zh_L4_banqiao,shangshanzaoxing_en_L4_banqiao,Retained,,,Manual,B,boards of bridge renders 板桥 word for word
+shangshanzaoxing_r_L4_shuang,shangshanzaoxing_en,shangshanzaoxing_zh_L4_shuang,shangshanzaoxing_en_L4_shuang,Retained,false,false,Manual,B,
+shangshanzaoxing_r_L5_huye,shangshanzaoxing_en,shangshanzaoxing_zh_L5_huye,shangshanzaoxing_en_L5_huye,Retained,,,Manual,B,槲 is usually Quercus dentata; Mongolian oak is a close species
+shangshanzaoxing_r_L5_shanlu,shangshanzaoxing_en,shangshanzaoxing_zh_L5_shanlu,shangshanzaoxing_en_L5_shanlu,Retained,,,Manual,B,
+shangshanzaoxing_r_L6_zhihua,shangshanzaoxing_en,shangshanzaoxing_zh_L6_zhihua,shangshanzaoxing_en_L6_zhihua,Substituted,,,Manual,B,枳 (trifoliate orange) becomes citron: another citrus at the same level
+shangshanzaoxing_r_L6_yiqiang,shangshanzaoxing_en,shangshanzaoxing_zh_L6_yiqiang,shangshanzaoxing_en_L6_yiqiang,Retained,,,Manual,B,
+shangshanzaoxing_r_L7_duling,shangshanzaoxing_en,shangshanzaoxing_zh_L7_duling,shangshanzaoxing_en_L7_duling,Explicated,,,Manual,B,Tomb is added: 杜陵 is named after a Han emperor's tomb
+shangshanzaoxing_r_L7_meng,shangshanzaoxing_en,shangshanzaoxing_zh_L7_meng,shangshanzaoxing_en_L7_meng,Retained,,,Manual,B,
+shangshanzaoxing_r_L8_fu,shangshanzaoxing_en,shangshanzaoxing_zh_L8_fu,shangshanzaoxing_en_L8_fu,Generalized,,,Manual,B,wild duck becomes ducks; bobbing is added
+shangshanzaoxing_r_L8_yan,shangshanzaoxing_en,shangshanzaoxing_zh_L8_yan,,Omitted,true,false,Manual,B,凫雁 rendered as ducks only: the wild goose and its link to home are lost
+shangshanzaoxing_r_L8_tang,shangshanzaoxing_en,shangshanzaoxing_zh_L8_tang,shangshanzaoxing_en_L8_tang,Retained,,,Manual,B,回 rendered as curving
+fengqiaoyebo_r_L1_yue,fengqiaoyebo_en,fengqiaoyebo_zh_L1_yue,fengqiaoyebo_en_L1_yue,Retained,false,false,Manual,B,
+fengqiaoyebo_r_L1_wu,fengqiaoyebo_en,fengqiaoyebo_zh_L1_wu,fengqiaoyebo_en_L1_wu,Retained,false,false,Manual,B,啼 rendered as caws; a crow is also a bleak bird in English
+fengqiaoyebo_r_L1_shuang,fengqiaoyebo_en,fengqiaoyebo_zh_L1_shuang,fengqiaoyebo_en_L1_shuang,Retained,false,false,Manual,B,
+fengqiaoyebo_r_L1_tian,fengqiaoyebo_en,fengqiaoyebo_zh_L1_tian,,Omitted,,,Manual,B,霜满天 becomes through the frost: the sky is not named
+fengqiaoyebo_r_L2_jiang,fengqiaoyebo_en,fengqiaoyebo_zh_L2_jiang,,Omitted,,,Manual,B,江枫 becomes maple-trees: the river is not named
+fengqiaoyebo_r_L2_feng,fengqiaoyebo_en,fengqiaoyebo_zh_L2_feng,fengqiaoyebo_en_L2_feng,Explicated,true,false,Manual,B,shadows of is added; the maple's link to autumn sorrow does not reach an English reader
+fengqiaoyebo_r_L2_yuhuo,fengqiaoyebo_en,fengqiaoyebo_zh_L2_yuhuo,fengqiaoyebo_en_L2_yuhuo,Explicated,,,Manual,B,a fisherman moves with spells out 渔; the fishing fires become one moving torch
+fengqiaoyebo_r_L3_gusucheng,fengqiaoyebo_en,fengqiaoyebo_zh_L3_gusucheng,fengqiaoyebo_en_L3_gusucheng,Retained,,,Manual,B,old name 姑苏 replaced by the modern Suzhou; 城 not rendered
+fengqiaoyebo_r_L3_hanshansi,fengqiaoyebo_en,fengqiaoyebo_zh_L3_hanshansi,fengqiaoyebo_en_L3_hanshansi,Retained,,,Manual,B,寒山 (the monk Hanshan) read literally as Cold Mountain
+fengqiaoyebo_r_L4_yeban,fengqiaoyebo_en,fengqiaoyebo_zh_L4_yeban,fengqiaoyebo_en_L4_yeban,Retained,,,Manual,B,
+fengqiaoyebo_r_L4_zhongsheng,fengqiaoyebo_en,fengqiaoyebo_zh_L4_zhongsheng,fengqiaoyebo_en_L4_zhongsheng,Retained,false,false,Manual,B,Ringing keeps the sound; the temple in L3 keeps the Buddhist setting
+fengqiaoyebo_r_L4_kechuan,fengqiaoyebo_en,fengqiaoyebo_zh_L4_kechuan,fengqiaoyebo_en_L4_kechuan,Retained,,,Manual,B,modifier changed: 客 (traveller's) becomes my
+xiariannantingxinda_r_L1_shanguang,xiariannantingxinda_en,xiariannantingxinda_zh_L1_shanguang,xiariannantingxinda_en_L1_shanguang,Retained,,,Manual,B,
+xiariannantingxinda_r_L2_yue,xiariannantingxinda_en,xiariannantingxinda_zh_L2_yue,xiariannantingxinda_en_L2_yue,Retained,false,false,Manual,B,池 moved to from the lake; slow renders 渐
+xiariannantingxinda_r_L3_sanfa,xiariannantingxinda_en,xiariannantingxinda_zh_L3_sanfa,xiariannantingxinda_en_L3_sanfa,Retained,true,false,Manual,B,loosen my hair keeps the act but not the recluse's freedom it signals
+xiariannantingxinda_r_L3_xiliang,xiariannantingxinda_en,xiariannantingxinda_zh_L3_xiliang,xiariannantingxinda_en_L3_xiliang,Retained,,,Manual,B,
+xiariannantingxinda_r_L4_xuan,xiariannantingxinda_en,xiariannantingxinda_zh_L4_xuan,xiariannantingxinda_en_L4_xuan,Retained,,,Manual,B,轩 (window or porch) rendered as window
+xiariannantingxinda_r_L5_hefeng,xiariannantingxinda_en,xiariannantingxinda_zh_L5_hefeng,xiariannantingxinda_en_L5_hefeng,Retained,,,Manual,B,荷 moved from the wind to the odours (of lotuses)
+xiariannantingxinda_r_L5_xiangqi,xiariannantingxinda_en,xiariannantingxinda_zh_L5_xiangqi,xiariannantingxinda_en_L5_xiangqi,Retained,,,Manual,B,the smell is kept: Olfactory in both languages
+xiariannantingxinda_r_L6_zhulu,xiariannantingxinda_en,xiariannantingxinda_zh_L6_zhulu,xiariannantingxinda_en_L6_zhulu,Retained,,,Manual,B,竹 becomes bamboo-leaves
+xiariannantingxinda_r_L6_qingxiang,xiariannantingxinda_en,xiariannantingxinda_zh_L6_qingxiang,xiariannantingxinda_en_L6_qingxiang,Specified,,,Manual,B,every music is a sound but not every sound is music
+xiariannantingxinda_r_L7_mingqin,xiariannantingxinda_en,xiariannantingxinda_zh_L7_mingqin,xiariannantingxinda_en_L7_mingqin,Substituted,true,false,Manual,B,the Chinese zither becomes a lute: another stringed instrument; the link to Boya is lost
+xiariannantingxinda_r_L8_zhiyin,xiariannantingxinda_en,xiariannantingxinda_zh_L8_zhiyin,xiariannantingxinda_en_L8_zhiyin,Explicated,false,true,Manual,B,the allusion is replaced by its meaning; the story of Boya and Ziqi is not named
+xiariannantingxinda_r_L9_guren,xiariannantingxinda_en,xiariannantingxinda_zh_L9_guren,xiariannantingxinda_en_L9_guren,Retained,,,Manual,B,
+xiariannantingxinda_r_L10_zhongxiao,xiariannantingxinda_en,xiariannantingxinda_zh_L10_zhongxiao,xiariannantingxinda_en_L10_zhongxiao,Retained,,,Manual,B,
+xiariannantingxinda_r_L10_meng,xiariannantingxinda_en,xiariannantingxinda_zh_L10_meng,xiariannantingxinda_en_L10_meng,Retained,,,Manual,B,the friend becomes the troubler of the dreams: the point of view changes

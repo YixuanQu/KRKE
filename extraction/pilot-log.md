@@ -67,7 +67,32 @@ Rules for what to label are in `codebook.md`; this section only says how to work
 
 | Where | Item | Problem | My choice |
 |-------|------|---------|-----------|
-| | | | |
+| jingyesi_en_L1 to L4 and all jingyesi renderings | English counterparts, English tones and outcomes | My English level | Drafted with Claude's help and reviewed by me; please note this when comparing agreement |
+| jingyesi_zh_L1 | 床前 (connection_mode) | Do locative words like 前 / 上 / 下 count as connectors? The codebook only names verbs, prepositions and particles | Connected: 前 states where the moonlight is relative to the bed; first I chose Juxtaposed |
+| jingyesi_zh_L2 to L4 | connection_mode | Lines with only one image: the codebook does not say what to do | Left empty |
+| jingyesi_zh_L1 / en_L1 | symbolism_lost for 明月 → gleam | Judge on the aligned line or on the whole translation? The moon is missing in L1 but named in L3 | true (judged on the line); would be false on the whole poem |
+| jingyesi_zh_L4 | 故乡 (symbolism) | A word that names the object of the feeling does not stand for anything else; the codebook should say this is NoSymbolism | NoSymbolism |
+| jingyesi_zh_L1 | 床 (contextual_tone) | Some images carry no feeling; the codebook asks for one tone per realization | Left empty |
+| jingyesi_zh_L4 | 故乡 (sensory_modality) | Thought of, not perceived: no modality fits | Left empty |
+| jingyesi_zh_L4 | turn on L3 or L4 | Mark the line where the movement starts (举头) or the line where the feeling is stated (思)? | L4 (first chose L3) |
+| all English tones | contextual_tone (en) | Hard to judge English "as a reader with no access to the Chinese" when we know the poem | Judged as well as possible |
+| shangshanzaoxing (all) | Chinese image attributes, English counterparts, English tones and outcomes | Speed and my English level | Drafted with Claude's help from my image list and reviewed by me; please note this when comparing agreement |
+| shangshanzaoxing_zh_L3 and L4 | juxtaposition_broken | Does an "and" in a list break the juxtaposition? The English still lists the images side by side | true (by the rule: a conjunction is added) |
+| shangshanzaoxing_zh_L7 | 杜陵梦 (connection_mode) | One noun modifies the other (dream of Duling): side by side but not a juxtaposed scene | Connected |
+| fengqiaoyebo (all) | image list corrected by Claude; Chinese image attributes | Speed and confidence | Drafted with Claude's help from my first list and reviewed by me; please note this when comparing agreement |
+| fengqiaoyebo (all) | image list, Chinese image attributes, English counterparts, English tones, outcomes and line labels | Speed and my English level | Drafted with Claude's help from my first list and reviewed by me; please note this when comparing agreement |
+| xiariannantingxinda (all) | image list, image attributes, English counterparts, English tones, outcomes and line labels | Speed and my English level | Drafted with Claude's help and reviewed by me; please note this when comparing agreement |
+
+**My BORDERLINE items (13)**
+
+| Type | Items |
+|------|-------|
+| Place names | 故乡 (jingyesi L4, shangshanzaoxing L2), 杜陵, 姑苏城, 寒山寺 |
+| Time words | 晨, 夜半, 中宵 |
+| Abstract nouns (dream) | 梦, 梦想 |
+| Persons thought of | 故人 |
+| Allusions | 知音 |
+| Bodily actions | 散发 |
 
 ## Annotator C
 
@@ -85,7 +110,7 @@ Rules for what to label are in `codebook.md`; this section only says how to work
 
 List any tone you needed that is not in the provisional list (`codebook.md` section 6), with the line where you needed it.
 
--
+- Puzzled / Wondering: jingyesi_en_L2 ("Could there have been a frost already?"), a question with surprise rather than any of the eight tones
 
 ## Decisions at the meeting
 

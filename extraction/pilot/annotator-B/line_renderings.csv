@@ -1,0 +1,8 @@
+line_rendering_id,translation_id,source_line_id,target_line_id,juxtaposition_broken,added_connective,turn_lost,parallelism_lost,annotation_method,annotator,note
+jingyesi_lr_L4,jingyesi_en,jingyesi_zh_L4,jingyesi_en_L4,,,false,,Manual,B,suddenly marks the turn in the English
+shangshanzaoxing_lr_L3,shangshanzaoxing_en,shangshanzaoxing_zh_L3,shangshanzaoxing_en_L3,true,and,,,Manual,B,the English keeps a list but joins inn and moon with and
+shangshanzaoxing_lr_L4,shangshanzaoxing_en,shangshanzaoxing_zh_L4,shangshanzaoxing_en_L4,true,and,,,Manual,B,list form; and joins bridge and frost
+shangshanzaoxing_lr_L7,shangshanzaoxing_en,shangshanzaoxing_zh_L7,shangshanzaoxing_en_L7,,,false,,Manual,B,Thus reminded marks the turn
+fengqiaoyebo_lr_L1,fengqiaoyebo_en,fengqiaoyebo_zh_L1,fengqiaoyebo_en_L1,true,while / through,,,Manual,B,While I watch ... through the frost: the three scenes become one sentence
+fengqiaoyebo_lr_L2,fengqiaoyebo_en,fengqiaoyebo_zh_L2,fengqiaoyebo_en_L2,,,true,,Manual,B,对愁眠 is not rendered: no sorrow and no sleeplessness in the English line
+xiariannantingxinda_lr_L8,xiariannantingxinda_en,xiariannantingxinda_zh_L8,xiariannantingxinda_en_L8,,,false,,Manual,B,But alas marks the turn

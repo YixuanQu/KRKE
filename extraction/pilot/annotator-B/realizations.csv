@@ -1,0 +1,98 @@
+realization_id,text_id,line_id,image_id,surface_form,lang,sensory_modality,presentation_mode,contextual_tone,annotation_method,annotator,note
+jingyesi_zh_L1_chuang,jingyesi_zh,jingyesi_zh_L1,chuang,床,zh,Visual,,,Manual,B,
+jingyesi_zh_L1_yue,jingyesi_zh,jingyesi_zh_L1,yue,明月,zh,Visual,,Serene,Manual,B,光 included: the image is the moonlight; Lonely also possible
+jingyesi_zh_L2_shuang,jingyesi_zh,jingyesi_zh_L2,shuang,霜,zh,Visual,,Desolate,Manual,B,metaphor: 疑是地上霜 (moonlight seen as frost); symbolism unsure
+jingyesi_zh_L3_yue,jingyesi_zh,jingyesi_zh_L3,yue,明月,zh,Visual,,Nostalgic,Manual,B,looking up at the moon leads to 思故乡 in L4
+jingyesi_zh_L4_guxiang,jingyesi_zh,jingyesi_zh_L4,guxiang,故乡,zh,,,Nostalgic,Manual,B,BORDERLINE: place and abstract noun; thought of rather than seen
+jingyesi_en_L1_chuang,jingyesi_en,jingyesi_en_L1,chuang,bed,en,Visual,,,Manual,B,on the foot of my bed
+jingyesi_en_L1_yue,jingyesi_en,jingyesi_en_L1,yue,gleam,en,Visual,,Serene,Manual,B,So bright a gleam; the moon is not named until L3
+jingyesi_en_L2_shuang,jingyesi_en,jingyesi_en_L2,shuang,frost,en,Visual,,Puzzled,Manual,B,question form: doubt and surprise
+jingyesi_en_L3_yue,jingyesi_en,jingyesi_en_L3,yue,moonlight,en,Visual,,Serene,Manual,B,calm discovery; no longing in this line
+jingyesi_en_L4_guxiang,jingyesi_en,jingyesi_en_L4,guxiang,home,en,,,Nostalgic,Manual,B,
+shangshanzaoxing_zh_L1_zhengduo,shangshanzaoxing_zh,shangshanzaoxing_zh_L1,zhengduo,征铎,zh,Auditory,,Grieving,Manual,B,动征铎: the bells shake and ring as the journey starts; tone from 悲 in L2
+shangshanzaoxing_zh_L1_chen,shangshanzaoxing_zh,shangshanzaoxing_zh_L1,chen,晨,zh,,,,Manual,B,BORDERLINE: time word; the dawn is implied rather than shown
+shangshanzaoxing_zh_L2_ke,shangshanzaoxing_zh,shangshanzaoxing_zh_L2,ke,客,zh,,,Grieving,Manual,B,the traveller is the poet himself (S3: the self as image)
+shangshanzaoxing_zh_L2_guxiang,shangshanzaoxing_zh,shangshanzaoxing_zh_L2,guxiang,故乡,zh,,,Nostalgic,Manual,B,BORDERLINE: place and abstract noun; thought of rather than seen
+shangshanzaoxing_zh_L3_jisheng,shangshanzaoxing_zh,shangshanzaoxing_zh_L3,jisheng,鸡声,zh,Auditory,,Lonely,Manual,B,
+shangshanzaoxing_zh_L3_maodian,shangshanzaoxing_zh,shangshanzaoxing_zh_L3,maodian,茅店,zh,Visual,,Lonely,Manual,B,
+shangshanzaoxing_zh_L3_yue,shangshanzaoxing_zh,shangshanzaoxing_zh_L3,yue,月,zh,Visual,,Lonely,Manual,B,the setting moon at dawn
+shangshanzaoxing_zh_L4_renji,shangshanzaoxing_zh,shangshanzaoxing_zh_L4,renji,人迹,zh,Visual,,Desolate,Manual,B,
+shangshanzaoxing_zh_L4_banqiao,shangshanzaoxing_zh,shangshanzaoxing_zh_L4,banqiao,板桥,zh,Visual,,Desolate,Manual,B,
+shangshanzaoxing_zh_L4_shuang,shangshanzaoxing_zh,shangshanzaoxing_zh_L4,shuang,霜,zh,Visual,,Desolate,Manual,B,footprints in the frost on the bridge
+shangshanzaoxing_zh_L5_huye,shangshanzaoxing_zh,shangshanzaoxing_zh_L5,huye,槲叶,zh,Visual,,Desolate,Manual,B,falling leaves
+shangshanzaoxing_zh_L5_shanlu,shangshanzaoxing_zh,shangshanzaoxing_zh_L5,shanlu,山路,zh,Visual,,Desolate,Manual,B,
+shangshanzaoxing_zh_L6_zhihua,shangshanzaoxing_zh,shangshanzaoxing_zh_L6,zhihua,枳花,zh,Visual,,Serene,Manual,B,明: the white blossoms light up the wall; Desolate also possible
+shangshanzaoxing_zh_L6_yiqiang,shangshanzaoxing_zh,shangshanzaoxing_zh_L6,yiqiang,驿墙,zh,Visual,,Serene,Manual,B,
+shangshanzaoxing_zh_L7_duling,shangshanzaoxing_zh,shangshanzaoxing_zh_L7,duling,杜陵,zh,,,Nostalgic,Manual,B,BORDERLINE: place name; the home the poet longs for
+shangshanzaoxing_zh_L7_meng,shangshanzaoxing_zh,shangshanzaoxing_zh_L7,meng,梦,zh,,,Nostalgic,Manual,B,BORDERLINE: abstract noun; the dream of home
+shangshanzaoxing_zh_L8_fu,shangshanzaoxing_zh,shangshanzaoxing_zh_L8,fu,凫,zh,Visual,,Serene,Manual,B,scene inside the dream of home; contrast with the cold road
+shangshanzaoxing_zh_L8_yan,shangshanzaoxing_zh,shangshanzaoxing_zh_L8,yan,雁,zh,Visual,,Serene,Manual,B,conventional connotation Nostalgic differs from the tone here
+shangshanzaoxing_zh_L8_tang,shangshanzaoxing_zh,shangshanzaoxing_zh_L8,tang,回塘,zh,Visual,,Serene,Manual,B,
+shangshanzaoxing_en_L1_zhengduo,shangshanzaoxing_en,shangshanzaoxing_en_L1,zhengduo,journeying bells,en,Auditory,,Grieving,Manual,B,disturbs the journeying bells; next line grieves
+shangshanzaoxing_en_L1_chen,shangshanzaoxing_en,shangshanzaoxing_en_L1,chen,early,en,,,,Manual,B,Getting up early: an adverb; no dawn scene
+shangshanzaoxing_en_L2_ke,shangshanzaoxing_en,shangshanzaoxing_en_L2,ke,The traveler,en,,,Grieving,Manual,B,
+shangshanzaoxing_en_L2_guxiang,shangshanzaoxing_en,shangshanzaoxing_en_L2,guxiang,home,en,,,Grieving,Manual,B,grieves for leaving home
+shangshanzaoxing_en_L3_jisheng,shangshanzaoxing_en,shangshanzaoxing_en_L3,jisheng,Cocks crow,en,Auditory,,Lonely,Manual,B,
+shangshanzaoxing_en_L3_maodian,shangshanzaoxing_en,shangshanzaoxing_en_L3,maodian,small inn,en,Visual,,Lonely,Manual,B,
+shangshanzaoxing_en_L3_yue,shangshanzaoxing_en,shangshanzaoxing_en_L3,yue,the moon,en,Visual,,Lonely,Manual,B,
+shangshanzaoxing_en_L4_renji,shangshanzaoxing_en,shangshanzaoxing_en_L4,renji,Footprints,en,Visual,,Desolate,Manual,B,
+shangshanzaoxing_en_L4_banqiao,shangshanzaoxing_en,shangshanzaoxing_en_L4,banqiao,boards of bridge,en,Visual,,Desolate,Manual,B,
+shangshanzaoxing_en_L4_shuang,shangshanzaoxing_en,shangshanzaoxing_en_L4,shuang,the frost,en,Visual,,Desolate,Manual,B,
+shangshanzaoxing_en_L5_huye,shangshanzaoxing_en,shangshanzaoxing_en_L5,huye,Leaves of Mongolian oak,en,Visual,,Desolate,Manual,B,leaves fall
+shangshanzaoxing_en_L5_shanlu,shangshanzaoxing_en,shangshanzaoxing_en_L5,shanlu,the mountain paths,en,Visual,,Desolate,Manual,B,
+shangshanzaoxing_en_L6_zhihua,shangshanzaoxing_en,shangshanzaoxing_en_L6,zhihua,Citron flowers,en,Visual,,Serene,Manual,B,brighten
+shangshanzaoxing_en_L6_yiqiang,shangshanzaoxing_en,shangshanzaoxing_en_L6,yiqiang,the walls of the post,en,Visual,,Serene,Manual,B,
+shangshanzaoxing_en_L7_duling,shangshanzaoxing_en,shangshanzaoxing_en_L7,duling,Duling Tomb,en,,,Nostalgic,Manual,B,
+shangshanzaoxing_en_L7_meng,shangshanzaoxing_en,shangshanzaoxing_en_L7,meng,the dream,en,,,Nostalgic,Manual,B,
+shangshanzaoxing_en_L8_fu,shangshanzaoxing_en,shangshanzaoxing_en_L8,fu,bobbing ducks,en,Visual,,Serene,Manual,B,
+shangshanzaoxing_en_L8_tang,shangshanzaoxing_en,shangshanzaoxing_en_L8,tang,the curving pool,en,Visual,,Serene,Manual,B,
+fengqiaoyebo_zh_L1_yue,fengqiaoyebo_zh,fengqiaoyebo_zh_L1,yue,月,zh,Visual,,Desolate,Manual,B,月落: 落 has no sound so it stays out of the surface form
+fengqiaoyebo_zh_L1_wu,fengqiaoyebo_zh,fengqiaoyebo_zh_L1,wu,乌啼,zh,Auditory,,Desolate,Manual,B,啼 carries the sound so it is in the surface form (open decision 2)
+fengqiaoyebo_zh_L1_shuang,fengqiaoyebo_zh,fengqiaoyebo_zh_L1,shuang,霜,zh,Tactile,,Desolate,Manual,B,霜满天: frost cannot fill the sky; the cold in the air is felt; Visual also possible
+fengqiaoyebo_zh_L1_tian,fengqiaoyebo_zh,fengqiaoyebo_zh_L1,tian,天,zh,Visual,,Desolate,Manual,B,
+fengqiaoyebo_zh_L2_jiang,fengqiaoyebo_zh,fengqiaoyebo_zh_L2,jiang,江,zh,Visual,,Grieving,Manual,B,江枫: river and maples are two things in the scene (unlike 茅店 where 茅 names the kind)
+fengqiaoyebo_zh_L2_feng,fengqiaoyebo_zh,fengqiaoyebo_zh_L2,feng,枫,zh,Visual,,Grieving,Manual,B,
+fengqiaoyebo_zh_L2_yuhuo,fengqiaoyebo_zh,fengqiaoyebo_zh_L2,yuhuo,渔火,zh,Visual,,Grieving,Manual,B,对愁眠: the sorrow is stated in this line
+fengqiaoyebo_zh_L3_gusucheng,fengqiaoyebo_zh,fengqiaoyebo_zh_L3,gusucheng,姑苏城,zh,,,,Manual,B,BORDERLINE: place name; places the scene
+fengqiaoyebo_zh_L3_hanshansi,fengqiaoyebo_zh,fengqiaoyebo_zh_L3,hanshansi,寒山寺,zh,,,,Manual,B,BORDERLINE: place name; not seen at night; the source of the bell
+fengqiaoyebo_zh_L4_yeban,fengqiaoyebo_zh,fengqiaoyebo_zh_L4,yeban,夜半,zh,,,,Manual,B,BORDERLINE: time word
+fengqiaoyebo_zh_L4_zhongsheng,fengqiaoyebo_zh,fengqiaoyebo_zh_L4,zhongsheng,钟声,zh,Auditory,,Lonely,Manual,B,SYMBOL: temple bell; calm and awakening
+fengqiaoyebo_zh_L4_kechuan,fengqiaoyebo_zh,fengqiaoyebo_zh_L4,kechuan,客船,zh,Visual,,Lonely,Manual,B,the traveller's boat; the poet is in it
+fengqiaoyebo_en_L1_yue,fengqiaoyebo_en,fengqiaoyebo_en_L1,yue,the moon,en,Visual,,Desolate,Manual,B,watch the moon go down
+fengqiaoyebo_en_L1_wu,fengqiaoyebo_en,fengqiaoyebo_en_L1,wu,a crow caws,en,Auditory,,Desolate,Manual,B,
+fengqiaoyebo_en_L1_shuang,fengqiaoyebo_en,fengqiaoyebo_en_L1,shuang,the frost,en,Tactile,,Desolate,Manual,B,caws through the frost: the frost fills the air
+fengqiaoyebo_en_L2_feng,fengqiaoyebo_en,fengqiaoyebo_en_L2,feng,maple-trees,en,Visual,,Serene,Manual,B,Under the shadows of maple-trees; no sorrow in the English line
+fengqiaoyebo_en_L2_yuhuo,fengqiaoyebo_en,fengqiaoyebo_en_L2,yuhuo,torch,en,Visual,,Serene,Manual,B,a fisherman moves with his torch
+fengqiaoyebo_en_L3_gusucheng,fengqiaoyebo_en,fengqiaoyebo_en_L3,gusucheng,Suzhou,en,,,,Manual,B,from beyond Suzhou
+fengqiaoyebo_en_L3_hanshansi,fengqiaoyebo_en,fengqiaoyebo_en_L3,hanshansi,the temple on Cold Mountain,en,,,,Manual,B,
+fengqiaoyebo_en_L4_yeban,fengqiaoyebo_en,fengqiaoyebo_en_L4,yeban,midnight,en,,,,Manual,B,the midnight bell
+fengqiaoyebo_en_L4_zhongsheng,fengqiaoyebo_en,fengqiaoyebo_en_L4,zhongsheng,bell,en,Auditory,,Lonely,Manual,B,Ringing for me
+fengqiaoyebo_en_L4_kechuan,fengqiaoyebo_en,fengqiaoyebo_en_L4,kechuan,my boat,en,Visual,,Lonely,Manual,B,here in my boat
+xiariannantingxinda_zh_L1_shanguang,xiariannantingxinda_zh,xiariannantingxinda_zh_L1,shanguang,山光,zh,Visual,,Serene,Manual,B,the evening light on the hills
+xiariannantingxinda_zh_L2_yue,xiariannantingxinda_zh,xiariannantingxinda_zh_L2,yue,池月,zh,Visual,,Serene,Manual,B,the moon over the pond
+xiariannantingxinda_zh_L3_sanfa,xiariannantingxinda_zh,xiariannantingxinda_zh_L3,sanfa,散发,zh,Bodily,,Serene,Manual,B,BORDERLINE: bodily action (S3 bodily state); SYMBOL: the carefree life of a recluse
+xiariannantingxinda_zh_L3_xiliang,xiariannantingxinda_zh,xiariannantingxinda_zh_L3,xiliang,夕凉,zh,Tactile,,Serene,Manual,B,
+xiariannantingxinda_zh_L4_xuan,xiariannantingxinda_zh,xiariannantingxinda_zh_L4,xuan,轩,zh,Visual,,Serene,Manual,B,闲敞 is not an image (a state of ease)
+xiariannantingxinda_zh_L5_hefeng,xiariannantingxinda_zh,xiariannantingxinda_zh_L5,hefeng,荷风,zh,Tactile,,Serene,Manual,B,the breeze is felt; the smell sits in 香气 (separate image)
+xiariannantingxinda_zh_L5_xiangqi,xiariannantingxinda_zh,xiariannantingxinda_zh_L5,xiangqi,香气,zh,Olfactory,,Serene,Manual,B,
+xiariannantingxinda_zh_L6_zhulu,xiariannantingxinda_zh,xiariannantingxinda_zh_L6,zhulu,竹露,zh,Visual,,Serene,Manual,B,the sound sits in 清响 (separate image)
+xiariannantingxinda_zh_L6_qingxiang,xiariannantingxinda_zh,xiariannantingxinda_zh_L6,qingxiang,清响,zh,Auditory,,Serene,Manual,B,
+xiariannantingxinda_zh_L7_mingqin,xiariannantingxinda_zh,xiariannantingxinda_zh_L7,mingqin,鸣琴,zh,Visual,,Lonely,Manual,B,SYMBOL: Boya's zither and true friendship; prepares the turn in L8
+xiariannantingxinda_zh_L8_zhiyin,xiariannantingxinda_zh,xiariannantingxinda_zh_L8,zhiyin,知音,zh,,,Lonely,Manual,B,BORDERLINE: allusion; SYMBOL: a friend who truly understands
+xiariannantingxinda_zh_L9_guren,xiariannantingxinda_zh,xiariannantingxinda_zh_L9,guren,故人,zh,,,Nostalgic,Manual,B,BORDERLINE: a person thought of (the object of the feeling)
+xiariannantingxinda_zh_L10_zhongxiao,xiariannantingxinda_zh,xiariannantingxinda_zh_L10,zhongxiao,中宵,zh,,,,Manual,B,BORDERLINE: time word
+xiariannantingxinda_zh_L10_meng,xiariannantingxinda_zh,xiariannantingxinda_zh_L10,meng,梦想,zh,,,Nostalgic,Manual,B,BORDERLINE: abstract noun; dreaming of the friend
+xiariannantingxinda_en_L1_shanguang,xiariannantingxinda_en,xiariannantingxinda_en_L1,shanguang,The mountain-light,en,Visual,,Serene,Manual,B,suddenly fails in the west
+xiariannantingxinda_en_L2_yue,xiariannantingxinda_en,xiariannantingxinda_en_L2,yue,the slow moon,en,Visual,,Serene,Manual,B,from the lake the slow moon rises
+xiariannantingxinda_en_L3_sanfa,xiariannantingxinda_en,xiariannantingxinda_en_L3,sanfa,loosen my hair,en,Bodily,,Serene,Manual,B,
+xiariannantingxinda_en_L3_xiliang,xiariannantingxinda_en,xiariannantingxinda_en_L3,xiliang,the evening coolness,en,Tactile,,Serene,Manual,B,
+xiariannantingxinda_en_L4_xuan,xiariannantingxinda_en,xiariannantingxinda_en_L4,xuan,my window,en,Visual,,Serene,Manual,B,lie down in peace
+xiariannantingxinda_en_L5_hefeng,xiariannantingxinda_en,xiariannantingxinda_en_L5,hefeng,The wind,en,Tactile,,Serene,Manual,B,
+xiariannantingxinda_en_L5_xiangqi,xiariannantingxinda_en,xiariannantingxinda_en_L5,xiangqi,odours of lotuses,en,Olfactory,,Serene,Manual,B,
+xiariannantingxinda_en_L6_zhulu,xiariannantingxinda_en,xiariannantingxinda_en_L6,zhulu,dew,en,Visual,,Serene,Manual,B,bamboo-leaves drip with a music of dew
+xiariannantingxinda_en_L6_qingxiang,xiariannantingxinda_en,xiariannantingxinda_en_L6,qingxiang,a music,en,Auditory,,Serene,Manual,B,
+xiariannantingxinda_en_L7_mingqin,xiariannantingxinda_en,xiariannantingxinda_en_L7,mingqin,my lute,en,Visual,,Lonely,Manual,B,next line: alas who here would understand
+xiariannantingxinda_en_L8_zhiyin,xiariannantingxinda_en,xiariannantingxinda_en_L8,zhiyin,who here would understand,en,,,Lonely,Manual,B,
+xiariannantingxinda_en_L9_guren,xiariannantingxinda_en,xiariannantingxinda_en_L9,guren,old friend,en,,,Nostalgic,Manual,B,I think of you old friend
+xiariannantingxinda_en_L10_zhongxiao,xiariannantingxinda_en,xiariannantingxinda_en_L10,zhongxiao,midnight,en,,,,Manual,B,
+xiariannantingxinda_en_L10_meng,xiariannantingxinda_en,xiariannantingxinda_en_L10,meng,dreams,en,,,Anxious,Manual,B,O troubler of my midnight dreams: the English stresses unrest
