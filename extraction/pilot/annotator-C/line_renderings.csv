@@ -1,0 +1,8 @@
+line_rendering_id,translation_id,source_line_id,target_line_id,juxtaposition_broken,added_connective,turn_lost,parallelism_lost,annotation_method,annotator,note
+jingyesi_lr_L4,jingyesi_en,jingyesi_zh_L4,jingyesi_en_L4,,,false,,Manual,C,The translation preserves the shift from observing the moon to thinking of home.
+shangshanzaoxing_lr_L2,shangshanzaoxing_en,shangshanzaoxing_zh_L2,shangshanzaoxing_en_L2,,,false,,Manual,C,The shift from departure to homesickness is preserved.
+shangshanzaoxing_lr_L3,shangshanzaoxing_en,shangshanzaoxing_zh_L3,shangshanzaoxing_en_L3,true,and,,,Manual,C,The conjunction explicitly connects the juxtaposed images.
+shangshanzaoxing_lr_L4,shangshanzaoxing_en,shangshanzaoxing_zh_L4,shangshanzaoxing_en_L4,true,and,,,Manual,C,The conjunction explicitly connects the juxtaposed images.
+fengqiaoyebo_lr_L1,fengqiaoyebo_en,fengqiaoyebo_zh_L1,fengqiaoyebo_en_L1,true,While; through,,,Manual,C,The translation introduces explicit temporal and spatial relations between the images.
+fengqiaoyebo_lr_L2,fengqiaoyebo_en,fengqiaoyebo_zh_L2,fengqiaoyebo_en_L2,true,Under; with,true,,Manual,C,The translation introduces spatial and possessive relations through an added figure while omitting the explicit sorrow of the source line.
+xiariannantingxinda_lr_L8,xiariannantingxinda_en,xiariannantingxinda_zh_L8,xiariannantingxinda_en_L8,,,false,,Manual,C,The translation preserves the emotional shift from peaceful enjoyment to regret over the absence of an understanding friend.

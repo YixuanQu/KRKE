@@ -1,0 +1,46 @@
+rendering_id,translation_id,source_realization_id,target_realization_id,outcome,symbolism_lost,symbolism_explained,annotation_method,annotator,note
+jingyesi_r_L1_chuang,jingyesi_en,jingyesi_zh_L1_chuang,jingyesi_en_L1_chuang,Retained,,,Manual,C,
+jingyesi_r_L1_yue,jingyesi_en,jingyesi_zh_L1_yue,jingyesi_en_L1_yue,Generalized,true,false,Manual,C,The moon is not explicitly named in the aligned English line.
+jingyesi_r_L2_shuang,jingyesi_en,jingyesi_zh_L2_shuang,jingyesi_en_L2_shuang,Retained,,false,Manual,C,It is unclear whether the conventional association with desolation is recoverable from the aligned English line.
+jingyesi_r_L3_yue,jingyesi_en,jingyesi_zh_L3_yue,jingyesi_en_L3_yue,Retained,false,false,Manual,C,modifier lost: 明
+jingyesi_r_L4_guxiang,jingyesi_en,jingyesi_zh_L4_guxiang,jingyesi_en_L4_guxiang,Retained,,,Manual,C,Home preserves the object of longing although its geographical meaning is less explicit.
+shangshanzaoxing_r_L1_duo,shangshanzaoxing_en,shangshanzaoxing_zh_L1_duo,shangshanzaoxing_en_L1_duo,Generalized,,,Manual,C,The specific type of bell is rendered by a broader term.
+shangshanzaoxing_r_L2_ke,shangshanzaoxing_en,shangshanzaoxing_zh_L2_ke,shangshanzaoxing_en_L2_ke,Retained,,,Manual,C,
+shangshanzaoxing_r_L2_guxiang,shangshanzaoxing_en,shangshanzaoxing_zh_L2_guxiang,shangshanzaoxing_en_L2_guxiang,Retained,,,Manual,C,Home preserves the object of longing.
+shangshanzaoxing_r_L3_jisheng,shangshanzaoxing_en,shangshanzaoxing_zh_L3_jisheng,shangshanzaoxing_en_L3_jisheng,Retained,,,Manual,C,
+shangshanzaoxing_r_L3_maodian,shangshanzaoxing_en,shangshanzaoxing_zh_L3_maodian,shangshanzaoxing_en_L3_maodian,Explicated,,,Manual,C,Modifier lost: 茅. The translation adds the description small.
+shangshanzaoxing_r_L3_yue,shangshanzaoxing_en,shangshanzaoxing_zh_L3_yue,shangshanzaoxing_en_L3_yue,Retained,,false,Manual,C,It is unclear whether the conventional association with homesickness is recoverable from the aligned English line alone.
+shangshanzaoxing_r_L4_renji,shangshanzaoxing_en,shangshanzaoxing_zh_L4_renji,shangshanzaoxing_en_L4_renji,Retained,,,Manual,C,
+shangshanzaoxing_r_L4_banqiao,shangshanzaoxing_en,shangshanzaoxing_zh_L4_banqiao,shangshanzaoxing_en_L4_banqiao,Retained,,,Manual,C,
+shangshanzaoxing_r_L4_shuang,shangshanzaoxing_en,shangshanzaoxing_zh_L4_shuang,shangshanzaoxing_en_L4_shuang,Retained,,false,Manual,C,The conventional association with desolation is uncertain in the aligned English line.
+shangshanzaoxing_r_L5_huye,shangshanzaoxing_en,shangshanzaoxing_zh_L5_huye,shangshanzaoxing_en_L5_huye,Substituted,,,Manual,C,Provisional outcome pending botanical verification.
+shangshanzaoxing_r_L6_zhihua,shangshanzaoxing_en,shangshanzaoxing_zh_L6_zhihua,shangshanzaoxing_en_L6_zhihua,Substituted,,,Manual,C,Provisional outcome pending botanical verification.
+shangshanzaoxing_r_L6_yiqiang,shangshanzaoxing_en,shangshanzaoxing_zh_L6_yiqiang,shangshanzaoxing_en_L6_yiqiang,Retained,,,Manual,C,
+shangshanzaoxing_r_L7_duling,shangshanzaoxing_en,shangshanzaoxing_zh_L7_duling,shangshanzaoxing_en_L7_duling,Specified,,,Manual,C,The translation narrows the geographical reference to a tomb rather than merely naming the place.
+shangshanzaoxing_r_L7_meng,shangshanzaoxing_en,shangshanzaoxing_zh_L7_meng,shangshanzaoxing_en_L7_meng,Retained,,,Manual,C,
+shangshanzaoxing_r_L8_fuyan,shangshanzaoxing_en,shangshanzaoxing_zh_L8_fuyan,shangshanzaoxing_en_L8_fuyan,Specified,,,Manual,C,Provisional outcome because only ducks are retained from the collective image.
+shangshanzaoxing_r_L8_huitang,shangshanzaoxing_en,shangshanzaoxing_zh_L8_huitang,shangshanzaoxing_en_L8_huitang,Retained,,,Manual,C,
+fengqiaoyebo_r_L1_yue,fengqiaoyebo_en,fengqiaoyebo_zh_L1_yue,fengqiaoyebo_en_L1_yue,Retained,,false,Manual,C,The moon is retained but its conventional association with homesickness is uncertain within the aligned line.
+fengqiaoyebo_r_L1_wu,fengqiaoyebo_en,fengqiaoyebo_zh_L1_wu,fengqiaoyebo_en_L1_wu,Retained,,,Manual,C,
+fengqiaoyebo_r_L1_shuang,fengqiaoyebo_en,fengqiaoyebo_zh_L1_shuang,fengqiaoyebo_en_L1_shuang,Retained,,false,Manual,C,The conventional association with desolation is uncertain within the aligned English line.
+fengqiaoyebo_r_L2_jiangfeng,fengqiaoyebo_en,fengqiaoyebo_zh_L2_jiangfeng,fengqiaoyebo_en_L2_jiangfeng,Retained,,,Manual,C,modifier lost: 江
+fengqiaoyebo_r_L2_yuhuo,fengqiaoyebo_en,fengqiaoyebo_zh_L2_yuhuo,fengqiaoyebo_en_L2_yuhuo,Specified,,,Manual,C,Provisionally classified as Specified because the translation identifies a particular lighting device.
+fengqiaoyebo_r_L3_gusu,fengqiaoyebo_en,fengqiaoyebo_zh_L3_gusu,fengqiaoyebo_en_L3_gusu,Retained,,,Manual,C,
+fengqiaoyebo_r_L3_hanshansi,fengqiaoyebo_en,fengqiaoyebo_zh_L3_hanshansi,fengqiaoyebo_en_L3_hanshansi,Retained,,,Manual,C,The temple name is translated literally.
+fengqiaoyebo_r_L4_zhongsheng,fengqiaoyebo_en,fengqiaoyebo_zh_L4_zhongsheng,fengqiaoyebo_en_L4_zhongsheng,Retained,,,Manual,C,The sound is expressed through ringing and identified by the midnight bell.
+fengqiaoyebo_r_L4_kechuan,fengqiaoyebo_en,fengqiaoyebo_zh_L4_kechuan,fengqiaoyebo_en_L4_kechuan,Explicated,,,Manual,C,modifier lost: 客. The possessive my makes the relationship between the boat and the speaker explicit.
+fengqiaoyebo_r_L2_yingzi,fengqiaoyebo_en,,fengqiaoyebo_en_L2_yingzi,Added,,,Manual,C,The shadows have no explicit source counterpart.
+fengqiaoyebo_r_L2_yufu,fengqiaoyebo_en,,fengqiaoyebo_en_L2_yufu,Added,,,Manual,C,The fisherman is treated as an independent figure rather than a description of the fishing light.
+xiariannantingxinda_r_L1_shanguang,xiariannantingxinda_en,xiariannantingxinda_zh_L1_shanguang,xiariannantingxinda_en_L1_shanguang,Retained,,,Manual,C,
+xiariannantingxinda_r_L2_yue,xiariannantingxinda_en,xiariannantingxinda_zh_L2_yue,xiariannantingxinda_en_L2_yue,Retained,,false,Manual,C,The moon is retained but its conventional association with homesickness is uncertain within the aligned line.
+xiariannantingxinda_r_L3_sanfa,xiariannantingxinda_en,xiariannantingxinda_zh_L3_sanfa,xiariannantingxinda_en_L3_sanfa,Retained,,,Manual,C,
+xiariannantingxinda_r_L3_xiliang,xiariannantingxinda_en,xiariannantingxinda_zh_L3_xiliang,xiariannantingxinda_en_L3_xiliang,Retained,,,Manual,C,
+xiariannantingxinda_r_L4_xuan,xiariannantingxinda_en,xiariannantingxinda_zh_L4_xuan,xiariannantingxinda_en_L4_xuan,Retained,,,Manual,C,
+xiariannantingxinda_r_L5_hefeng,xiariannantingxinda_en,xiariannantingxinda_zh_L5_hefeng,xiariannantingxinda_en_L5_hefeng,Retained,,,Manual,C,The lotus modifier is transferred to the fragrance image within the same line.
+xiariannantingxinda_r_L5_xiangqi,xiariannantingxinda_en,xiariannantingxinda_zh_L5_xiangqi,xiariannantingxinda_en_L5_xiangqi,Retained,,,Manual,C,The lotus reference is already present in the source line.
+xiariannantingxinda_r_L6_zhulu,xiariannantingxinda_en,xiariannantingxinda_zh_L6_zhulu,xiariannantingxinda_en_L6_zhulu,Retained,,,Manual,C,Provisionally retained the core concept of dew with the bamboo reference expressed separately and leaves introduced as a descriptive detail.
+xiariannantingxinda_r_L6_qingxiang,xiariannantingxinda_en,xiariannantingxinda_zh_L6_qingxiang,xiariannantingxinda_en_L6_qingxiang,Substituted,,,Manual,C,Provisionally classified as Substituted because the natural sound is rendered metaphorically as music.
+xiariannantingxinda_r_L7_qin,xiariannantingxinda_en,xiariannantingxinda_zh_L7_qin,xiariannantingxinda_en_L7_qin,Substituted,true,false,Manual,C,The lute replaces the qin and the association with spiritual communication is not recoverable from the aligned English line alone.
+xiariannantingxinda_r_L8_zhiyin,xiariannantingxinda_en,xiariannantingxinda_zh_L8_zhiyin,xiariannantingxinda_en_L8_zhiyin,Explicated,false,true,Manual,C,The translation explicitly conveys mutual understanding although the historical allusion is not reproduced.
+xiariannantingxinda_r_L9_guren,xiariannantingxinda_en,xiariannantingxinda_zh_L9_guren,xiariannantingxinda_en_L9_guren,Retained,,,Manual,C,
+xiariannantingxinda_r_L10_meng,xiariannantingxinda_en,xiariannantingxinda_zh_L10_meng,xiariannantingxinda_en_L10_meng,Retained,,,Manual,C,The midnight reference is already present in the source line.

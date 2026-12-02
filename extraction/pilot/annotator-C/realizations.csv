@@ -1,0 +1,91 @@
+realization_id,text_id,line_id,image_id,surface_form,lang,sensory_modality,presentation_mode,contextual_tone,annotation_method,annotator,note
+jingyesi_zh_L1_chuang,jingyesi_zh,jingyesi_zh_L1,chuang,床,zh,Visual,,,Manual,C,
+jingyesi_zh_L1_yue,jingyesi_zh,jingyesi_zh_L1,yue,明月光,zh,Visual,,Serene,Manual,C,
+jingyesi_zh_L2_shuang,jingyesi_zh,jingyesi_zh_L2,shuang,霜,zh,Visual,,Puzzled,Manual,C,The frost is imagined through visual resemblance and expresses uncertainty about what is seen.
+jingyesi_zh_L3_yue,jingyesi_zh,jingyesi_zh_L3,yue,明月,zh,Visual,,Nostalgic,Manual,C,
+jingyesi_zh_L4_guxiang,jingyesi_zh,jingyesi_zh_L4,guxiang,故乡,zh,,,Nostalgic,Manual,C,BORDERLINE: An absent place evoked through memory rather than direct perception.
+jingyesi_en_L1_chuang,jingyesi_en,jingyesi_en_L1,chuang,bed,en,Visual,,,Manual,C,
+jingyesi_en_L1_yue,jingyesi_en,jingyesi_en_L1,yue,bright a gleam,en,Visual,,,Manual,C,
+jingyesi_en_L2_shuang,jingyesi_en,jingyesi_en_L2,shuang,frost,en,Visual,,Puzzled,Manual,C,The question expresses uncertainty about the perceived frost.
+jingyesi_en_L3_yue,jingyesi_en,jingyesi_en_L3,yue,moonlight,en,Visual,,Nostalgic,Manual,C,
+jingyesi_en_L4_guxiang,jingyesi_en,jingyesi_en_L4,guxiang,home,en,,,Nostalgic,Manual,C,BORDERLINE: A place evoked through memory.
+shangshanzaoxing_zh_L1_duo,shangshanzaoxing_zh,shangshanzaoxing_zh_L1,duo,征铎,zh,Auditory,,,Manual,C,
+shangshanzaoxing_zh_L2_ke,shangshanzaoxing_zh,shangshanzaoxing_zh_L2,ke,客,zh,Visual,,Nostalgic,Manual,C,BORDERLINE: The traveler may function as the narrative subject rather than an independent image.
+shangshanzaoxing_zh_L2_guxiang,shangshanzaoxing_zh,shangshanzaoxing_zh_L2,guxiang,故乡,zh,,,Nostalgic,Manual,C,BORDERLINE: A place evoked through memory.
+shangshanzaoxing_zh_L3_jisheng,shangshanzaoxing_zh,shangshanzaoxing_zh_L3,jisheng,鸡声,zh,Auditory,,,Manual,C,
+shangshanzaoxing_zh_L3_maodian,shangshanzaoxing_zh,shangshanzaoxing_zh_L3,maodian,茅店,zh,Visual,,,Manual,C,
+shangshanzaoxing_zh_L3_yue,shangshanzaoxing_zh,shangshanzaoxing_zh_L3,yue,月,zh,Visual,,Nostalgic,Manual,C,The preceding line explicitly expresses homesickness.
+shangshanzaoxing_zh_L4_renji,shangshanzaoxing_zh,shangshanzaoxing_zh_L4,renji,人迹,zh,Visual,,,Manual,C,
+shangshanzaoxing_zh_L4_banqiao,shangshanzaoxing_zh,shangshanzaoxing_zh_L4,banqiao,板桥,zh,Visual,,,Manual,C,
+shangshanzaoxing_zh_L4_shuang,shangshanzaoxing_zh,shangshanzaoxing_zh_L4,shuang,霜,zh,Visual,,Desolate,Manual,C,
+shangshanzaoxing_zh_L5_huye,shangshanzaoxing_zh,shangshanzaoxing_zh_L5,huye,槲叶,zh,Visual,,Desolate,Manual,C,
+shangshanzaoxing_zh_L5_shanlu,shangshanzaoxing_zh,shangshanzaoxing_zh_L5,shanlu,山路,zh,Visual,,,Manual,C,
+shangshanzaoxing_zh_L6_zhihua,shangshanzaoxing_zh,shangshanzaoxing_zh_L6,zhihua,枳花,zh,Visual,,,Manual,C,
+shangshanzaoxing_zh_L6_yiqiang,shangshanzaoxing_zh,shangshanzaoxing_zh_L6,yiqiang,驿墙,zh,Visual,,,Manual,C,
+shangshanzaoxing_zh_L7_duling,shangshanzaoxing_zh,shangshanzaoxing_zh_L7,duling,杜陵,zh,,,Nostalgic,Manual,C,BORDERLINE: A place name evoked through memory.
+shangshanzaoxing_zh_L7_meng,shangshanzaoxing_zh,shangshanzaoxing_zh_L7,meng,梦,zh,,,Nostalgic,Manual,C,BORDERLINE: The dream introduces an imagined scene.
+shangshanzaoxing_zh_L8_fuyan,shangshanzaoxing_zh,shangshanzaoxing_zh_L8,fuyan,凫雁,zh,Visual,,Serene,Manual,C,The two bird types are treated as one collective image.
+shangshanzaoxing_zh_L8_huitang,shangshanzaoxing_zh,shangshanzaoxing_zh_L8,huitang,回塘,zh,Visual,,Serene,Manual,C,
+shangshanzaoxing_en_L1_duo,shangshanzaoxing_en,shangshanzaoxing_en_L1,duo,journeying bells,en,Auditory,,,Manual,C,
+shangshanzaoxing_en_L2_ke,shangshanzaoxing_en,shangshanzaoxing_en_L2,ke,traveler,en,Visual,,Nostalgic,Manual,C,BORDERLINE: The traveler may function as the narrative subject.
+shangshanzaoxing_en_L2_guxiang,shangshanzaoxing_en,shangshanzaoxing_en_L2,guxiang,home,en,,,Nostalgic,Manual,C,BORDERLINE: A place evoked through memory.
+shangshanzaoxing_en_L3_jisheng,shangshanzaoxing_en,shangshanzaoxing_en_L3,jisheng,Cocks crow,en,Auditory,,,Manual,C,
+shangshanzaoxing_en_L3_maodian,shangshanzaoxing_en,shangshanzaoxing_en_L3,maodian,small inn,en,Visual,,,Manual,C,
+shangshanzaoxing_en_L3_yue,shangshanzaoxing_en,shangshanzaoxing_en_L3,yue,moon,en,Visual,,Nostalgic,Manual,C,The preceding English line expresses grief about leaving home.
+shangshanzaoxing_en_L4_renji,shangshanzaoxing_en,shangshanzaoxing_en_L4,renji,Footprints,en,Visual,,,Manual,C,
+shangshanzaoxing_en_L4_banqiao,shangshanzaoxing_en,shangshanzaoxing_en_L4,banqiao,boards of bridge,en,Visual,,,Manual,C,
+shangshanzaoxing_en_L4_shuang,shangshanzaoxing_en,shangshanzaoxing_en_L4,shuang,frost,en,Visual,,,Manual,C,
+shangshanzaoxing_en_L5_huye,shangshanzaoxing_en,shangshanzaoxing_en_L5,huye,Leaves of Mongolian oak,en,Visual,,,Manual,C,
+shangshanzaoxing_en_L5_shanlu,shangshanzaoxing_en,shangshanzaoxing_en_L5,shanlu,mountain paths,en,Visual,,,Manual,C,
+shangshanzaoxing_en_L6_zhihua,shangshanzaoxing_en,shangshanzaoxing_en_L6,zhihua,Citron flowers,en,Visual,,,Manual,C,
+shangshanzaoxing_en_L6_yiqiang,shangshanzaoxing_en,shangshanzaoxing_en_L6,yiqiang,walls of the post,en,Visual,,,Manual,C,
+shangshanzaoxing_en_L7_duling,shangshanzaoxing_en,shangshanzaoxing_en_L7,duling,Duling Tomb,en,,,Nostalgic,Manual,C,BORDERLINE: A place recalled rather than directly perceived.
+shangshanzaoxing_en_L7_meng,shangshanzaoxing_en,shangshanzaoxing_en_L7,meng,dream,en,,,Nostalgic,Manual,C,BORDERLINE: An imagined experience.
+shangshanzaoxing_en_L8_fuyan,shangshanzaoxing_en,shangshanzaoxing_en_L8,fuyan,bobbing ducks,en,Visual,,Serene,Manual,C,
+shangshanzaoxing_en_L8_huitang,shangshanzaoxing_en,shangshanzaoxing_en_L8,huitang,curving pool,en,Visual,,Serene,Manual,C,
+fengqiaoyebo_zh_L1_yue,fengqiaoyebo_zh,fengqiaoyebo_zh_L1,yue,月,zh,Visual,,Desolate,Manual,C,
+fengqiaoyebo_zh_L1_wu,fengqiaoyebo_zh,fengqiaoyebo_zh_L1,wu,乌啼,zh,Auditory,,Desolate,Manual,C,
+fengqiaoyebo_zh_L1_shuang,fengqiaoyebo_zh,fengqiaoyebo_zh_L1,shuang,霜,zh,Tactile,,Desolate,Manual,C,Tactile dominates because the frost evokes pervasive coldness. Visual is a possible secondary modality.
+fengqiaoyebo_zh_L2_jiangfeng,fengqiaoyebo_zh,fengqiaoyebo_zh_L2,jiangfeng,江枫,zh,Visual,,Lonely,Manual,C,
+fengqiaoyebo_zh_L2_yuhuo,fengqiaoyebo_zh,fengqiaoyebo_zh_L2,yuhuo,渔火,zh,Visual,,Lonely,Manual,C,
+fengqiaoyebo_zh_L3_gusu,fengqiaoyebo_zh,fengqiaoyebo_zh_L3,gusu,姑苏,zh,,,,Manual,C,BORDERLINE: A geographical place name establishing the spatial setting.
+fengqiaoyebo_zh_L3_hanshansi,fengqiaoyebo_zh,fengqiaoyebo_zh_L3,hanshansi,寒山寺,zh,Visual,,,Manual,C,BORDERLINE: A named temple establishing the source of the bell sound.
+fengqiaoyebo_zh_L4_zhongsheng,fengqiaoyebo_zh,fengqiaoyebo_zh_L4,zhongsheng,钟声,zh,Auditory,,Lonely,Manual,C,
+fengqiaoyebo_zh_L4_kechuan,fengqiaoyebo_zh,fengqiaoyebo_zh_L4,kechuan,客船,zh,Visual,,Lonely,Manual,C,
+fengqiaoyebo_en_L1_yue,fengqiaoyebo_en,fengqiaoyebo_en_L1,yue,moon,en,Visual,,Desolate,Manual,C,
+fengqiaoyebo_en_L1_wu,fengqiaoyebo_en,fengqiaoyebo_en_L1,wu,crow caws,en,Auditory,,Desolate,Manual,C,
+fengqiaoyebo_en_L1_shuang,fengqiaoyebo_en,fengqiaoyebo_en_L1,shuang,frost,en,Tactile,,Desolate,Manual,C,Tactile is dominant but Visual is also possible in the night scene.
+fengqiaoyebo_en_L2_jiangfeng,fengqiaoyebo_en,fengqiaoyebo_en_L2,jiangfeng,maple-trees,en,Visual,,,Manual,C,
+fengqiaoyebo_en_L2_yuhuo,fengqiaoyebo_en,fengqiaoyebo_en_L2,yuhuo,torch,en,Visual,,,Manual,C,
+fengqiaoyebo_en_L3_gusu,fengqiaoyebo_en,fengqiaoyebo_en_L3,gusu,Suzhou,en,,,,Manual,C,BORDERLINE: A geographical place name.
+fengqiaoyebo_en_L3_hanshansi,fengqiaoyebo_en,fengqiaoyebo_en_L3,hanshansi,temple on Cold Mountain,en,Visual,,,Manual,C,BORDERLINE: A named religious site.
+fengqiaoyebo_en_L4_zhongsheng,fengqiaoyebo_en,fengqiaoyebo_en_L4,zhongsheng,Ringing,en,Auditory,,Lonely,Manual,C,The auditory experience is expressed through ringing.
+fengqiaoyebo_en_L4_kechuan,fengqiaoyebo_en,fengqiaoyebo_en_L4,kechuan,my boat,en,Visual,,Lonely,Manual,C,
+fengqiaoyebo_en_L2_yingzi,fengqiaoyebo_en,fengqiaoyebo_en_L2,yingzi,shadows,en,Visual,,,Manual,C,ADDED
+fengqiaoyebo_en_L2_yufu,fengqiaoyebo_en,fengqiaoyebo_en_L2,yufu,fisherman,en,Visual,,,Manual,C,ADDED
+xiariannantingxinda_zh_L1_shanguang,xiariannantingxinda_zh,xiariannantingxinda_zh_L1,shanguang,山光,zh,Visual,,Serene,Manual,C,
+xiariannantingxinda_zh_L2_yue,xiariannantingxinda_zh,xiariannantingxinda_zh_L2,yue,池月,zh,Visual,,Serene,Manual,C,
+xiariannantingxinda_zh_L3_sanfa,xiariannantingxinda_zh,xiariannantingxinda_zh_L3,sanfa,散发,zh,Visual,,Serene,Manual,C,BORDERLINE: A bodily action rather than an independent object.
+xiariannantingxinda_zh_L3_xiliang,xiariannantingxinda_zh,xiariannantingxinda_zh_L3,xiliang,夕凉,zh,Tactile,,Serene,Manual,C,
+xiariannantingxinda_zh_L4_xuan,xiariannantingxinda_zh,xiariannantingxinda_zh_L4,xuan,轩,zh,Visual,,,Manual,C,
+xiariannantingxinda_zh_L5_hefeng,xiariannantingxinda_zh,xiariannantingxinda_zh_L5,hefeng,荷风,zh,Tactile,,Serene,Manual,C,
+xiariannantingxinda_zh_L5_xiangqi,xiariannantingxinda_zh,xiariannantingxinda_zh_L5,xiangqi,香气,zh,Olfactory,,Serene,Manual,C,
+xiariannantingxinda_zh_L6_zhulu,xiariannantingxinda_zh,xiariannantingxinda_zh_L6,zhulu,竹露,zh,Visual,,Serene,Manual,C,
+xiariannantingxinda_zh_L6_qingxiang,xiariannantingxinda_zh,xiariannantingxinda_zh_L6,qingxiang,清响,zh,Auditory,,Serene,Manual,C,
+xiariannantingxinda_zh_L7_qin,xiariannantingxinda_zh,xiariannantingxinda_zh_L7,qin,鸣琴,zh,,,,Manual,C,SYMBOL: spiritual communication through music. The musical performance is intended rather than experienced.
+xiariannantingxinda_zh_L8_zhiyin,xiariannantingxinda_zh,xiariannantingxinda_zh_L8,zhiyin,知音,zh,,,Lonely,Manual,C,BORDERLINE: An absent person with an allusive meaning. SYMBOL: mutual understanding and intimate friendship.
+xiariannantingxinda_zh_L9_guren,xiariannantingxinda_zh,xiariannantingxinda_zh_L9,guren,故人,zh,,,Nostalgic,Manual,C,
+xiariannantingxinda_zh_L10_meng,xiariannantingxinda_zh,xiariannantingxinda_zh_L10,meng,梦想,zh,,,Nostalgic,Manual,C,BORDERLINE: An imagined experience without explicit sensory details.
+xiariannantingxinda_en_L1_shanguang,xiariannantingxinda_en,xiariannantingxinda_en_L1,shanguang,mountain-light,en,Visual,,,Manual,C,
+xiariannantingxinda_en_L2_yue,xiariannantingxinda_en,xiariannantingxinda_en_L2,yue,slow moon,en,Visual,,Serene,Manual,C,
+xiariannantingxinda_en_L3_sanfa,xiariannantingxinda_en,xiariannantingxinda_en_L3,sanfa,loosen my hair,en,Visual,,Serene,Manual,C,BORDERLINE: A bodily action.
+xiariannantingxinda_en_L3_xiliang,xiariannantingxinda_en,xiariannantingxinda_en_L3,xiliang,evening coolness,en,Tactile,,Serene,Manual,C,
+xiariannantingxinda_en_L4_xuan,xiariannantingxinda_en,xiariannantingxinda_en_L4,xuan,window,en,Visual,,,Manual,C,
+xiariannantingxinda_en_L5_hefeng,xiariannantingxinda_en,xiariannantingxinda_en_L5,hefeng,wind,en,Tactile,,Serene,Manual,C,
+xiariannantingxinda_en_L5_xiangqi,xiariannantingxinda_en,xiariannantingxinda_en_L5,xiangqi,odours of lotuses,en,Olfactory,,Serene,Manual,C,
+xiariannantingxinda_en_L6_zhulu,xiariannantingxinda_en,xiariannantingxinda_en_L6,zhulu,dew,en,Visual,,Serene,Manual,C,
+xiariannantingxinda_en_L6_qingxiang,xiariannantingxinda_en,xiariannantingxinda_en_L6,qingxiang,music of dew,en,Auditory,,Serene,Manual,C,
+xiariannantingxinda_en_L7_qin,xiariannantingxinda_en,xiariannantingxinda_en_L7,qin,lute,en,,,,Manual,C,The musical performance is hypothetical rather than directly experienced.
+xiariannantingxinda_en_L8_zhiyin,xiariannantingxinda_en,xiariannantingxinda_en_L8,zhiyin,who here would understand,en,,,Lonely,Manual,C,BORDERLINE: An understanding person is implied rather than explicitly named.
+xiariannantingxinda_en_L9_guren,xiariannantingxinda_en,xiariannantingxinda_en_L9,guren,old friend,en,,,Nostalgic,Manual,C,
+xiariannantingxinda_en_L10_meng,xiariannantingxinda_en,xiariannantingxinda_en_L10,meng,midnight dreams,en,,,Anxious,Manual,C,BORDERLINE: An imagined experience. Nostalgic is also possible but the language of disturbance suggests unrest.

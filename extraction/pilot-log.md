@@ -97,8 +97,88 @@ Rules for what to label are in `codebook.md`; this section only says how to work
 ## Annotator C
 
 | Where | Item | Problem | My choice |
-|-------|------|---------|-----------|
-| | | | |
+|---|---|---|---|
+| jingyesi_zh_L2 | 地 | Does a noun indicating spatial location count as an independent image? | Removed the independent image annotation because 地 functions as a spatial reference rather than a separate image, following the example in Section 8 of v0.2. |
+| jingyesi_zh_L2 | 霜 | How should conventional symbolism be distinguished from contextual tone? | Retained ConventionalSymbol and Desolate at the concept level but changed contextual_tone to Puzzled to reflect the uncertainty expressed in the line. |
+| jingyesi_zh_L4 | 故乡 | Can the direct object of an emotion also be classified as a conventional symbol? | Changed to NoSymbolism because 故乡 directly names the object of longing rather than symbolizing it. |
+| jingyesi_zh_L4 | sensory_modality | How should an image evoked through memory without explicit sensory details be classified? | Left the field empty according to Section 5 of v0.2 because the place is remembered rather than directly perceived. |
+| jingyesi_zh_L1 | 明月光 / gleam | The boundary between Generalized and Substituted is unclear when the source of light becomes unspecified. | Retained Generalized because the light remains but its source is unspecified. |
+| jingyesi_zh_L1 | symbolism_lost | Should symbolism loss be evaluated within the aligned line or across the whole poem? | Changed symbolism_lost to true because the moon is not explicitly named in the aligned English line, following Section 4.2 of v0.2. |
+| jingyesi_zh_L2 | symbolism_lost | Is the conventional association of frost with desolation recoverable from the aligned English line? | Left symbolism_lost empty because the association is uncertain. |
+| jingyesi_zh_L1 | 床 / bed | Should an object that only establishes the scene receive a contextual tone? | Removed the contextual tone in both languages because the object has no explicit emotional colouring. |
+| jingyesi_en_L1 | bright a gleam | Should the English contextual tone automatically follow the Chinese annotation? | Left contextual_tone empty because the English expression does not provide sufficient evidence of a serene tone. |
+| jingyesi_zh_L1-L2 | connection_mode | Do spatial markers count as explicit connections between images? | Retained Connected for L1 but left L2 empty because only one independent image remains. |
+| jingyesi_zh_L3-L4 | connection_mode | How should lines containing only one annotated image be classified? | Left the field empty according to the updated rule in Section 8 of v0.2. |
+| jingyesi_zh_L3-L4 | emotional turn | How should the preparatory line and the explicit emotional turn be distinguished? | Retained L4 as the emotional turn and updated turn_description to acknowledge the preparatory role of L3. |
+| shangshanzaoxing_zh_L2 | 客 | Should the traveler be treated as an image or only as the narrative subject? | Retained it as a BORDERLINE image because its status as an independent image remains uncertain. |
+| shangshanzaoxing_zh_L2 | 客 | Is loneliness a conventional association of travelers or only a contextual tone? | Changed symbolism to NoSymbolism because the traveler primarily represents the narrative subject rather than an established symbol. |
+| shangshanzaoxing_zh_L2 | 故乡 | Can the direct object of longing be classified as a conventional symbol? | Used NoSymbolism according to Section 4.1 of v0.2 while retaining Nostalgic as the contextual tone. |
+| shangshanzaoxing_zh_L1-L6 | contextual_tone | Should scene-setting objects inherit the emotional atmosphere of the poem? | Removed unsupported tones from objects that primarily establish the scene. |
+| shangshanzaoxing_en_L1-L8 | contextual_tone | Should English tones automatically follow the Chinese annotations? | Reassessed the English tones independently and left unclear values empty according to Section 6 of v0.2. |
+| shangshanzaoxing_zh_L3 | 鸡声 | How should a nominal sound image be matched with a subject-predicate expression in English? | Treated the English expression as one auditory realization and retained the outcome Retained. |
+| shangshanzaoxing_zh_L3 | 月 | How should contextual tone and symbolism loss be distinguished? | Used Nostalgic based on the preceding line but left symbolism_lost empty because the association is uncertain within the aligned English line. |
+| shangshanzaoxing_zh_L4 | 霜 | Is the conventional association with desolation recoverable from the aligned English line? | Left symbolism_lost empty because the association is uncertain. |
+| shangshanzaoxing_zh_L3 | 茅店 | How should the loss of one modifier and the addition of another be classified? | Retained Explicated because the core concept of an inn is preserved with a new description. |
+| shangshanzaoxing_zh_L5 | 槲叶 | Does the English botanical identification represent the same species or a different one? | Provisionally retained Substituted pending botanical verification because the validator requires an outcome. |
+| shangshanzaoxing_zh_L6 | 枳花 | How should a potentially different botanical species in the translation be classified? | Provisionally retained Substituted pending botanical verification because the validator requires an outcome. |
+| shangshanzaoxing_zh_L7 | 杜陵 | Should a geographical place name be treated as an independent image? | Retained it as a BORDERLINE image and left sensory_modality empty because it is recalled rather than perceived. |
+| shangshanzaoxing_zh_L7 | 杜陵 / Duling Tomb | The boundary between Specified and Explicated is unclear when a place name receives additional information. | Provisionally retained Specified because the translation appears to narrow the geographical reference. |
+| shangshanzaoxing_zh_L7 | 梦 | Should a dream itself be annotated separately from the images within the dream? | Retained it as a BORDERLINE image because it introduces an imagined scene. |
+| shangshanzaoxing_zh_L7 | connection_mode | Does the expression 杜陵梦 establish an explicit connection between two independent images? | Left connection_mode empty because the relationship remains unclear. |
+| shangshanzaoxing_zh_L8 | 凫雁 | Should two different bird types be treated as one collective image or two separate images? | Retained the collective image provisionally pending a common segmentation rule. |
+| shangshanzaoxing_zh_L8 | 凫雁 | How should partial retention of a collective image be classified? | Provisionally retained Specified because only ducks are preserved but the classification remains uncertain. |
+| shangshanzaoxing_zh_L8 | sensory_modality | Can a concrete scene within a remembered dream receive a visual modality? | Retained Visual for the birds and pond because they form a pictured scene rather than merely being named objects of thought. |
+| shangshanzaoxing_zh_L2-L7 | emotional turn | Should the emotional turn be placed at the first expression of homesickness or at the transition into the remembered dream? | Retained L2 as the first explicit emotional shift and acknowledged the preparatory role of L1. |
+| shangshanzaoxing_zh_L3-L4 | juxtaposition_broken | Does adding a coordinating conjunction necessarily destroy poetic juxtaposition? | Retained true according to the current operational definition even though the imagery remains visually juxtaposed. |
+| fengqiaoyebo_zh_L1 | 月落 / 乌啼 | Should motion and sound predicates be included in the surface form of an image? | Retained 月 as a visual image and 乌啼 as an auditory image because the sound depends on the predicate 啼. |
+| fengqiaoyebo_zh_L1 | 霜 | Should frost be classified as Visual or Tactile in this context? | Retained Tactile as the dominant modality and recorded Visual as a possible secondary modality in the note. |
+| fengqiaoyebo_zh_L1 | 乌 | Is desolation a conventional association of crows or only a contextual tone? | Left symbolism and conventional_connotation empty pending stronger evidence while retaining Desolate as the contextual tone. |
+| fengqiaoyebo_zh_L1 | 月 / 霜 | Can their conventional associations be recovered from the aligned English line alone? | Left symbolism_lost empty because the recoverability of the conventional associations remains uncertain. |
+| fengqiaoyebo_zh_L2 | 江枫 / 渔火 | Should English contextual tones inherit the Chinese emotional interpretation? | Retained Lonely in Chinese but removed it from the English counterparts because the translated scene does not explicitly express the speaker's sorrow. |
+| fengqiaoyebo_zh_L2 | 渔火 / torch | Is the translation a narrower concept or a different lighting device? | Provisionally retained Specified because the translation identifies a particular lighting device. |
+| fengqiaoyebo_en_L2 | shadows | Should an implied visual detail introduced by the translator count as an Added image? | Retained Added because shadows have no explicit source counterpart. |
+| fengqiaoyebo_en_L2 | fisherman | Should an implied person made explicit in translation be classified as Added or Explicated? | Retained Added because the fisherman becomes an independent figure with an action in the translated scene. |
+| fengqiaoyebo_zh_L3 | 姑苏 / 寒山寺 | Should geographical names and named buildings count as independent images? | Retained both as BORDERLINE images because they establish the spatial setting. |
+| fengqiaoyebo_zh_L3 | 寒山寺 | Should a named building receive a contextual tone without explicit emotional evidence? | Removed Serene in both languages because the temple primarily establishes the source of the bell sound. |
+| fengqiaoyebo_zh_L4 | 钟声 | How should a sound noun be matched with an English expression describing the action of producing sound? | Retained Ringing as the target surface form because it directly expresses the auditory experience. |
+| fengqiaoyebo_zh_L4 | 客船 / my boat | Does an added possessive relationship justify Explicated rather than Retained? | Provisionally chose Explicated because the translation explicitly identifies the boat with the speaker. |
+| fengqiaoyebo_zh_L2 | connection_mode | Can a line be Connected when the verb relates images to an emotional expression that is not an image? | Changed to Juxtaposed because 江枫 and 渔火 are not explicitly connected to each other. |
+| fengqiaoyebo_zh_L2 | juxtaposition_broken | Does the addition of a figure and explicit spatial relations change the source juxtaposition? | Chose true because the translation reorganizes the images through the fisherman's actions and explicit relations. |
+| fengqiaoyebo_zh_L2 | emotional turn | Does the first explicit expression of sorrow constitute an emotional turn? | Retained L2 as the emotional turn and acknowledged the preparatory role of L1. |
+| fengqiaoyebo_zh_L2 | turn_lost | Does omitting explicit sorrow count as losing the emotional turn if the general atmosphere remains similar? | Retained true because the explicit emotional shift cannot be recovered from the aligned English line. |
+| fengqiaoyebo_zh_L1-L2 | added_connective | How should multiple added connectives in one line be recorded? | Used a semicolon to separate the added connectives pending agreement on the recording format. |
+| xiariannantingxinda_zh_L2 | 月 | Does the conventional association with homesickness apply to a serene moon image? | Retained Serene as the contextual tone but left symbolism_lost empty because the conventional association is uncertain within the aligned English line. |
+| xiariannantingxinda_zh_L3 | 散发 | Should a bodily action be treated as an independent image? | Retained it as a BORDERLINE image because it contributes to the sensory experience of the scene. |
+| xiariannantingxinda_zh_L4 | 轩 | Should an object that only establishes the scene receive a contextual tone? | Removed Serene in both languages because the window primarily establishes the setting. |
+| xiariannantingxinda_zh_L5 | 荷风 / 香气 | Should two related sensory images be combined into one synesthetic image? | Retained separate Tactile and Olfactory realizations according to Section 1. |
+| xiariannantingxinda_zh_L5 | 荷风 / 香气 | How should modifiers transferred between two images in translation be classified? | Retained both outcomes because the lotus reference is preserved elsewhere in the same source line. |
+| xiariannantingxinda_zh_L6 | 竹露 | How should an image be matched when its components are expressed separately in the translation? | Provisionally retained Retained and recorded the separately expressed bamboo reference and the added leaf detail in the note. |
+| xiariannantingxinda_zh_L6 | 清响 | Should the metaphorical rendering of a natural sound as music be classified as Specified or Substituted? | Provisionally retained Substituted because the sound is represented through a different concept. |
+| xiariannantingxinda_zh_L7 | 鸣琴 | Can a sound that is intended but not actually produced be annotated as Auditory? | Removed the sensory modality in both languages because the musical performance is hypothetical rather than directly experienced. |
+| xiariannantingxinda_zh_L7 | 琴 | Does the instrument itself carry loneliness or does the emotion arise from the absence of an understanding friend? | Removed contextual_tone because the instrument does not independently express loneliness. |
+| xiariannantingxinda_zh_L7 | 琴 | How should conventional associations that are not emotional tones be recorded? | Left conventional_connotation empty and retained the SYMBOL note describing spiritual communication. |
+| xiariannantingxinda_zh_L7 | 琴 / lute | Can the following English line be used to recover the symbolism of the instrument? | Changed symbolism_lost to true because the symbolic association is not recoverable from the aligned English line alone. |
+| xiariannantingxinda_zh_L8 | 知音 | Should an absent person with an allusive meaning count as an image? | Retained it as a BORDERLINE image with an empty sensory_modality. |
+| xiariannantingxinda_zh_L8 | 知音 | Can a symbolic concept expressed through an explanatory clause be classified as Explicated? | Provisionally retained Explicated because the translation directly conveys the idea of being understood. |
+| xiariannantingxinda_zh_L8 | symbolism_lost / symbolism_explained | How should partial preservation of symbolic meaning and loss of cultural allusion be represented? | Retained false for symbolism_lost and true for symbolism_explained because mutual understanding remains explicit although the historical allusion is absent. |
+| xiariannantingxinda_zh_L9 | 故人 | Can the direct object of longing be classified as a conventional symbol? | Changed symbolism to NoSymbolism because the old friend directly names the object of longing. |
+| xiariannantingxinda_zh_L9 | sensory_modality | Should an absent friend who is remembered receive a visual modality? | Left sensory_modality empty because the friend is remembered rather than directly perceived. |
+| xiariannantingxinda_zh_L10 | 梦想 | Should 梦 and 梦想 share the same image_id? | Retained meng provisionally because both refer to dream experiences in their poetic contexts. |
+| xiariannantingxinda_en_L10 | contextual_tone | Should the English dream image inherit the nostalgic tone of the Chinese image? | Chose Anxious independently because the English wording suggests unrest while recognizing Nostalgic as another possible value. |
+| xiariannantingxinda_zh_L7-L8 | emotional turn | Should the emotional turn be placed at the desire to play music or at the realization that no understanding friend is present? | Retained L8 as the emotional turn and updated the description to acknowledge the preparatory role of L7. |
+
+### BORDERLINE items
+
+- jingyesi_zh_L4 — 故乡: A place evoked through memory.
+- shangshanzaoxing_zh_L2 — 客: May function as the narrative subject rather than an independent image.
+- shangshanzaoxing_zh_L2 — 故乡: A place evoked through memory.
+- shangshanzaoxing_zh_L7 — 杜陵: A geographical place name associated with memory.
+- shangshanzaoxing_zh_L7 — 梦: An imagined experience introducing a dream scene.
+- fengqiaoyebo_zh_L3 — 姑苏: A geographical place name establishing the spatial setting.
+- fengqiaoyebo_zh_L3 — 寒山寺: A named temple establishing the source of the bell sound.
+- xiariannantingxinda_zh_L3 — 散发: A bodily action rather than an independent object.
+- xiariannantingxinda_zh_L8 — 知音: An absent person with an allusive meaning.
+- xiariannantingxinda_zh_L10 — 梦想: An imagined experience without explicit sensory details.
 
 ## LLM (prompt v1)
 
