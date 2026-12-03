@@ -1,0 +1,86 @@
+realization_id,text_id,line_id,image_id,surface_form,lang,sensory_modality,presentation_mode,contextual_tone,annotation_method,annotator,note
+jingyesi_zh_L1_chuang,jingyesi_zh,jingyesi_zh_L1,chuang,床,zh,Visual,,,LLMDrafted,claude,no feeling carried: setting object
+jingyesi_zh_L1_yue,jingyesi_zh,jingyesi_zh_L1,yue,明月,zh,Visual,,Lonely,LLMDrafted,claude,"光 is part of the compound 明月光, not a separate image"
+jingyesi_zh_L2_shuang,jingyesi_zh,jingyesi_zh_L2,shuang,霜,zh,Visual,,Puzzled,LLMDrafted,claude,metaphor (疑是); cold is implied but Visual is dominant
+jingyesi_zh_L3_yue,jingyesi_zh,jingyesi_zh_L3,yue,明月,zh,Visual,,Nostalgic,LLMDrafted,claude,prepares the turn in L4; alt Lonely
+jingyesi_zh_L4_guxiang,jingyesi_zh,jingyesi_zh_L4,guxiang,故乡,zh,,,Nostalgic,LLMDrafted,claude,"PRESENCE: Remembered. BORDERLINE: place name that is thought of, not pictured"
+jingyesi_en_L1_chuang,jingyesi_en,jingyesi_en_L1,chuang,bed,en,Visual,,,LLMDrafted,claude,
+jingyesi_en_L1_yue,jingyesi_en,jingyesi_en_L1,yue,gleam,en,Visual,,,LLMDrafted,claude,"exclamation of wonder, no clear tone"
+jingyesi_en_L2_shuang,jingyesi_en,jingyesi_en_L2,shuang,frost,en,Visual,,Puzzled,LLMDrafted,claude,
+jingyesi_en_L3_yue,jingyesi_en,jingyesi_en_L3,yue,moonlight,en,Visual,,Nostalgic,LLMDrafted,claude,taken from the L4 neighbour; low confidence
+jingyesi_en_L4_guxiang,jingyesi_en,jingyesi_en_L4,guxiang,home,en,,,Nostalgic,LLMDrafted,claude,PRESENCE: Remembered
+shangshanzaoxing_zh_L1_zhengduo,shangshanzaoxing_zh,shangshanzaoxing_zh_L1,zhengduo,征铎,zh,Auditory,,Lonely,LLMDrafted,claude,the bells ring as he sets out; alt tone Anxious
+shangshanzaoxing_zh_L2_ke,shangshanzaoxing_zh,shangshanzaoxing_zh_L2,ke,客,zh,Visual,,Lonely,LLMDrafted,claude,BORDERLINE: the poet himself (S3 counts persons)
+shangshanzaoxing_zh_L2_guxiang,shangshanzaoxing_zh,shangshanzaoxing_zh_L2,guxiang,故乡,zh,,,Nostalgic,LLMDrafted,claude,"PRESENCE: Remembered. BORDERLINE: place name thought of; 悲 is a feeling, not an image"
+shangshanzaoxing_zh_L3_jisheng,shangshanzaoxing_zh,shangshanzaoxing_zh_L3,jisheng,鸡声,zh,Auditory,,Lonely,LLMDrafted,claude,
+shangshanzaoxing_zh_L3_maodian,shangshanzaoxing_zh,shangshanzaoxing_zh_L3,maodian,茅店,zh,Visual,,Desolate,LLMDrafted,claude,alt Lonely
+shangshanzaoxing_zh_L3_yue,shangshanzaoxing_zh,shangshanzaoxing_zh_L3,yue,月,zh,Visual,,Lonely,LLMDrafted,claude,
+shangshanzaoxing_zh_L4_renji,shangshanzaoxing_zh,shangshanzaoxing_zh_L4,renji,人迹,zh,Visual,,Lonely,LLMDrafted,claude,
+shangshanzaoxing_zh_L4_banqiao,shangshanzaoxing_zh,shangshanzaoxing_zh_L4,banqiao,板桥,zh,Visual,,Desolate,LLMDrafted,claude,
+shangshanzaoxing_zh_L4_shuang,shangshanzaoxing_zh,shangshanzaoxing_zh_L4,shuang,霜,zh,Visual,,Desolate,LLMDrafted,claude,
+shangshanzaoxing_zh_L5_huye,shangshanzaoxing_zh,shangshanzaoxing_zh_L5,huye,槲叶,zh,Visual,,Desolate,LLMDrafted,claude,
+shangshanzaoxing_zh_L5_shanlu,shangshanzaoxing_zh,shangshanzaoxing_zh_L5,shanlu,山路,zh,Visual,,Lonely,LLMDrafted,claude,low confidence
+shangshanzaoxing_zh_L6_zhihua,shangshanzaoxing_zh,shangshanzaoxing_zh_L6,zhihua,枳花,zh,Visual,,Joyful,LLMDrafted,claude,brightness; alt Serene
+shangshanzaoxing_zh_L6_yiqiang,shangshanzaoxing_zh,shangshanzaoxing_zh_L6,yiqiang,驿墙,zh,Visual,,,LLMDrafted,claude,no feeling carried: setting object
+shangshanzaoxing_zh_L7_duling,shangshanzaoxing_zh,shangshanzaoxing_zh_L7,duling,杜陵,zh,,,Nostalgic,LLMDrafted,claude,"PRESENCE: Remembered. BORDERLINE: place name (and allusion), thought of"
+shangshanzaoxing_zh_L8_huitang,shangshanzaoxing_zh,shangshanzaoxing_zh_L8,huitang,回塘,zh,Visual,,Serene,LLMDrafted,claude,PRESENCE: Imagined
+shangshanzaoxing_en_L1_zhengduo,shangshanzaoxing_en,shangshanzaoxing_en_L1,zhengduo,journeying bells,en,Auditory,,,LLMDrafted,claude,no tone cue on this line
+shangshanzaoxing_en_L2_ke,shangshanzaoxing_en,shangshanzaoxing_en_L2,ke,traveler,en,Visual,,Grieving,LLMDrafted,claude,
+shangshanzaoxing_en_L2_guxiang,shangshanzaoxing_en,shangshanzaoxing_en_L2,guxiang,home,en,,,Nostalgic,LLMDrafted,claude,PRESENCE: Remembered. alt Grieving
+shangshanzaoxing_en_L3_jisheng,shangshanzaoxing_en,shangshanzaoxing_en_L3,jisheng,Cocks crow,en,Auditory,,,LLMDrafted,claude,"bare list, no tone cue"
+shangshanzaoxing_en_L3_maodian,shangshanzaoxing_en,shangshanzaoxing_en_L3,maodian,small inn,en,Visual,,,LLMDrafted,claude,
+shangshanzaoxing_en_L3_yue,shangshanzaoxing_en,shangshanzaoxing_en_L3,yue,the moon,en,Visual,,,LLMDrafted,claude,
+shangshanzaoxing_en_L4_renji,shangshanzaoxing_en,shangshanzaoxing_en_L4,renji,Footprints,en,Visual,,,LLMDrafted,claude,"bare list, no tone cue"
+shangshanzaoxing_en_L4_banqiao,shangshanzaoxing_en,shangshanzaoxing_en_L4,banqiao,boards of bridge,en,Visual,,,LLMDrafted,claude,
+shangshanzaoxing_en_L4_shuang,shangshanzaoxing_en,shangshanzaoxing_en_L4,shuang,the frost,en,Visual,,,LLMDrafted,claude,
+shangshanzaoxing_en_L5_huye,shangshanzaoxing_en,shangshanzaoxing_en_L5,huye,Leaves of Mongolian oak,en,Visual,,Desolate,LLMDrafted,claude,
+shangshanzaoxing_en_L5_shanlu,shangshanzaoxing_en,shangshanzaoxing_en_L5,shanlu,mountain paths,en,Visual,,,LLMDrafted,claude,
+shangshanzaoxing_en_L6_zhihua,shangshanzaoxing_en,shangshanzaoxing_en_L6,zhihua,Citron flowers,en,Visual,,Joyful,LLMDrafted,claude,"""brighten"""
+shangshanzaoxing_en_L6_yiqiang,shangshanzaoxing_en,shangshanzaoxing_en_L6,yiqiang,walls of the post,en,Visual,,,LLMDrafted,claude,
+shangshanzaoxing_en_L7_duling,shangshanzaoxing_en,shangshanzaoxing_en_L7,duling,Duling Tomb,en,,,,LLMDrafted,claude,PRESENCE: Remembered. no clear tone for the place
+shangshanzaoxing_en_L8_huitang,shangshanzaoxing_en,shangshanzaoxing_en_L8,huitang,the curving pool,en,Visual,,Serene,LLMDrafted,claude,PRESENCE: Imagined
+fengqiaoyebo_zh_L1_yue,fengqiaoyebo_zh,fengqiaoyebo_zh_L1,yue,月,zh,Visual,,Desolate,LLMDrafted,claude,
+fengqiaoyebo_zh_L1_wu,fengqiaoyebo_zh,fengqiaoyebo_zh_L1,wu,乌啼,zh,Auditory,,Desolate,LLMDrafted,claude,"sensory content is in the verb 啼, so it is in the surface form (open decision 2)"
+fengqiaoyebo_zh_L1_shuang,fengqiaoyebo_zh,fengqiaoyebo_zh_L1,shuang,霜,zh,Tactile,,Desolate,LLMDrafted,claude,霜满天: cold felt in the air; alt Visual
+fengqiaoyebo_zh_L2_feng_maple,fengqiaoyebo_zh,fengqiaoyebo_zh_L2,feng_maple,江枫,zh,Visual,,Desolate,LLMDrafted,claude,
+fengqiaoyebo_zh_L2_yuhuo,fengqiaoyebo_zh,fengqiaoyebo_zh_L2,yuhuo,渔火,zh,Visual,,Lonely,LLMDrafted,claude,
+fengqiaoyebo_zh_L3_gusucheng,fengqiaoyebo_zh,fengqiaoyebo_zh_L3,gusucheng,姑苏城,zh,,,,LLMDrafted,claude,BORDERLINE: place name; no tone
+fengqiaoyebo_zh_L3_hanshansi,fengqiaoyebo_zh,fengqiaoyebo_zh_L3,hanshansi,寒山寺,zh,Visual,,Lonely,LLMDrafted,claude,BORDERLINE: place name of a temple that can be pictured; label is the whole name
+fengqiaoyebo_zh_L4_zhongsheng,fengqiaoyebo_zh,fengqiaoyebo_zh_L4,zhongsheng,钟声,zh,Auditory,,Lonely,LLMDrafted,claude,
+fengqiaoyebo_zh_L4_kechuan,fengqiaoyebo_zh,fengqiaoyebo_zh_L4,kechuan,客船,zh,Visual,,Lonely,LLMDrafted,claude,
+fengqiaoyebo_en_L1_yue,fengqiaoyebo_en,fengqiaoyebo_en_L1,yue,the moon,en,Visual,,Lonely,LLMDrafted,claude,"""I watch"""
+fengqiaoyebo_en_L1_wu,fengqiaoyebo_en,fengqiaoyebo_en_L1,wu,a crow caws,en,Auditory,,Desolate,LLMDrafted,claude,
+fengqiaoyebo_en_L1_shuang,fengqiaoyebo_en,fengqiaoyebo_en_L1,shuang,the frost,en,Visual,,Desolate,LLMDrafted,claude,"no cold cue in the English, so Visual (alt Tactile): a possible modality shift"
+fengqiaoyebo_en_L2_feng_maple,fengqiaoyebo_en,fengqiaoyebo_en_L2,feng_maple,maple-trees,en,Visual,,Desolate,LLMDrafted,claude,"""shadows"""
+fengqiaoyebo_en_L2_yuhuo,fengqiaoyebo_en,fengqiaoyebo_en_L2,yuhuo,his torch,en,Visual,,,LLMDrafted,claude,
+fengqiaoyebo_en_L3_gusucheng,fengqiaoyebo_en,fengqiaoyebo_en_L3,gusucheng,Suzhou,en,,,,LLMDrafted,claude,
+fengqiaoyebo_en_L3_hanshansi,fengqiaoyebo_en,fengqiaoyebo_en_L3,hanshansi,the temple on Cold Mountain,en,Visual,,,LLMDrafted,claude,
+fengqiaoyebo_en_L4_zhongsheng,fengqiaoyebo_en,fengqiaoyebo_en_L4,zhongsheng,the midnight bell,en,Auditory,,Lonely,LLMDrafted,claude,"""for me, here in my boat"""
+fengqiaoyebo_en_L4_kechuan,fengqiaoyebo_en,fengqiaoyebo_en_L4,kechuan,my boat,en,Visual,,Lonely,LLMDrafted,claude,
+xiariannantingxinda_zh_L1_shanguang,xiariannantingxinda_zh,xiariannantingxinda_zh_L1,shanguang,山光,zh,Visual,,Serene,LLMDrafted,claude,compound; label is the whole word
+xiariannantingxinda_zh_L2_yue,xiariannantingxinda_zh,xiariannantingxinda_zh_L2,yue,池月,zh,Visual,,Serene,LLMDrafted,claude,
+xiariannantingxinda_zh_L3_fa,xiariannantingxinda_zh,xiariannantingxinda_zh_L3,fa,散发,zh,Bodily,,Serene,LLMDrafted,claude,"BORDERLINE: bodily action, modality Bodily by S3; alt empty"
+xiariannantingxinda_zh_L3_xiliang,xiariannantingxinda_zh,xiariannantingxinda_zh_L3,xiliang,夕凉,zh,Tactile,,Serene,LLMDrafted,claude,
+xiariannantingxinda_zh_L4_xuan,xiariannantingxinda_zh,xiariannantingxinda_zh_L4,xuan,轩,zh,Visual,,Serene,LLMDrafted,claude,
+xiariannantingxinda_zh_L5_feng_wind,xiariannantingxinda_zh,xiariannantingxinda_zh_L5,feng_wind,荷风,zh,Tactile,,Serene,LLMDrafted,claude,felt as coolness
+xiariannantingxinda_zh_L5_xiang_fragrance,xiariannantingxinda_zh,xiariannantingxinda_zh_L5,xiang_fragrance,香气,zh,Olfactory,,Serene,LLMDrafted,claude,
+xiariannantingxinda_zh_L6_lu,xiariannantingxinda_zh,xiariannantingxinda_zh_L6,lu,竹露,zh,Visual,,Serene,LLMDrafted,claude,
+xiariannantingxinda_zh_L6_xiang_sound,xiariannantingxinda_zh,xiariannantingxinda_zh_L6,xiang_sound,清响,zh,Auditory,,Serene,LLMDrafted,claude,
+xiariannantingxinda_zh_L7_qin,xiariannantingxinda_zh,xiariannantingxinda_zh_L7,qin,鸣琴,zh,Auditory,,Serene,LLMDrafted,claude,PRESENCE: Imagined. alt Visual (the object)
+xiariannantingxinda_zh_L9_guren,xiariannantingxinda_zh,xiariannantingxinda_zh_L9,guren,故人,zh,,,Nostalgic,LLMDrafted,claude,"PRESENCE: Remembered. BORDERLINE: the absent friend, thought of"
+xiariannantingxinda_en_L1_shanguang,xiariannantingxinda_en,xiariannantingxinda_en_L1,shanguang,The mountain-light,en,Visual,,,LLMDrafted,claude,"""suddenly fails"": no clear tone"
+xiariannantingxinda_en_L2_yue,xiariannantingxinda_en,xiariannantingxinda_en_L2,yue,the slow moon,en,Visual,,Serene,LLMDrafted,claude,
+xiariannantingxinda_en_L3_fa,xiariannantingxinda_en,xiariannantingxinda_en_L3,fa,my hair,en,Bodily,,Serene,LLMDrafted,claude,
+xiariannantingxinda_en_L3_xiliang,xiariannantingxinda_en,xiariannantingxinda_en_L3,xiliang,the evening coolness,en,Tactile,,Serene,LLMDrafted,claude,
+xiariannantingxinda_en_L4_xuan,xiariannantingxinda_en,xiariannantingxinda_en_L4,xuan,my window,en,Visual,,Serene,LLMDrafted,claude,"""in peace"""
+xiariannantingxinda_en_L5_feng_wind,xiariannantingxinda_en,xiariannantingxinda_en_L5,feng_wind,The wind,en,Tactile,,Serene,LLMDrafted,claude,
+xiariannantingxinda_en_L5_xiang_fragrance,xiariannantingxinda_en,xiariannantingxinda_en_L5,xiang_fragrance,odours of lotuses,en,Olfactory,,Serene,LLMDrafted,claude,
+xiariannantingxinda_en_L6_lu,xiariannantingxinda_en,xiariannantingxinda_en_L6,lu,dew,en,Visual,,Serene,LLMDrafted,claude,
+xiariannantingxinda_en_L6_xiang_sound,xiariannantingxinda_en,xiariannantingxinda_en_L6,xiang_sound,a music,en,Auditory,,Serene,LLMDrafted,claude,
+xiariannantingxinda_en_L7_qin,xiariannantingxinda_en,xiariannantingxinda_en_L7,qin,my lute,en,Auditory,,,LLMDrafted,claude,PRESENCE: Imagined
+xiariannantingxinda_en_L9_guren,xiariannantingxinda_en,xiariannantingxinda_en_L9,guren,old friend,en,,,Nostalgic,LLMDrafted,claude,PRESENCE: Remembered
+shangshanzaoxing_zh_L8_fu,shangshanzaoxing_zh,shangshanzaoxing_zh_L8,fu,凫,zh,Visual,,Serene,LLMDrafted,claude,PRESENCE: Imagined (the scene inside the dream)
+shangshanzaoxing_zh_L8_yan,shangshanzaoxing_zh,shangshanzaoxing_zh_L8,yan,雁,zh,Visual,,Serene,LLMDrafted,claude,PRESENCE: Imagined (the scene inside the dream)
+shangshanzaoxing_en_L8_fu,shangshanzaoxing_en,shangshanzaoxing_en_L8,fu,bobbing ducks,en,Visual,,Serene,LLMDrafted,claude,PRESENCE: Imagined
+fengqiaoyebo_en_L2_yingzi,fengqiaoyebo_en,fengqiaoyebo_en_L2,yingzi,the shadows,en,Visual,,,LLMDrafted,claude,ADDED. BORDERLINE: depends on the maple trees
+fengqiaoyebo_en_L2_yufu,fengqiaoyebo_en,fengqiaoyebo_en_L2,yufu,a fisherman,en,Visual,,,LLMDrafted,claude,ADDED. A noun with its own action (moves)

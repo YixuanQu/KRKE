@@ -1,0 +1,45 @@
+rendering_id,translation_id,source_realization_id,target_realization_id,outcome,symbolism_lost,symbolism_explained,annotation_method,annotator,note
+r_jingyesi_L1_chuang,jingyesi_en,jingyesi_zh_L1_chuang,jingyesi_en_L1_chuang,Retained,,,LLMDrafted,claude,
+r_jingyesi_L1_yue,jingyesi_en,jingyesi_zh_L1_yue,jingyesi_en_L1_yue,Generalized,true,false,LLMDrafted,claude,"head word is light, not moon: broader (adjacent: Substituted); moon is not named in this line"
+r_jingyesi_L2_shuang,jingyesi_en,jingyesi_zh_L2_shuang,jingyesi_en_L2_shuang,Retained,,,LLMDrafted,claude,
+r_jingyesi_L3_yue,jingyesi_en,jingyesi_zh_L3_yue,jingyesi_en_L3_yue,Retained,false,false,LLMDrafted,claude,"moon -> moonlight, same head concept; modifier lost: 明"
+r_jingyesi_L4_guxiang,jingyesi_en,jingyesi_zh_L4_guxiang,jingyesi_en_L4_guxiang,Retained,,,LLMDrafted,claude,
+r_shangshanzaoxing_L1_zhengduo,shangshanzaoxing_en,shangshanzaoxing_zh_L1_zhengduo,shangshanzaoxing_en_L1_zhengduo,Retained,,,LLMDrafted,claude,"modifier 征 -> ""journeying"""
+r_shangshanzaoxing_L2_ke,shangshanzaoxing_en,shangshanzaoxing_zh_L2_ke,shangshanzaoxing_en_L2_ke,Retained,,,LLMDrafted,claude,
+r_shangshanzaoxing_L2_guxiang,shangshanzaoxing_en,shangshanzaoxing_zh_L2_guxiang,shangshanzaoxing_en_L2_guxiang,Retained,,,LLMDrafted,claude,
+r_shangshanzaoxing_L3_jisheng,shangshanzaoxing_en,shangshanzaoxing_zh_L3_jisheng,shangshanzaoxing_en_L3_jisheng,Retained,,,LLMDrafted,claude,"声 (sound) -> ""crow"": the sound is implied by the verb"
+r_shangshanzaoxing_L3_maodian,shangshanzaoxing_en,shangshanzaoxing_zh_L3_maodian,shangshanzaoxing_en_L3_maodian,Explicated,,,LLMDrafted,claude,"head word inn is the same; ""small"" added, modifier lost: 茅 (v0.3 decision)"
+r_shangshanzaoxing_L3_yue,shangshanzaoxing_en,shangshanzaoxing_zh_L3_yue,shangshanzaoxing_en_L3_yue,Retained,false,false,LLMDrafted,claude,
+r_shangshanzaoxing_L4_renji,shangshanzaoxing_en,shangshanzaoxing_zh_L4_renji,shangshanzaoxing_en_L4_renji,Retained,,,LLMDrafted,claude,
+r_shangshanzaoxing_L4_banqiao,shangshanzaoxing_en,shangshanzaoxing_zh_L4_banqiao,shangshanzaoxing_en_L4_banqiao,Retained,,,LLMDrafted,claude,"板桥 -> ""boards of bridge"": modifier differs"
+r_shangshanzaoxing_L4_shuang,shangshanzaoxing_en,shangshanzaoxing_zh_L4_shuang,shangshanzaoxing_en_L4_shuang,Retained,,,LLMDrafted,claude,
+r_shangshanzaoxing_L5_huye,shangshanzaoxing_en,shangshanzaoxing_zh_L5_huye,shangshanzaoxing_en_L5_huye,Retained,,,LLMDrafted,claude,"槲 -> ""Mongolian oak"": same concept"
+r_shangshanzaoxing_L5_shanlu,shangshanzaoxing_en,shangshanzaoxing_zh_L5_shanlu,shangshanzaoxing_en_L5_shanlu,Retained,,,LLMDrafted,claude,
+r_shangshanzaoxing_L6_zhihua,shangshanzaoxing_en,shangshanzaoxing_zh_L6_zhihua,shangshanzaoxing_en_L6_zhihua,Substituted,,,LLMDrafted,claude,枳 (trifoliate orange) -> citron: neither is a kind of the other (adjacent: Specified)
+r_shangshanzaoxing_L6_yiqiang,shangshanzaoxing_en,shangshanzaoxing_zh_L6_yiqiang,shangshanzaoxing_en_L6_yiqiang,Retained,,,LLMDrafted,claude,
+r_shangshanzaoxing_L7_duling,shangshanzaoxing_en,shangshanzaoxing_zh_L7_duling,shangshanzaoxing_en_L7_duling,Explicated,,,LLMDrafted,claude,"same place; ""Tomb"" says what kind of place it is (v0.3 decision)"
+r_shangshanzaoxing_L8_huitang,shangshanzaoxing_en,shangshanzaoxing_zh_L8_huitang,shangshanzaoxing_en_L8_huitang,Retained,,,LLMDrafted,claude,"modifier 回 -> ""curving"""
+r_fengqiaoyebo_L1_yue,fengqiaoyebo_en,fengqiaoyebo_zh_L1_yue,fengqiaoyebo_en_L1_yue,Retained,false,false,LLMDrafted,claude,
+r_fengqiaoyebo_L1_wu,fengqiaoyebo_en,fengqiaoyebo_zh_L1_wu,fengqiaoyebo_en_L1_wu,Retained,,,LLMDrafted,claude,"乌 -> ""crow"""
+r_fengqiaoyebo_L1_shuang,fengqiaoyebo_en,fengqiaoyebo_zh_L1_shuang,fengqiaoyebo_en_L1_shuang,Retained,,,LLMDrafted,claude,
+r_fengqiaoyebo_L2_feng_maple,fengqiaoyebo_en,fengqiaoyebo_zh_L2_feng_maple,fengqiaoyebo_en_L2_feng_maple,Retained,,,LLMDrafted,claude,"modifier lost: 江; ""shadows"" is Added separately, not an explication"
+r_fengqiaoyebo_L2_yuhuo,fengqiaoyebo_en,fengqiaoyebo_zh_L2_yuhuo,fengqiaoyebo_en_L2_yuhuo,Specified,,,LLMDrafted,claude,"渔火 (fishing light) -> ""torch"": narrower; the fisherman is Added separately (adjacent: Substituted)"
+r_fengqiaoyebo_L3_gusucheng,fengqiaoyebo_en,fengqiaoyebo_zh_L3_gusucheng,fengqiaoyebo_en_L3_gusucheng,Retained,,,LLMDrafted,claude,
+r_fengqiaoyebo_L3_hanshansi,fengqiaoyebo_en,fengqiaoyebo_zh_L3_hanshansi,fengqiaoyebo_en_L3_hanshansi,Retained,,,LLMDrafted,claude,"name translated: ""temple on Cold Mountain"""
+r_fengqiaoyebo_L4_zhongsheng,fengqiaoyebo_en,fengqiaoyebo_zh_L4_zhongsheng,fengqiaoyebo_en_L4_zhongsheng,Retained,,,LLMDrafted,claude,"声 (sound) -> ""bell""; sound implied by ""Ringing"""
+r_fengqiaoyebo_L4_kechuan,fengqiaoyebo_en,fengqiaoyebo_zh_L4_kechuan,fengqiaoyebo_en_L4_kechuan,Explicated,,,LLMDrafted,claude,"head word boat is the same; 客 -> ""my"" and ""for me"" added: a possessive (7.2 question 2, like small inn)"
+r_xiariannantingxinda_L1_shanguang,xiariannantingxinda_en,xiariannantingxinda_zh_L1_shanguang,xiariannantingxinda_en_L1_shanguang,Retained,,,LLMDrafted,claude,
+r_xiariannantingxinda_L2_yue,xiariannantingxinda_en,xiariannantingxinda_zh_L2_yue,xiariannantingxinda_en_L2_yue,Retained,false,false,LLMDrafted,claude,"modifier 池 (pond) -> ""from the lake"""
+r_xiariannantingxinda_L3_fa,xiariannantingxinda_en,xiariannantingxinda_zh_L3_fa,xiariannantingxinda_en_L3_fa,Retained,,,LLMDrafted,claude,
+r_xiariannantingxinda_L3_xiliang,xiariannantingxinda_en,xiariannantingxinda_zh_L3_xiliang,xiariannantingxinda_en_L3_xiliang,Retained,,,LLMDrafted,claude,
+r_xiariannantingxinda_L4_xuan,xiariannantingxinda_en,xiariannantingxinda_zh_L4_xuan,xiariannantingxinda_en_L4_xuan,Substituted,,,LLMDrafted,claude,"轩 (veranda, lattice window) -> ""window"" (adjacent: Retained)"
+r_xiariannantingxinda_L5_feng_wind,xiariannantingxinda_en,xiariannantingxinda_zh_L5_feng_wind,xiariannantingxinda_en_L5_feng_wind,Retained,,,LLMDrafted,claude,"modifier 荷 moves to ""odours of lotuses"""
+r_xiariannantingxinda_L5_xiang_fragrance,xiariannantingxinda_en,xiariannantingxinda_zh_L5_xiang_fragrance,xiariannantingxinda_en_L5_xiang_fragrance,Retained,,,LLMDrafted,claude,
+r_xiariannantingxinda_L6_lu,xiariannantingxinda_en,xiariannantingxinda_zh_L6_lu,xiariannantingxinda_en_L6_lu,Retained,,,LLMDrafted,claude,"modifier 竹 -> ""bamboo-leaves drip"""
+r_xiariannantingxinda_L6_xiang_sound,xiariannantingxinda_en,xiariannantingxinda_zh_L6_xiang_sound,xiariannantingxinda_en_L6_xiang_sound,Specified,,,LLMDrafted,claude,"head word 响 (sound) -> ""music"": narrower; modifier lost: 清 (v0.3 decision)"
+r_xiariannantingxinda_L7_qin,xiariannantingxinda_en,xiariannantingxinda_zh_L7_qin,xiariannantingxinda_en_L7_qin,Substituted,,,LLMDrafted,claude,"琴 -> ""lute"": a different instrument (adjacent: Retained)"
+r_xiariannantingxinda_L9_guren,xiariannantingxinda_en,xiariannantingxinda_zh_L9_guren,xiariannantingxinda_en_L9_guren,Retained,,,LLMDrafted,claude,
+r_shangshanzaoxing_L8_fu,shangshanzaoxing_en,shangshanzaoxing_zh_L8_fu,shangshanzaoxing_en_L8_fu,Generalized,,,LLMDrafted,claude,"凫 (wild duck) -> ""ducks"": broader; ""bobbing"" added (adjacent: Retained)"
+r_shangshanzaoxing_L8_yan,shangshanzaoxing_en,shangshanzaoxing_zh_L8_yan,,Omitted,,,LLMDrafted,claude,no goose in the English line
+r_fengqiaoyebo_L2_yingzi,fengqiaoyebo_en,,fengqiaoyebo_en_L2_yingzi,Added,,,LLMDrafted,claude,BORDERLINE: a shadow that exists because of the maple trees (7.2 question 4)
+r_fengqiaoyebo_L2_yufu,fengqiaoyebo_en,,fengqiaoyebo_en_L2_yufu,Added,,,LLMDrafted,claude,a fisherman with his own action; 渔火 only implies one (7.2 question 3)

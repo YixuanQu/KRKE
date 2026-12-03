@@ -1,0 +1,8 @@
+line_rendering_id,translation_id,source_line_id,target_line_id,juxtaposition_broken,added_connective,turn_lost,parallelism_lost,annotation_method,annotator,note
+lr_jingyesi_L4,jingyesi_en,jingyesi_zh_L4,jingyesi_en_L4,,,false,,LLMDrafted,claude,"turn kept: ""thought suddenly of home"""
+lr_shangshanzaoxing_L3,shangshanzaoxing_en,shangshanzaoxing_zh_L3,shangshanzaoxing_en_L3,false,,,,LLMDrafted,claude,"only ""and"" between list items: no relation is stated"
+lr_shangshanzaoxing_L4,shangshanzaoxing_en,shangshanzaoxing_zh_L4,shangshanzaoxing_en_L4,false,,,,LLMDrafted,claude,"only ""and"" between list items: no relation is stated"
+lr_fengqiaoyebo_L1,fengqiaoyebo_en,fengqiaoyebo_zh_L1,fengqiaoyebo_en_L1,true,while; through,,,LLMDrafted,claude,
+lr_fengqiaoyebo_L2,fengqiaoyebo_en,fengqiaoyebo_zh_L2,fengqiaoyebo_en_L2,true,under; with,true,,LLMDrafted,claude,the English adds a fisherman who acts on the scene and states relations; no sorrow and no sleeplessness in the line
+lr_xiariannantingxinda_L8,xiariannantingxinda_en,xiariannantingxinda_zh_L8,xiariannantingxinda_en_L8,,,false,,LLMDrafted,claude,"""alas"" keeps the regret"
+lr_shangshanzaoxing_L2,shangshanzaoxing_en,shangshanzaoxing_zh_L2,shangshanzaoxing_en_L2,,,false,,LLMDrafted,claude,"turn kept: ""grieves for leaving home"""
