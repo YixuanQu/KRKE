@@ -1,0 +1,81 @@
+rendering_id,translation_id,source_realization_id,target_realization_id,outcome,symbolism_lost,symbolism_explained,annotation_method,annotator,note
+r_denggao_L1_feng,denggao_en,denggao_zh_L1_feng,denggao_en_L1_feng,Specified,,,Manual,A,gale is narrower than wind; modifier 急 absorbed
+r_denggao_L1_tian,denggao_en,denggao_zh_L1_tian,denggao_en_L1_tian,Retained,,,Manual,A,
+r_denggao_L1_yuanxiao,denggao_en,denggao_zh_L1_yuanxiao,denggao_en_L1_yuanxiao,Retained,false,false,Manual,A,
+r_denggao_L2_zhu,denggao_en,denggao_zh_L2_zhu,denggao_en_L2_zhu,Substituted,,,Manual,A,islet -> lake: a different concept
+r_denggao_L2_sha,denggao_en,denggao_zh_L2_sha,denggao_en_L2_sha,Retained,,,Manual,A,
+r_denggao_L2_niao,denggao_en,denggao_zh_L2_niao,denggao_en_L2_niao,Retained,,,Manual,A,
+r_denggao_L3_luomu,denggao_en,denggao_zh_L3_luomu,denggao_en_L3_luomu,Retained,false,false,Manual,A,
+r_denggao_L4_changjiang,denggao_en,denggao_zh_L4_changjiang,denggao_en_L4_changjiang,Generalized,false,false,Manual,A,the river's name is lost
+r_denggao_L6_tai,denggao_en,denggao_zh_L6_tai,denggao_en_L6_tai,Generalized,,,Manual,A,terrace -> height
+r_denggao_L7_shuangbin,denggao_en,denggao_zh_L7_shuangbin,denggao_en_L7_shuangbin,Explicated,,,Manual,A,"added: bitter, my"
+r_denggao_L8_zhuojiubei,denggao_en,denggao_zh_L8_zhuojiubei,denggao_en_L8_zhuojiubei,Substituted,,,Manual,A,cup of wine -> wine: the head word differs
+r_chunwang_L1_guo,chunwang_en,chunwang_zh_L1_guo,chunwang_en_L1_guo,Retained,,,Manual,A,
+r_chunwang_L1_shan,chunwang_en,chunwang_zh_L1_shan,chunwang_en_L1_shan,Retained,,,Manual,A,"mountain -> hills, kept as the same concept"
+r_chunwang_L1_he,chunwang_en,chunwang_zh_L1_he,chunwang_en_L1_he,Retained,,,Manual,A,
+r_chunwang_L2_cheng,chunwang_en,chunwang_zh_L2_cheng,,Omitted,,,Manual,A,
+r_chunwang_L2_cao,chunwang_en,chunwang_zh_L2_cao,chunwang_en_L2_cao,Retained,,,Manual,A,
+r_chunwang_L2_mu,chunwang_en,chunwang_zh_L2_mu,chunwang_en_L2_mu,Retained,,,Manual,A,木 read as trees in 草木
+r_chunwang_L3_hua,chunwang_en,chunwang_zh_L3_hua,chunwang_en_L3_hua,Substituted,,,Manual,A,flower -> petals (a part)
+r_chunwang_L3_lei,chunwang_en,chunwang_zh_L3_lei,chunwang_en_L3_lei,Retained,,,Manual,A,becomes the vehicle of a simile
+r_chunwang_L4_niao,chunwang_en,chunwang_zh_L4_niao,chunwang_en_L4_niao,Explicated,,,Manual,A,added: lonely
+r_chunwang_L5_fenghuo,chunwang_en,chunwang_zh_L5_fenghuo,chunwang_en_L5_fenghuo,Retained,false,false,Manual,A,
+r_chunwang_L6_jiashu,chunwang_en,chunwang_zh_L6_jiashu,chunwang_en_L6_jiashu,Retained,false,false,Manual,A,letter from home -> message from home
+r_chunwang_L7_baitou,chunwang_en,chunwang_zh_L7_baitou,chunwang_en_L7_baitou,Explicated,false,false,Manual,A,possessive added: my
+r_chunwang_L8_zan,chunwang_en,chunwang_zh_L8_zan,chunwang_en_L8_zan,Retained,,,Manual,A,
+r_yueyeyishedi_L1_shugu,yueyeyishedi_en,yueyeyishedi_zh_L1_shugu,yueyeyishedi_en_L1_shugu,Retained,,,Manual,A,modifier lost: 戍
+r_yueyeyishedi_L1_renxing,yueyeyishedi_en,yueyeyishedi_zh_L1_renxing,,Omitted,,,Manual,A,
+r_yueyeyishedi_L2_yansheng,yueyeyishedi_en,yueyeyishedi_zh_L2_yansheng,yueyeyishedi_en_L2_yansheng,Retained,false,false,Manual,A,
+r_yueyeyishedi_L3_lu,yueyeyishedi_en,yueyeyishedi_zh_L3_lu,yueyeyishedi_en_L3_lu,Retained,,,Manual,A,
+r_yueyeyishedi_L4_yue,yueyeyishedi_en,yueyeyishedi_zh_L4_yue,yueyeyishedi_en_L4_yue,Retained,false,false,Manual,A,
+r_yueyeyishedi_L4_guxiang,yueyeyishedi_en,yueyeyishedi_zh_L4_guxiang,yueyeyishedi_en_L4_guxiang,Retained,,,Manual,A,
+r_yueyeyishedi_L5_di,yueyeyishedi_en,yueyeyishedi_zh_L5_di,yueyeyishedi_en_L5_di,Generalized,,,Manual,A,younger brother -> brothers; added: my
+r_yueyeyishedi_L6_jia,yueyeyishedi_en,yueyeyishedi_zh_L6_jia,,Omitted,,,Manual,A,
+r_yueyeyishedi_L7_shu_letter,yueyeyishedi_en,yueyeyishedi_zh_L7_shu_letter,yueyeyishedi_en_L7_shu_letter,Retained,,,Manual,A,
+r_xiangsi_L1_hongdou,xiangsi_en,xiangsi_zh_L1_hongdou,xiangsi_en_L1_hongdou,Generalized,true,false,Manual,A,red bean -> berries; love is not mentioned in this English line (it comes in L4)
+r_xiangsi_L1_nanguo,xiangsi_en,xiangsi_zh_L1_nanguo,xiangsi_en_L2_nanguo,Explicated,,,Manual,A,possessive added: your
+r_xiangsi_L2_zhi,xiangsi_en,xiangsi_zh_L2_zhi,xiangsi_en_L2_zhi,Retained,,,Manual,A,
+r_chan_L4_shu_tree,chan_en,chan_zh_L4_shu_tree,chan_en_L4_shu_tree,Retained,,,Manual,A,
+r_chan_L5_bohuan,chan_en,chan_zh_L5_bohuan,,Omitted,,,Manual,A,
+r_chan_L5_geng,chan_en,chan_zh_L5_geng,chan_en_L5_geng,Retained,,,Manual,A,
+r_chan_L6_guyuan,chan_en,chan_zh_L6_guyuan,chan_en_L6_guyuan,Generalized,,,Manual,A,old home garden -> garden; added: my
+r_chan_L6_wu,chan_en,chan_zh_L6_wu,chan_en_L6_wu,Retained,,,Manual,A,
+r_yeyujibei_L2_bashan,yeyujibei_en,yeyujibei_zh_L2_bashan,yeyujibei_en_L2_bashan,Generalized,,,Manual,A,Ba mountains -> mountains; added: your
+r_yeyujibei_L2_yeyu,yeyujibei_en,yeyujibei_zh_L2_yeyu,yeyujibei_en_L2_yeyu,Retained,,,Manual,A,
+r_yeyujibei_L2_qiuchi,yeyujibei_en,yeyujibei_zh_L2_qiuchi,yeyujibei_en_L2_qiuchi,Retained,,,Manual,A,
+r_yeyujibei_L3_xichuangzhu,yeyujibei_en,yeyujibei_zh_L3_xichuangzhu,yeyujibei_en_L3_xichuangzhu,Generalized,,,Manual,A,candle at the west window -> wicks
+r_yeyujibei_L4_bashan,yeyujibei_en,yeyujibei_zh_L4_bashan,,Omitted,,,Manual,A,
+r_yeyujibei_L4_yeyu,yeyujibei_en,yeyujibei_zh_L4_yeyu,yeyujibei_en_L4_yeyu,Retained,,,Manual,A,
+r_yongliu_L1_biyu,yongliu_en,yongliu_zh_L1_biyu,yongliu_en_L1_biyu,Retained,,,Manual,A,
+r_yongliu_L1_shu_tree,yongliu_en,yongliu_zh_L1_shu_tree,yongliu_en_L1_shu_tree,Specified,,,Manual,A,tree -> willow
+r_yongliu_L2_lvsitao,yongliu_en,yongliu_zh_L2_lvsitao,yongliu_en_L2_lvsitao,Substituted,,,Manual,A,ribbons -> braids
+r_yongliu_L3_xiye,yongliu_en,yongliu_zh_L3_xiye,yongliu_en_L3_xiye,Retained,,,Manual,A,
+r_yongliu_L4_chunfeng,yongliu_en,yongliu_zh_L4_chunfeng,yongliu_en_L4_chunfeng,Retained,false,false,Manual,A,
+r_yongliu_L4_jiandao,yongliu_en,yongliu_zh_L4_jiandao,yongliu_en_L4_jiandao,Retained,,,Manual,A,
+r_guohuaqinggong_L1_changan,guohuaqinggong_en,guohuaqinggong_zh_L1_changan,,Omitted,,,Manual,A,
+r_guohuaqinggong_L1_xiu,guohuaqinggong_en,guohuaqinggong_zh_L1_xiu,guohuaqinggong_en_L1_xiu,Retained,,,Manual,A,
+r_guohuaqinggong_L2_shanding,guohuaqinggong_en,guohuaqinggong_zh_L2_shanding,guohuaqinggong_en_L2_shanding,Retained,,,Manual,A,
+r_guohuaqinggong_L2_men,guohuaqinggong_en,guohuaqinggong_zh_L2_men,guohuaqinggong_en_L2_men,Explicated,,,Manual,A,added: palace
+r_guohuaqinggong_L3_qi,guohuaqinggong_en,guohuaqinggong_zh_L3_qi,guohuaqinggong_en_L3_qi,Substituted,,,Manual,A,rider -> steed (a person becomes an animal)
+r_guohuaqinggong_L3_hongchen,guohuaqinggong_en,guohuaqinggong_zh_L3_hongchen,guohuaqinggong_en_L3_hongchen,Retained,,,Manual,A,
+r_guohuaqinggong_L3_feizi,guohuaqinggong_en,guohuaqinggong_zh_L3_feizi,guohuaqinggong_en_L3_feizi,Substituted,,,Manual,A,imperial concubine -> mistress
+r_guohuaqinggong_L4_lizhi,guohuaqinggong_en,guohuaqinggong_zh_L4_lizhi,guohuaqinggong_en_L4_lizhi,Generalized,true,false,Manual,A,"lychee -> fruit; the lychee and its story cannot be recovered, though the cost of delivery remains"
+r_qiuxi_L1_yinzhu,qiuxi_en,qiuxi_zh_L1_yinzhu,qiuxi_en_L1_yinzhu,Substituted,,,Manual,A,candle -> candle-light
+r_qiuxi_L1_qiuguang,qiuxi_en,qiuxi_zh_L1_qiuguang,qiuxi_en_L1_qiuguang,Generalized,,,Manual,A,autumn light -> the adjective bright; modifier lost: 秋
+r_qiuxi_L1_huaping,qiuxi_en,qiuxi_zh_L1_huaping,qiuxi_en_L1_huaping,Retained,,,Manual,A,modifier lost: 画
+r_qiuxi_L2_qingluoxiaoshan,qiuxi_en,qiuxi_zh_L2_qingluoxiaoshan,qiuxi_en_L2_qingluoxiaoshan,Explicated,,,Manual,A,possessive added: her
+r_qiuxi_L2_liuying,qiuxi_en,qiuxi_zh_L2_liuying,qiuxi_en_L2_liuying,Retained,true,false,Manual,A,fireflies carry no sense of neglect in this line
+r_qiuxi_L3_tianjie,qiuxi_en,qiuxi_zh_L3_tianjie,qiuxi_en_L3_tianjie,Explicated,,,Manual,A,possessive added: her
+r_qiuxi_L3_yese,qiuxi_en,qiuxi_zh_L3_yese,qiuxi_en_L3_yese,Substituted,,,Manual,A,night scene -> moon
+r_qiuxi_L3_shui,qiuxi_en,qiuxi_zh_L3_shui,,Omitted,,,Manual,A,
+r_qiuxi_L4_qianniu,qiuxi_en,qiuxi_zh_L4_qianniu,qiuxi_en_L4_qianniu,Generalized,false,true,Manual,A,one star -> two stars; 'parted by the River of Heaven' states the legend
+r_qiuxi_L4_zhinv,qiuxi_en,qiuxi_zh_L4_zhinv,qiuxi_en_L4_zhinv,Generalized,false,true,Manual,A,one star -> two stars; 'parted by the River of Heaven' states the legend
+r_zaofabaidicheng_L1_baidi,zaofabaidicheng_en,zaofabaidicheng_zh_L1_baidi,zaofabaidicheng_en_L1_baidi,Retained,,,Manual,A,
+r_zaofabaidicheng_L1_caiyun,zaofabaidicheng_en,zaofabaidicheng_zh_L1_caiyun,zaofabaidicheng_en_L1_caiyun,Retained,false,false,Manual,A,
+r_zaofabaidicheng_L2_jiangling,zaofabaidicheng_en,zaofabaidicheng_zh_L2_jiangling,zaofabaidicheng_en_L2_jiangling,Retained,,,Manual,A,
+r_zaofabaidicheng_L3_yuansheng,zaofabaidicheng_en,zaofabaidicheng_zh_L3_yuansheng,zaofabaidicheng_en_L3_yuansheng,Substituted,false,false,Manual,A,ape -> monkeys: sister concepts; the cries still sound plaintive
+r_zaofabaidicheng_L4_qingzhou,zaofabaidicheng_en,zaofabaidicheng_zh_L4_qingzhou,zaofabaidicheng_en_L4_qingzhou,Specified,,,Manual,A,"light boat -> skiff, a verb here"
+r_zaofabaidicheng_L4_wanchongshan,zaofabaidicheng_en,zaofabaidicheng_zh_L4_wanchongshan,zaofabaidicheng_en_L4_wanchongshan,Retained,,,Manual,A,
+r_yueyeyishedi_L1_youzi,yueyeyishedi_en,,yueyeyishedi_en_L1_youzi,Added,,,Manual,A,ADDED. BORDERLINE: may be the speaker made explicit; has its own action (hears)
+r_qiuxi_L4_tianhe,qiuxi_en,,qiuxi_en_L4_tianhe,Added,,,Manual,A,ADDED. BORDERLINE: explains why the two stars are parted. SYMBOL: separated lovers
+r_yongliu_L2_tiao,yongliu_en,yongliu_zh_L2_tiao,yongliu_en_L2_tiao,Retained,,,Manual,A,the quantifier 万 becomes 'Myriads of'

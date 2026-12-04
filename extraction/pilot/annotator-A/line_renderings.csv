@@ -1,0 +1,17 @@
+line_rendering_id,translation_id,source_line_id,target_line_id,juxtaposition_broken,added_connective,turn_lost,parallelism_lost,annotation_method,annotator,note
+lr_chan_L6,chan_en,chan_zh_L6,chan_en_L6,true,fill with,,,Manual,A,'fill with' relates the garden to the weeds
+lr_chan_L7,chan_en,chan_zh_L7,chan_en_L7,,,false,,Manual,A,'I bless you for your true advice' keeps the shift to shared purity
+lr_chunwang_L1,chunwang_en,chunwang_zh_L1,chunwang_en_L1,true,Though,,,Manual,A,'Though' relates the country to the hills and rivers
+lr_chunwang_L2,chunwang_en,chunwang_zh_L2,chunwang_en_L2,false,,,,Manual,A,only 'and' joins trees and grasses; 城 is omitted
+lr_chunwang_L3,chunwang_en,chunwang_zh_L3,chunwang_en_L3,,,false,,Manual,A,'shed like tears' keeps the grief
+lr_denggao_L1,denggao_en,denggao_zh_L1,denggao_en_L1,true,in; from,,,Manual,A,"'In a sharp gale', 'from the wide sky' state where the apes and the gale are"
+lr_denggao_L2,denggao_en,denggao_zh_L2,denggao_en_L2,true,over,,,Manual,A,the birds fly over the lake and sand
+lr_guohuaqinggong_L1,guohuaqinggong_en,guohuaqinggong_zh_L1,guohuaqinggong_en_L1,,,,,Manual,A,"长安 is omitted in the English, so only one image is left"
+lr_guohuaqinggong_L2,guohuaqinggong_en,guohuaqinggong_zh_L2,guohuaqinggong_en_L2,true,on,,,Manual,A,'on hilltops' locates the doors
+lr_guohuaqinggong_L3,guohuaqinggong_en,guohuaqinggong_zh_L3,guohuaqinggong_en_L3,true,raised; won,,,Manual,A,the steed acts on the dust and wins the smiles
+lr_guohuaqinggong_L4,guohuaqinggong_en,guohuaqinggong_zh_L4,guohuaqinggong_en_L4,,,false,,Manual,A,'died on the run' keeps the irony
+lr_qiuxi_L4,qiuxi_en,qiuxi_zh_L4,qiuxi_en_L4,true,parted by,,,Manual,A,'parted by the River of Heaven' relates the two stars
+lr_xiangsi_L4,xiangsi_en,xiangsi_zh_L4,xiangsi_en_L4,,,false,,Manual,A,'a symbol of our love' states the longing
+lr_yeyujibei_L3,yeyujibei_en,yeyujibei_zh_L3,yeyujibei_en_L3,,,false,,Manual,A,"'when shall we be trimming wicks again, together' keeps the hope"
+lr_yeyujibei_L4,yeyujibei_en,yeyujibei_zh_L4,yeyujibei_en_L4,,,,,Manual,A,"巴山 is omitted in the English, so only one image is left"
+lr_yueyeyishedi_L4,yueyeyishedi_en,yueyeyishedi_zh_L4,yueyeyishedi_en_L4,,,false,,Manual,A,'How much brighter ... at home' keeps the homesickness
