@@ -191,6 +191,55 @@ Rules for what to label are in `codebook.md`; this section only says how to work
 List any tone you needed that is not in the provisional list (`codebook.md` section 6), with the line where you needed it.
 
 - Puzzled / Wondering: jingyesi_en_L2 ("Could there have been a frost already?"), a question with surprise rather than any of the eight tones
+- Longing for a beloved person (相思): xiangsi_zh_L4 and xiangsi_en_L4 (此物最相思; "a symbol of our love"). Nostalgic covers home and the past, not a person. Cells left empty (annotator B, main annotation).
+- Lingering farewell (惜别): huanghelousong_zh_L3 (孤帆远影, 碧空) and huanghelousong_zh_L4 (长江, 天际). Commentaries call the farewell lingering but not sad, so Lonely and Grieving are too strong. Cells left empty (annotator B, main annotation).
+- Wistful regret for passing spring (惜春): chunxiao_zh_L4 and chunxiao_en_L4 (花, "blossoms"). Grieving used as the nearest value, with a note that the feeling is milder (annotator B, main annotation).
+
+## Annotator B, main annotation (groups 1 and 2)
+
+Poems: 登高, 春望, 月夜忆舍弟, 相思 (group 1, with A); 山居秋暝, 鸟鸣涧, 竹里馆, 春晓, 江雪, 黄鹤楼送孟浩然之广陵 (group 2, with C). Files: `extraction/annotation/annotator-B/`.
+
+**AI help.** Every row was drafted by Claude (LLM) from codebook v0.3 and published commentaries on each poem, then checked and decided row by row by B; hence `annotation_method=HumanVerified`. All judgments below were discussed with the LLM.
+
+| Where | Item | Problem | Choice |
+|-------|------|---------|--------|
+| yueyeyishedi_zh_L1, zhulikuan_zh_L3, jiangxue_zh_L1, jiangxue_zh_L2 | 人, 人, 鸟, 人踪 | Things named only to say they are absent (断人行, 人不知, 鸟飞绝, 人踪灭). `presence` has no value for "absent" (Perceived, Remembered, Imagined) | Annotated as BORDERLINE, presence left as default; to decide with open decisions 1 and 9 |
+| chunwang_zh_L1 | juxtaposition_broken | The English joins the two clauses with *though*, a concessive conjunction; section 8 lists only prepositions of place or time, verbs on an image, and new participants | `true`, with a BORDERLINE note |
+| shanjuqiuming_zh_L1 | 空山新雨后 | 后 states a time relation between the two images but is not in the list of locative words (section 8) | Connected; note on 新雨 |
+| yueyeyishedi_en_L3 | frost | "the dews tonight will be frost": a new noun that exists because of 露, or a rendering of 白 | Added, BORDERLINE (depends on 露); 露 -> the dews is Retained |
+| yueyeyishedi_zh_L4 | emotional turn | The feeling is stated as a judgement (月是故乡明), not with a feeling word | Turn marked (first appearance) |
+| chunxiao_zh_L3, jiangxue_zh_L4, huanghelousong_zh_L3 | 风雨声, 寒江雪, 孤帆远影 | Modifier or coordinate structure? 风雨声 is the sound of wind and rain (modifier); 寒江雪 and 孤帆远影 read both ways | One image each (section 1: when unsure, do not split); BORDERLINE on 寒江雪 and 孤帆远影 |
+| xiangsi_zh_L1-L4, chunxiao_zh_L4 | 红豆, 南国, 枝, 花 | No 思, 忆, 梦 or 欲 in the line, but the things are not in front of the speaker (the south he is not in; flowers he has not seen fall) | `PRESENCE: Imagined` |
+| huanghelousong_zh_L3 | emotional turn | No feeling word in the poem, but the feeling changes from a bright send-off to lingering farewell | Turn marked (change of quality) |
+
+### BORDERLINE items (main annotation, B)
+
+- denggao_zh_L5 — 客: the poet as a wanderer (person).
+- denggao_zh_L6 — 多病: bodily state.
+- denggao_en_L3 — waterfall (Added): appears only in a simile.
+- denggao_en_L8 — dust (Added): may render 浊.
+- chunwang_zh_L1 — 国: abstract noun (B: not an image).
+- chunwang_zh_L6 — 家书: object of a wish.
+- yueyeyishedi_zh_L1 — 人: absent person.
+- yueyeyishedi_en_L3 — frost (Added): depends on 露.
+- yueyeyishedi_zh_L4 — 故乡: place thought of.
+- yueyeyishedi_zh_L5 — 弟: persons thought of.
+- yueyeyishedi_zh_L6 — 家: abstract and negated.
+- yueyeyishedi_zh_L7 — 书: named in a statement.
+- yueyeyishedi_zh_L8 — 兵: abstract.
+- xiangsi_zh_L1 — 南国: place name.
+- xiangsi_zh_L3 — 君: the addressee.
+- xiangsi_zh_L4 — 此物: refers back to 红豆.
+- shanjuqiuming_zh_L2 — 天气: abstract, felt as coolness.
+- shanjuqiuming_zh_L8 — 王孙: person (the poet himself), with an allusion.
+- zhulikuan_zh_L3 — 人: absent person.
+- chunxiao_zh_L1 — 眠: bodily state (B: may be only the action of sleeping).
+- jiangxue_zh_L1 — 鸟: absent.
+- jiangxue_zh_L2 — 人踪: absent.
+- jiangxue_zh_L4 — 寒江雪: modifier or coordinate.
+- huanghelousong_zh_L1 — 黄鹤楼: place name.
+- huanghelousong_zh_L2 — 扬州: place name.
+- huanghelousong_zh_L3 — 孤帆远影: modifier or coordinate.
 
 ## Decisions at the meeting
 

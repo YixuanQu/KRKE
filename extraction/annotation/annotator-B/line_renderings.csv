@@ -1,0 +1,22 @@
+line_rendering_id,translation_id,source_line_id,target_line_id,juxtaposition_broken,added_connective,turn_lost,parallelism_lost,annotation_method,annotator,note
+denggao_lr_L1,denggao_en,denggao_zh_L1,denggao_en_L1,true,in; from,,,HumanVerified,B,the English places the apes in the gale coming from the sky
+denggao_lr_L2,denggao_en,denggao_zh_L2,denggao_en_L2,true,over,,,HumanVerified,B,birds fly over the lake and sand
+denggao_lr_L5,denggao_en,denggao_zh_L5,denggao_en_L5,,,false,,HumanVerified,B,Sad now with autumn keeps the first stated grief
+denggao_lr_L6,denggao_en,denggao_zh_L6,denggao_en_L6,true,with,,,HumanVerified,B,BORDERLINE: depends on counting 多病 as an image
+chunwang_lr_L1,chunwang_en,chunwang_zh_L1,chunwang_en_L1,true,though,,,HumanVerified,B,the English makes the two clauses a concession. BORDERLINE: though (a conjunction) states a concessive relation; not one of the kinds listed in section 8. Also depends on counting 国 as an image
+chunwang_lr_L2,chunwang_en,chunwang_zh_L2,chunwang_en_L2,false,,,,HumanVerified,B,城 is omitted; grasses and trees are joined only by and
+chunwang_lr_L3,chunwang_en,chunwang_zh_L3,chunwang_en_L3,,,true,,HumanVerified,B,"感时 is not rendered: the line only says petals fell like tears; grief is first stated in L4, and as the birds' grief"
+yueyeyishedi_lr_L4,yueyeyishedi_en,yueyeyishedi_zh_L4,yueyeyishedi_en_L4,,,false,,HumanVerified,B,How much brighter the moonlight is at home keeps the longing
+yueyeyishedi_lr_L6,yueyeyishedi_en,yueyeyishedi_zh_L6,yueyeyishedi_en_L6,,,true,,HumanVerified,B,问死生 (fear for the brothers' lives) becomes the speaker's despair: what is life to me without you
+xiangsi_lr_L4,xiangsi_en,xiangsi_zh_L4,xiangsi_en_L4,,,false,,HumanVerified,B,"the feeling is stated (our love), but 相思 (longing) becomes love"
+shanjuqiuming_lr_L5,shanjuqiuming_en,shanjuqiuming_zh_L5,shanjuqiuming_en_L5,true,whisper of,,,HumanVerified,B,the bamboos whisper about the girls: a relation is stated
+shanjuqiuming_lr_L6,shanjuqiuming_en,shanjuqiuming_zh_L6,shanjuqiuming_en_L6,true,before,,,HumanVerified,B,the lotus-leaves yield before the boat: a relation is stated
+shanjuqiuming_lr_L7,shanjuqiuming_en,shanjuqiuming_zh_L7,shanjuqiuming_en_L7,,,false,,HumanVerified,B,what does it matter that springtime has gone keeps the contentment
+niaomingjian_lr_L1,niaomingjian_en,niaomingjian_zh_L1,niaomingjian_en_L1,true,as,,,HumanVerified,B,the English links the idleness and the falling flowers in time (as)
+zhulikuan_lr_L3,zhulikuan_en,zhulikuan_zh_L3,zhulikuan_en_L3,false,,,,HumanVerified,B,"深林 is omitted; only anyone is left, so no relation between images is stated"
+chunxiao_lr_L4,chunxiao_en,chunxiao_zh_L4,chunxiao_en_L4,,,false,,HumanVerified,B,"I wonder how many blossoms were broken keeps the regret; the English turns earlier, in L3 (But now I remember)"
+jiangxue_lr_L1,jiangxue_en,jiangxue_zh_L1,jiangxue_en_L1,false,,,,HumanVerified,B,only and joins the mountains and the bird
+jiangxue_lr_L2,jiangxue_en,jiangxue_zh_L2,jiangxue_en_L2,true,without,,,HumanVerified,B,the paths are without a footprint: a relation is stated
+jiangxue_lr_L3,jiangxue_en,jiangxue_zh_L3,jiangxue_en_L3,false,,,,HumanVerified,B,"only a comma; 翁 moves to the English L4, and 蓑笠 becomes a separate phrase (a bamboo cloak)"
+huanghelousong_lr_L2,huanghelousong_en,huanghelousong_zh_L2,huanghelousong_en_L2,true,in,,,HumanVerified,B,in the misty month of flowers: the time setting is joined to the journey
+huanghelousong_lr_L3,huanghelousong_en,huanghelousong_zh_L3,huanghelousong_en_L3,,,false,,HumanVerified,B,"the vanishing sail is kept; the English L1 already states the loss (left me behind), so the turn is weaker"

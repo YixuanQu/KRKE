@@ -1,0 +1,88 @@
+rendering_id,translation_id,source_realization_id,target_realization_id,outcome,symbolism_lost,symbolism_explained,annotation_method,annotator,note
+denggao_r_L1_feng_wind,denggao_en,denggao_zh_L1_feng_wind,denggao_en_L1_feng_wind,Specified,,,HumanVerified,B,"gale is a kind of wind (strong wind); adjacent Retained, since the source line says 风急"
+denggao_r_L1_tian,denggao_en,denggao_zh_L1_tian,denggao_en_L1_tian,Retained,,,HumanVerified,B,modifier changed: 高 -> wide
+denggao_r_L1_yuan,denggao_en,denggao_zh_L1_yuan,denggao_en_L1_yuan,Retained,false,false,HumanVerified,B,whimpering keeps the sorrow of the ape cry
+denggao_r_L2_zhu_islet,denggao_en,denggao_zh_L2_zhu_islet,denggao_en_L2_zhu_islet,Substituted,,,HumanVerified,B,islet -> lake: different concept at a similar level; modifier 清 -> clear
+denggao_r_L2_sha,denggao_en,denggao_zh_L2_sha,denggao_en_L2_sha,Retained,,,HumanVerified,B,modifier 白 -> white
+denggao_r_L2_niao,denggao_en,denggao_zh_L2_niao,denggao_en_L2_niao,Retained,,,HumanVerified,B,飞回 (circling) -> flying homeward
+denggao_r_L3_luomu,denggao_en,denggao_zh_L3_luomu,denggao_en_L3_luomu,Retained,false,false,HumanVerified,B,"落 -> dropping down; the falling of leaves in autumn is still recoverable, though the waterfall simile weakens it"
+denggao_r_L3_pubu,denggao_en,,denggao_en_L3_pubu,Added,,,HumanVerified,B,
+denggao_r_L4_changjiang,denggao_en,denggao_zh_L4_changjiang,denggao_en_L4_changjiang,Generalized,false,false,HumanVerified,B,proper name -> a long river; the reader does not learn it is the Yangtze. always rolling on keeps the endless flow
+denggao_r_L5_ke,denggao_en,denggao_zh_L5_ke,denggao_en_L5_ke,Generalized,,,HumanVerified,B,no noun for 客: only I with a verb phrase saying he is far away; adjacent Retained. BORDERLINE
+denggao_r_L6_bing_illness,denggao_en,denggao_zh_L6_bing_illness,denggao_en_L6_bing_illness,Substituted,,,HumanVerified,B,illness -> woe: the bodily state becomes a feeling
+denggao_r_L6_tai,denggao_en,denggao_zh_L6_tai,denggao_en_L6_tai,Generalized,,,HumanVerified,B,terrace -> any high place
+denggao_r_L7_bin,denggao_en,denggao_zh_L7_bin,denggao_en_L7_bin,Explicated,,,HumanVerified,B,my is added (no 我 in the source line); 霜 kept as frost; bitter renders 苦 of the same line
+denggao_r_L8_bei,denggao_en,denggao_zh_L8_bei,denggao_en_L8_bei,Substituted,,,HumanVerified,B,container (cup) -> its content (wine); 停 (given up) is lost
+denggao_r_L8_chentu,denggao_en,,denggao_en_L8_chentu,Added,,,HumanVerified,B,
+chunwang_r_L1_guo,chunwang_en,chunwang_zh_L1_guo,chunwang_en_L1_guo,Retained,,,HumanVerified,B,破 -> sundered
+chunwang_r_L1_shan,chunwang_en,chunwang_zh_L1_shan,chunwang_en_L1_shan,Retained,,,HumanVerified,B,山 covers both hills and mountains
+chunwang_r_L1_he,chunwang_en,chunwang_zh_L1_he,chunwang_en_L1_he,Retained,,,HumanVerified,B,
+chunwang_r_L2_cheng,chunwang_en,chunwang_zh_L2_cheng,,Omitted,,,HumanVerified,B,"the city is not named; spring in the English is a time word, not an Added image"
+chunwang_r_L2_cao,chunwang_en,chunwang_zh_L2_cao,chunwang_en_L2_cao,Retained,,,HumanVerified,B,深 (overgrown) -> green again: the desolation becomes renewal
+chunwang_r_L2_mu,chunwang_en,chunwang_zh_L2_mu,chunwang_en_L2_mu,Retained,,,HumanVerified,B,as for 草
+chunwang_r_L3_hua,chunwang_en,chunwang_zh_L3_hua,chunwang_en_L3_hua,Substituted,,,HumanVerified,B,"flower -> petals: a part of the flower, not a kind of flower; adjacent Retained"
+chunwang_r_L3_lei,chunwang_en,chunwang_zh_L3_lei,chunwang_en_L3_lei,Retained,,,HumanVerified,B,"the tears become the vehicle of a simile; who weeps is lost, and 感时 is not rendered"
+chunwang_r_L4_niao,chunwang_en,chunwang_zh_L4_niao,chunwang_en_L4_niao,Explicated,,,HumanVerified,B,lonely is added; the grief of 恨别 is moved from the poet to the birds
+chunwang_r_L5_fenghuo,chunwang_en,chunwang_zh_L5_fenghuo,chunwang_en_L5_fenghuo,Explicated,false,true,HumanVerified,B,war is added and states what the beacon fires stand for
+chunwang_r_L6_jiashu,chunwang_en,chunwang_zh_L6_jiashu,chunwang_en_L6_jiashu,Generalized,,,HumanVerified,B,letter -> message: broader
+chunwang_r_L7_baitou,chunwang_en,chunwang_zh_L7_baitou,chunwang_en_L7_baitou,Explicated,false,false,HumanVerified,B,my is added (no 我 in the source line); 搔 (scratching in worry) -> stroke (a calm gesture)
+chunwang_r_L8_zan,chunwang_en,chunwang_zh_L8_zan,chunwang_en_L8_zan,Retained,,,HumanVerified,B,
+yueyeyishedi_r_L1_gu,yueyeyishedi_en,yueyeyishedi_zh_L1_gu,yueyeyishedi_en_L1_gu,Explicated,,,HumanVerified,B,"portending battle explains 戍 (garrison, war)"
+yueyeyishedi_r_L1_ren,yueyeyishedi_en,yueyeyishedi_zh_L1_ren,yueyeyishedi_en_L1_ren,Specified,,,HumanVerified,B,a wanderer is a kind of person; the meaning is reversed: no one on the road -> a traveller who hears the drums
+yueyeyishedi_r_L2_yansheng,yueyeyishedi_en,yueyeyishedi_zh_L2_yansheng,yueyeyishedi_en_L2_yansheng,Retained,true,false,HumanVerified,B,"一 (a single goose: loneliness, the separated brothers) -> the first call of autumn; nothing in the English line evokes longing or separation"
+yueyeyishedi_r_L3_lu,yueyeyishedi_en,yueyeyishedi_zh_L3_lu,yueyeyishedi_en_L3_lu,Retained,,,HumanVerified,B,
+yueyeyishedi_r_L3_shuang,yueyeyishedi_en,,yueyeyishedi_en_L3_shuang,Added,,,HumanVerified,B,
+yueyeyishedi_r_L4_yue,yueyeyishedi_en,yueyeyishedi_zh_L4_yue,yueyeyishedi_en_L4_yue,Retained,false,false,HumanVerified,B,"moon -> moonlight, same concept (as in the pilot); brighter at home keeps the homesickness"
+yueyeyishedi_r_L4_guxiang,yueyeyishedi_en,yueyeyishedi_zh_L4_guxiang,yueyeyishedi_en_L4_guxiang,Retained,,,HumanVerified,B,pilot decision: 故乡 -> home is Retained
+yueyeyishedi_r_L5_di,yueyeyishedi_en,yueyeyishedi_zh_L5_di,yueyeyishedi_en_L5_di,Retained,,,HumanVerified,B,"my renders 有 (I have brothers), so it is not an added word"
+yueyeyishedi_r_L6_jia,yueyeyishedi_en,yueyeyishedi_zh_L6_jia,,Omitted,,,HumanVerified,B,the English line has no home; 问死生 (asking whether they live) becomes what is life to me
+yueyeyishedi_r_L7_shu,yueyeyishedi_en,yueyeyishedi_zh_L7_shu,yueyeyishedi_en_L7_shu,Retained,,,HumanVerified,B,in time of peace is added to the line (not an image)
+yueyeyishedi_r_L8_bing_troops,yueyeyishedi_en,yueyeyishedi_zh_L8_bing_troops,yueyeyishedi_en_L8_bing_troops,Retained,,,HumanVerified,B,兵 in 休兵 means warfare
+xiangsi_r_L1_hongdou,xiangsi_en,xiangsi_zh_L1_hongdou,xiangsi_en_L1_hongdou,Substituted,true,false,HumanVerified,B,bean (a seed) -> berries: a different thing; those is added. red berries alone does not evoke love in this line
+xiangsi_r_L1_nanguo,xiangsi_en,xiangsi_zh_L1_nanguo,xiangsi_en_L2_nanguo,Retained,,,HumanVerified,B,rendered in the English L2 (the lines cross: 春 of L2 is in the English L1)
+xiangsi_r_L2_zhi,xiangsi_en,xiangsi_zh_L2_zhi,xiangsi_en_L2_zhi,Retained,,,HumanVerified,B,几 (how many branches?) is lost: the question becomes a statement
+xiangsi_r_L3_jun,xiangsi_en,xiangsi_zh_L3_jun,xiangsi_en_L2_jun,Retained,,,HumanVerified,B,"君 (respectful, affectionate address) -> plain your, in the English L2; the English L3 has only an imperative (Take home)"
+xiangsi_r_L4_hongdou,xiangsi_en,xiangsi_zh_L4_hongdou,xiangsi_en_L4_hongdou,Substituted,false,true,HumanVerified,B,this thing -> a symbol: the English names the symbolic meaning (a symbol of our love); 相思 (longing) becomes love
+shanjuqiuming_r_L1_shan,shanjuqiuming_en,shanjuqiuming_zh_L1_shan,shanjuqiuming_en_L1_shan,Retained,,,HumanVerified,B,空 -> empty
+shanjuqiuming_r_L1_yu,shanjuqiuming_en,shanjuqiuming_zh_L1_yu,shanjuqiuming_en_L1_yu,Retained,,,HumanVerified,B,modifier lost: 新
+shanjuqiuming_r_L2_tianqi,shanjuqiuming_en,shanjuqiuming_zh_L2_tianqi,,Omitted,,,HumanVerified,B,the English line makes the mountain the subject (stands autumnal); the weather is not named
+shanjuqiuming_r_L3_yue,shanjuqiuming_en,shanjuqiuming_zh_L3_yue,shanjuqiuming_en_L3_yue,Retained,false,false,HumanVerified,B,modifier lost: 明. not evoked in the source line either: the line uses it as scenery
+shanjuqiuming_r_L3_song,shanjuqiuming_en,shanjuqiuming_zh_L3_song,shanjuqiuming_en_L3_song,Explicated,false,false,HumanVerified,B,its (the mountain's) and groves are added. not evoked in the source line either: the line uses it as scenery
+shanjuqiuming_r_L4_quan,shanjuqiuming_en,shanjuqiuming_zh_L4_quan,shanjuqiuming_en_L4_quan,Substituted,,,HumanVerified,B,a spring -> brooks: a different thing; 流 (flowing over the stones) is lost
+shanjuqiuming_r_L4_shi,shanjuqiuming_en,shanjuqiuming_zh_L4_shi,shanjuqiuming_en_L4_shi,Retained,,,HumanVerified,B,"crystal seems to render 清, moved from the spring to the stones: not an added word"
+shanjuqiuming_r_L5_zhu_bamboo,shanjuqiuming_en,shanjuqiuming_zh_L5_zhu_bamboo,shanjuqiuming_en_L5_zhu_bamboo,Retained,false,false,HumanVerified,B,喧 (noisy) -> whisper (quiet). not evoked in the source line either: the line uses it as scenery
+shanjuqiuming_r_L5_huannv,shanjuqiuming_en,shanjuqiuming_zh_L5_huannv,shanjuqiuming_en_L5_huannv,Retained,,,HumanVerified,B,
+shanjuqiuming_r_L6_lian,shanjuqiuming_en,shanjuqiuming_zh_L6_lian,shanjuqiuming_en_L6_lian,Substituted,,,HumanVerified,B,"lotus -> lotus-leaves: a part of the plant, as 花 -> petals in 春望; adjacent Retained"
+shanjuqiuming_r_L6_yuzhou,shanjuqiuming_en,shanjuqiuming_zh_L6_yuzhou,shanjuqiuming_en_L6_yuzhou,Retained,,,HumanVerified,B,
+shanjuqiuming_r_L7_chunfang,shanjuqiuming_en,shanjuqiuming_zh_L7_chunfang,shanjuqiuming_en_L7_chunfang,Substituted,,,HumanVerified,B,spring flowers -> the season: a different thing
+shanjuqiuming_r_L8_wangsun,shanjuqiuming_en,shanjuqiuming_zh_L8_wangsun,shanjuqiuming_en_L8_wangsun,Substituted,,,HumanVerified,B,"the referent changes: 王孙 (the poet himself, reversing the 招隐士 allusion) -> the friend addressed; the allusion is lost"
+niaomingjian_r_L1_ren,niaomingjian_en,niaomingjian_zh_L1_ren,niaomingjian_en_L1_ren,Retained,,,HumanVerified,B,the person of the source is the poet himself; I names him
+niaomingjian_r_L1_guihua,niaomingjian_en,niaomingjian_zh_L1_guihua,niaomingjian_en_L1_guihua,Retained,,,HumanVerified,B,
+niaomingjian_r_L2_shan,niaomingjian_en,niaomingjian_zh_L2_shan,niaomingjian_en_L2_shan,Retained,,,HumanVerified,B,as 山 -> hills in 春望: 山 covers hills; 空 -> empty
+niaomingjian_r_L3_yue,niaomingjian_en,niaomingjian_zh_L3_yue,niaomingjian_en_L3_yue,Retained,false,false,HumanVerified,B,not evoked in the source line either: the line uses it as scenery
+niaomingjian_r_L3_niao,niaomingjian_en,niaomingjian_zh_L3_niao,niaomingjian_en_L3_niao,Retained,,,HumanVerified,B,on the hill renders 山
+niaomingjian_r_L4_jian,niaomingjian_en,niaomingjian_zh_L4_jian,niaomingjian_en_L4_jian,Retained,,,HumanVerified,B,时 (now and then) -> don't stop (continuously): the calls that set off the quiet become constant
+zhulikuan_r_L1_huang,zhulikuan_en,zhulikuan_zh_L1_huang,zhulikuan_en_L1_huang,Retained,,,HumanVerified,B,幽 (secluded) -> close (dense); 坐 (sitting) -> leaning
+zhulikuan_r_L2_qin,zhulikuan_en,zhulikuan_zh_L2_qin,zhulikuan_en_L2_qin,Substituted,true,false,HumanVerified,B,"the qin becomes a lute, a Western instrument (as 鸣琴 in the pilot); the recluse scholar's instrument is not recoverable; my is added"
+zhulikuan_r_L3_lin,zhulikuan_en,zhulikuan_zh_L3_lin,,Omitted,,,HumanVerified,B,the forest is not named in the English line
+zhulikuan_r_L3_ren,zhulikuan_en,zhulikuan_zh_L3_ren,zhulikuan_en_L3_ren,Retained,,,HumanVerified,B,人不知 (no one knows I am here) -> too softly for anyone to hear: the meaning changes to join the quiet humming of L2
+zhulikuan_r_L4_yue,zhulikuan_en,zhulikuan_zh_L4_yue,zhulikuan_en_L4_yue,Explicated,false,false,HumanVerified,B,"my comrade is added and states that the moon keeps him company; 明 -> bright. Not evoked in the source line either: the moon is a companion here, not homesickness"
+chunxiao_r_L1_mian,chunxiao_en,chunxiao_zh_L1_mian,,Omitted,,,HumanVerified,B,"不觉晓 (sleeping past dawn without noticing) -> I awake light-hearted: the sleep is not rendered, and a feeling (light-hearted) is stated"
+chunxiao_r_L2_niao,chunxiao_en,chunxiao_zh_L2_niao,chunxiao_en_L2_niao,Retained,,,HumanVerified,B,啼 -> singing
+chunxiao_r_L3_fengyusheng,chunxiao_en,chunxiao_zh_L3_fengyusheng,chunxiao_en_L3_fengyusheng,Substituted,,,HumanVerified,B,the sound of wind and rain -> the storm: a sound becomes the event; the hearing is lost
+chunxiao_r_L4_hua,chunxiao_en,chunxiao_zh_L4_hua,chunxiao_en_L4_hua,Retained,,,HumanVerified,B,blossoms means flowers in this line; 落 (fall) -> were broken
+jiangxue_r_L1_shan,jiangxue_en,jiangxue_zh_L1_shan,jiangxue_en_L1_shan,Retained,,,HumanVerified,B,千 -> a hundred
+jiangxue_r_L1_niao,jiangxue_en,jiangxue_zh_L1_niao,jiangxue_en_L1_niao,Retained,,,HumanVerified,B,飞 (flight) is not rendered
+jiangxue_r_L2_jing,jiangxue_en,jiangxue_zh_L2_jing,jiangxue_en_L2_jing,Retained,,,HumanVerified,B,万 -> a thousand
+jiangxue_r_L2_renji,jiangxue_en,jiangxue_zh_L2_renji,jiangxue_en_L2_renji,Retained,,,HumanVerified,B,
+jiangxue_r_L3_zhou,jiangxue_en,jiangxue_zh_L3_zhou,jiangxue_en_L3_zhou,Retained,,,HumanVerified,B,孤 (lone) -> little: the loneliness is lost
+jiangxue_r_L3_weng,jiangxue_en,jiangxue_zh_L3_weng,jiangxue_en_L4_weng,Retained,true,false,HumanVerified,B,rendered in the English L4. 蓑笠 -> a bamboo cloak (English L3): the hat is lost and the material changes. The recluse is not recoverable from an old man fishing
+jiangxue_r_L4_xue,jiangxue_en,jiangxue_zh_L4_xue,jiangxue_en_L4_xue,Retained,,,HumanVerified,B,"寒江 -> cold river, kept in one compound word (river-snow)"
+huanghelousong_r_L1_guren,huanghelousong_en,huanghelousong_zh_L1_guren,huanghelousong_en_L1_guren,Retained,,,HumanVerified,B,
+huanghelousong_r_L1_huanghelou,huanghelousong_en,huanghelousong_zh_L1_huanghelou,huanghelousong_en_L1_huanghelou,Retained,,,HumanVerified,B,the name is kept (Yellow Crane); 楼 (tower) -> Terrace; the legend of the immortal is not recoverable
+huanghelousong_r_L2_yanhua,huanghelousong_en,huanghelousong_zh_L2_yanhua,huanghelousong_en_L2_yanhua,Retained,,,HumanVerified,B,"烟 -> misty, attached to the month; 烟花 and 三月 merge into the misty month of flowers"
+huanghelousong_r_L2_yangzhou,huanghelousong_en,huanghelousong_zh_L2_yangzhou,huanghelousong_en_L2_yangzhou,Retained,,,HumanVerified,B,
+huanghelousong_r_L3_fan,huanghelousong_en,huanghelousong_zh_L3_fan,huanghelousong_en_L3_fan,Explicated,,,HumanVerified,B,Your is added (no 你 in the source line); 孤 -> single; 远 (far) is lost
+huanghelousong_r_L3_tian,huanghelousong_en,huanghelousong_zh_L3_tian,huanghelousong_en_L3_tian,Retained,,,HumanVerified,B,碧 -> blue
+huanghelousong_r_L4_changjiang,huanghelousong_en,huanghelousong_zh_L4_changjiang,huanghelousong_en_L4_changjiang,Generalized,false,false,HumanVerified,B,"proper name -> the river, as in 登高. Not evoked in the source line either: the river carries the lingering farewell, not time"
+huanghelousong_r_L4_tianji,huanghelousong_en,huanghelousong_zh_L4_tianji,huanghelousong_en_L4_tianji,Substituted,,,HumanVerified,B,the horizon -> heaven: a visible place becomes the sky or paradise
