@@ -1,0 +1,14 @@
+line_rendering_id,translation_id,source_line_id,target_line_id,juxtaposition_broken,added_connective,turn_lost,parallelism_lost,annotation_method,annotator,note
+shanjuqiuming_lr_L7,shanjuqiuming_en,shanjuqiuming_zh_L7,shanjuqiuming_en_L7,,,false,,Manual,C,The translation retains the acceptance of seasonal change and the willingness to remain in the mountains.
+niaomingjian_lr_L1,niaomingjian_en,niaomingjian_zh_L1,niaomingjian_en_L1,true,as,,,Manual,C,The temporal conjunction as explicitly connects the human state with the falling flowers.
+zhulikuan_lr_L3,zhulikuan_en,zhulikuan_zh_L3,zhulikuan_en_L3,,,,,Manual,C,BORDERLINE: The forest image is omitted so the original juxtaposition cannot be assessed as retained or explicitly connected.
+chunxiao_lr_L4,chunxiao_en,chunxiao_zh_L4,chunxiao_en_L4,,,false,,Manual,C,The emotional shift from springtime pleasure to concern about damaged blossoms is retained.
+jiangxue_lr_L1,jiangxue_en,jiangxue_zh_L1,jiangxue_en_L1,false,,,,Manual,C,The conjunction and only coordinates the images without stating their relation.
+jiangxue_lr_L2,jiangxue_en,jiangxue_zh_L2,jiangxue_en_L2,true,without,,,Manual,C,The preposition without explicitly relates the paths to the absence of footprints.
+jiangxue_lr_L3,jiangxue_en,jiangxue_zh_L3,jiangxue_en_L3,,,,,Manual,C,BORDERLINE: The human figure shifts to L4 so the original juxtaposition cannot be assessed within the aligned line.
+jiangxue_lr_L4,jiangxue_en,jiangxue_zh_L4,jiangxue_en_L4,true,in,,,Manual,C,BORDERLINE: The relocated human figure is explicitly connected to the river and snow through a locative preposition.
+huanghelousong_lr_L3,huanghelousong_en,huanghelousong_zh_L3,huanghelousong_en_L3,true,becomes one with,,,Manual,C,The translation explicitly connects the sail and the sky through a verbal expression of merging.
+chan_lr_L5,chan_en,chan_zh_L5,chan_en_L5,,,false,,Manual,C,The shift from the suffering of the cicada to the personal experience of the poetic speaker is retained through the explicit first-person subject.
+yeyujibei_lr_L3,yeyujibei_en,yeyujibei_zh_L3,yeyujibei_en_L3,,,false,,Manual,C,The anticipation of a future reunion is retained although the contrast between present perception and imagined reunion is weakened by the earlier introduction of dreaming in L2.
+guohuaqinggong_lr_L3,guohuaqinggong_en,guohuaqinggong_zh_L3,guohuaqinggong_en_L3,true,which; won,,,Manual,C,The juxtaposed images are connected through a relative clause and an explicit causal relationship.
+guohuaqinggong_lr_L4,guohuaqinggong_en,guohuaqinggong_zh_L4,guohuaqinggong_en_L4,,,false,,Manual,C,BORDERLINE: The ironic revelation is transformed into explicit criticism through the deaths of the horses.

@@ -1,0 +1,184 @@
+realization_id,text_id,line_id,image_id,surface_form,lang,sensory_modality,presentation_mode,contextual_tone,annotation_method,annotator,note
+shanjuqiuming_zh_L1_shan,shanjuqiuming_zh,shanjuqiuming_zh_L1,shan,空山,zh,Visual,,Serene,Manual,C,
+shanjuqiuming_zh_L1_yu,shanjuqiuming_zh,shanjuqiuming_zh_L1,yu,新雨,zh,,,,Manual,C,The rain has just ended and no direct sensory experience of falling rain is described.
+shanjuqiuming_zh_L2_tianqi,shanjuqiuming_zh,shanjuqiuming_zh_L2,tianqi,天气,zh,Tactile,,Serene,Manual,C,BORDERLINE: Weather may establish the atmospheric setting rather than constitute an independent image.
+shanjuqiuming_zh_L3_yue,shanjuqiuming_zh,shanjuqiuming_zh_L3,yue,明月,zh,Visual,,Serene,Manual,C,
+shanjuqiuming_zh_L3_song,shanjuqiuming_zh,shanjuqiuming_zh_L3,song,松,zh,Visual,,Serene,Manual,C,SYMBOL: steadfastness and integrity.
+shanjuqiuming_zh_L4_quan,shanjuqiuming_zh,shanjuqiuming_zh_L4,quan,清泉,zh,Visual,,Serene,Manual,C,
+shanjuqiuming_zh_L4_shi,shanjuqiuming_zh,shanjuqiuming_zh_L4,shi,石,zh,Visual,,,Manual,C,
+shanjuqiuming_zh_L5_zhu_bamboo,shanjuqiuming_zh,shanjuqiuming_zh_L5,zhu_bamboo,竹喧,zh,Auditory,,Joyful,Manual,C,SYMBOL: moral integrity. Joyful is suggested by the lively return of the washerwomen.
+shanjuqiuming_zh_L5_huannv,shanjuqiuming_zh,shanjuqiuming_zh_L5,huannv,浣女,zh,Visual,,Joyful,Manual,C,Joyful is suggested by the lively scene rather than an explicitly stated feeling.
+shanjuqiuming_zh_L6_lian,shanjuqiuming_zh,shanjuqiuming_zh_L6,lian,莲,zh,Visual,,Serene,Manual,C,SYMBOL: purity.
+shanjuqiuming_zh_L6_yuzhou,shanjuqiuming_zh,shanjuqiuming_zh_L6,yuzhou,渔舟,zh,Visual,,Serene,Manual,C,
+shanjuqiuming_zh_L7_chunfang,shanjuqiuming_zh,shanjuqiuming_zh_L7,chunfang,春芳,zh,,,,Manual,C,PRESENCE: Imagined. BORDERLINE: The fading spring blossoms are evoked hypothetically rather than directly perceived.
+shanjuqiuming_en_L1_shan,shanjuqiuming_en,shanjuqiuming_en_L1,shan,empty mountain,en,Visual,,Serene,Manual,C,
+shanjuqiuming_en_L1_yu,shanjuqiuming_en,shanjuqiuming_en_L1,yu,rain,en,,,,Manual,C,The rain has already ended.
+shanjuqiuming_en_L3_yue,shanjuqiuming_en,shanjuqiuming_en_L3,yue,Moonlight,en,Visual,,Serene,Manual,C,
+shanjuqiuming_en_L3_song,shanjuqiuming_en,shanjuqiuming_en_L3,song,groves of pine,en,Visual,,Serene,Manual,C,
+shanjuqiuming_en_L4_quan,shanjuqiuming_en,shanjuqiuming_en_L4,quan,brooks,en,Visual,,Serene,Manual,C,
+shanjuqiuming_en_L4_shi,shanjuqiuming_en,shanjuqiuming_en_L4,shi,Stones of crystal,en,Visual,,,Manual,C,The crystal description emphasizes the visual quality of the stones.
+shanjuqiuming_en_L5_zhu_bamboo,shanjuqiuming_en,shanjuqiuming_en_L5,zhu_bamboo,Bamboos whisper,en,Auditory,,Serene,Manual,C,The verb whisper suggests a gentle sound.
+shanjuqiuming_en_L5_huannv,shanjuqiuming_en,shanjuqiuming_en_L5,huannv,washer-girls,en,Visual,,,Manual,C,
+shanjuqiuming_en_L6_lian,shanjuqiuming_en,shanjuqiuming_en_L6,lian,Lotus-leaves,en,Visual,,Serene,Manual,C,
+shanjuqiuming_en_L6_yuzhou,shanjuqiuming_en,shanjuqiuming_en_L6,yuzhou,fisher-boat,en,Visual,,Serene,Manual,C,
+shanjuqiuming_en_L8_pengyou,shanjuqiuming_en,shanjuqiuming_en_L8,pengyou,Prince of Friends,en,,,,Manual,C,ADDED. BORDERLINE: An explicitly addressed person rather than a pictured figure.
+niaomingjian_zh_L1_ren,niaomingjian_zh,niaomingjian_zh_L1,ren,人,zh,Visual,,Serene,Manual,C,BORDERLINE: The person may function as the experiencing subject rather than an independent image.
+niaomingjian_zh_L1_guihua,niaomingjian_zh,niaomingjian_zh_L1,guihua,桂花,zh,Visual,,Serene,Manual,C,
+niaomingjian_zh_L2_shan,niaomingjian_zh,niaomingjian_zh_L2,shan,春山,zh,Visual,,Serene,Manual,C,
+niaomingjian_zh_L3_yue,niaomingjian_zh,niaomingjian_zh_L3,yue,月,zh,Visual,,Serene,Manual,C,
+niaomingjian_zh_L3_niao,niaomingjian_zh,niaomingjian_zh_L3,niao,山鸟,zh,Visual,,Serene,Manual,C,
+niaomingjian_zh_L4_niao,niaomingjian_zh,niaomingjian_zh_L4,niao,鸣,zh,Auditory,,Serene,Manual,C,BORDERLINE: The bird is the implicit subject of the auditory verb.
+niaomingjian_zh_L4_jian,niaomingjian_zh,niaomingjian_zh_L4,jian,春涧,zh,Visual,,Serene,Manual,C,
+niaomingjian_en_L1_ren,niaomingjian_en,niaomingjian_en_L1,ren,I,en,Visual,,Serene,Manual,C,BORDERLINE: The first-person pronoun represents the experiencing subject.
+niaomingjian_en_L1_guihua,niaomingjian_en,niaomingjian_en_L1,guihua,osmanthus flowers,en,Visual,,Serene,Manual,C,
+niaomingjian_en_L2_shan,niaomingjian_en,niaomingjian_en_L2,shan,hill,en,Visual,,Serene,Manual,C,
+niaomingjian_en_L3_yue,niaomingjian_en,niaomingjian_en_L3,yue,moon,en,Visual,,Serene,Manual,C,
+niaomingjian_en_L3_niao,niaomingjian_en,niaomingjian_en_L3,niao,birds,en,Visual,,Serene,Manual,C,
+niaomingjian_en_L4_niao,niaomingjian_en,niaomingjian_en_L4,niao,calling,en,Auditory,,Serene,Manual,C,BORDERLINE: The auditory action refers to birds through the preceding line.
+niaomingjian_en_L4_jian,niaomingjian_en,niaomingjian_en_L4,jian,spring ravine,en,Visual,,Serene,Manual,C,
+zhulikuan_zh_L1_zuo,zhulikuan_zh,zhulikuan_zh_L1,zuo,独坐,zh,Visual,,Serene,Manual,C,BORDERLINE: Sitting alone is a perceivable bodily state.
+zhulikuan_zh_L1_zhu,zhulikuan_zh,zhulikuan_zh_L1,zhu,幽篁,zh,Visual,,Serene,Manual,C,
+zhulikuan_zh_L2_qin,zhulikuan_zh,zhulikuan_zh_L2,qin,弹琴,zh,Auditory,,Serene,Manual,C,
+zhulikuan_zh_L2_xiao,zhulikuan_zh,zhulikuan_zh_L2,xiao,长啸,zh,Auditory,,Serene,Manual,C,BORDERLINE: Vocal action is treated as an independent auditory image.
+zhulikuan_zh_L3_lin,zhulikuan_zh,zhulikuan_zh_L3,lin,深林,zh,Visual,,Serene,Manual,C,
+zhulikuan_zh_L3_ren,zhulikuan_zh,zhulikuan_zh_L3,ren,人,zh,,,Serene,Manual,C,BORDERLINE: Other people are mentioned but not physically present in the scene.
+zhulikuan_zh_L4_yue,zhulikuan_zh,zhulikuan_zh_L4,yue,明月,zh,Visual,,Serene,Manual,C,
+zhulikuan_en_L1_zuo,zhulikuan_en,zhulikuan_en_L1,zuo,Leaning alone,en,Visual,,Serene,Manual,C,BORDERLINE: The bodily posture differs from sitting.
+zhulikuan_en_L1_zhu,zhulikuan_en,zhulikuan_en_L1,zhu,close bamboos,en,Visual,,Serene,Manual,C,
+zhulikuan_en_L2_qin,zhulikuan_en,zhulikuan_en_L2,qin,playing my lute,en,Auditory,,Serene,Manual,C,
+zhulikuan_en_L2_xiao,zhulikuan_en,zhulikuan_en_L2,xiao,humming a song,en,Auditory,,Serene,Manual,C,BORDERLINE: Humming differs from prolonged whistling.
+zhulikuan_en_L3_ren,zhulikuan_en,zhulikuan_en_L3,ren,anyone,en,,,Serene,Manual,C,BORDERLINE: Other people are not physically present.
+zhulikuan_en_L4_yue,zhulikuan_en,zhulikuan_en_L4,yue,the bright moon,en,Visual,,Serene,Manual,C,The moon is personified as a companion.
+chunxiao_zh_L1_mian,chunxiao_zh,chunxiao_zh_L1,mian,春眠,zh,Bodily,,Serene,Manual,C,BORDERLINE: Sleep is treated as an internal bodily state.
+chunxiao_zh_L2_niao,chunxiao_zh,chunxiao_zh_L2,niao,啼鸟,zh,Auditory,,Joyful,Manual,C,
+chunxiao_zh_L3_feng_wind,chunxiao_zh,chunxiao_zh_L3,feng_wind,风,zh,Auditory,,,Manual,C,PRESENCE: Remembered
+chunxiao_zh_L3_yu,chunxiao_zh,chunxiao_zh_L3,yu,雨,zh,Auditory,,,Manual,C,PRESENCE: Remembered
+chunxiao_zh_L3_sheng,chunxiao_zh,chunxiao_zh_L3,sheng,声,zh,Auditory,,,Manual,C,PRESENCE: Remembered; BORDERLINE: Sound may duplicate the sensory content of wind and rain.
+chunxiao_zh_L4_hua,chunxiao_zh,chunxiao_zh_L4,hua,花,zh,Visual,,Puzzled,Manual,C,PRESENCE: Imagined; The question suggests uncertainty and regret over fallen flowers.
+chunxiao_en_L1_mian,chunxiao_en,chunxiao_en_L1,mian,awake,en,Bodily,,Joyful,Manual,C,BORDERLINE: Sleeping is replaced by waking.
+chunxiao_en_L2_niao,chunxiao_en,chunxiao_en_L2,niao,singing of birds,en,Auditory,,Joyful,Manual,C,
+chunxiao_en_L3_feng_wind,chunxiao_en,chunxiao_en_L3,feng_wind,storm,en,,,,Manual,C,PRESENCE: Remembered; Wind and rain are expressed through a single weather event.
+chunxiao_en_L3_yu,chunxiao_en,chunxiao_en_L3,yu,storm,en,,,,Manual,C,PRESENCE: Remembered; Wind and rain are expressed through a single weather event.
+chunxiao_en_L4_hua,chunxiao_en,chunxiao_en_L4,hua,blossoms,en,Visual,,Puzzled,Manual,C,PRESENCE: Imagined; The flowers are described as broken rather than fallen.
+jiangxue_zh_L1_shan,jiangxue_zh,jiangxue_zh_L1,shan,千山,zh,Visual,,Desolate,Manual,C,
+jiangxue_zh_L1_niao,jiangxue_zh,jiangxue_zh_L1,niao,鸟,zh,,,Desolate,Manual,C,BORDERLINE: The absence of birds contributes to the deserted scene.
+jiangxue_zh_L2_jing,jiangxue_zh,jiangxue_zh_L2,jing,万径,zh,Visual,,Desolate,Manual,C,
+jiangxue_zh_L2_renzong,jiangxue_zh,jiangxue_zh_L2,renzong,人踪,zh,,,Desolate,Manual,C,BORDERLINE: Human traces are explicitly absent from the scene.
+jiangxue_zh_L3_zhou,jiangxue_zh,jiangxue_zh_L3,zhou,孤舟,zh,Visual,,Lonely,Manual,C,
+jiangxue_zh_L3_yuweng,jiangxue_zh,jiangxue_zh_L3,yuweng,蓑笠翁,zh,Visual,,Lonely,Manual,C,
+jiangxue_zh_L4_jiang,jiangxue_zh,jiangxue_zh_L4,jiang,寒江,zh,Visual,,Desolate,Manual,C,Coldness also suggests tactile perception.
+jiangxue_zh_L4_xue,jiangxue_zh,jiangxue_zh_L4,xue,雪,zh,Visual,,Desolate,Manual,C,
+jiangxue_en_L1_shan,jiangxue_en,jiangxue_en_L1,shan,A hundred mountains,en,Visual,,Desolate,Manual,C,
+jiangxue_en_L1_niao,jiangxue_en,jiangxue_en_L1,niao,no bird,en,,,Desolate,Manual,C,BORDERLINE: Birds are explicitly absent.
+jiangxue_en_L2_jing,jiangxue_en,jiangxue_en_L2,jing,A thousand paths,en,Visual,,Desolate,Manual,C,
+jiangxue_en_L2_renzong,jiangxue_en,jiangxue_en_L2,renzong,footprint,en,,,Desolate,Manual,C,BORDERLINE: Human traces are explicitly absent.
+jiangxue_en_L3_zhou,jiangxue_en,jiangxue_en_L3,zhou,A little boat,en,Visual,,Lonely,Manual,C,
+jiangxue_en_L4_yuweng,jiangxue_en,jiangxue_en_L4,yuweng,An old man fishing,en,Visual,,Lonely,Manual,C,The human figure is shifted from L3 to L4.
+jiangxue_en_L4_jiang,jiangxue_en,jiangxue_en_L4,jiang,cold river,en,Visual,,Desolate,Manual,C,Coldness also suggests tactile perception.
+jiangxue_en_L4_xue,jiangxue_en,jiangxue_en_L4,xue,snow,en,Visual,,Desolate,Manual,C,
+huanghelousong_zh_L1_guren,huanghelousong_zh,huanghelousong_zh_L1,guren,故人,zh,Visual,,Grieving,Manual,C,BORDERLINE: The friend may function primarily as a narrative participant.
+huanghelousong_zh_L1_huanghelou,huanghelousong_zh,huanghelousong_zh_L1,huanghelou,黄鹤楼,zh,Visual,,Grieving,Manual,C,
+huanghelousong_zh_L2_yanhua,huanghelousong_zh,huanghelousong_zh_L2,yanhua,烟花,zh,Visual,,Joyful,Manual,C,BORDERLINE: Mist and blossoms are treated as a composite spring image.
+huanghelousong_zh_L2_yangzhou,huanghelousong_zh,huanghelousong_zh_L2,yangzhou,扬州,zh,,,,Manual,C,BORDERLINE: The place functions as a destination rather than a directly perceived image.
+huanghelousong_zh_L3_fan,huanghelousong_zh,huanghelousong_zh_L3,fan,孤帆远影,zh,Visual,,Grieving,Manual,C,
+huanghelousong_zh_L3_kong,huanghelousong_zh,huanghelousong_zh_L3,kong,碧空,zh,Visual,,Grieving,Manual,C,
+huanghelousong_zh_L4_changjiang,huanghelousong_zh,huanghelousong_zh_L4,changjiang,长江,zh,Visual,,Grieving,Manual,C,
+huanghelousong_zh_L4_tianji,huanghelousong_zh,huanghelousong_zh_L4,tianji,天际,zh,Visual,,Grieving,Manual,C,BORDERLINE: The horizon may function as a spatial boundary rather than an independent image.
+huanghelousong_en_L1_guren,huanghelousong_en,huanghelousong_en_L1,guren,old friend,en,Visual,,Grieving,Manual,C,BORDERLINE: The friend is a narrative participant.
+huanghelousong_en_L1_huanghelou,huanghelousong_en,huanghelousong_en_L1,huanghelou,Yellow Crane Terrace,en,Visual,,Grieving,Manual,C,
+huanghelousong_en_L2_yanhua,huanghelousong_en,huanghelousong_en_L2,yanhua,misty month of flowers,en,Visual,,Joyful,Manual,C,BORDERLINE: The composite spring image is expanded into a descriptive phrase.
+huanghelousong_en_L2_yangzhou,huanghelousong_en,huanghelousong_en_L2,yangzhou,Yangzhou,en,,,,Manual,C,BORDERLINE: The place functions as a destination.
+huanghelousong_en_L3_fan,huanghelousong_en,huanghelousong_en_L3,fan,"Your sail, a single shadow",en,Visual,,Grieving,Manual,C,
+huanghelousong_en_L3_kong,huanghelousong_en,huanghelousong_en_L3,kong,blue sky,en,Visual,,Grieving,Manual,C,
+huanghelousong_en_L4_changjiang,huanghelousong_en,huanghelousong_en_L4,changjiang,the river,en,Visual,,Grieving,Manual,C,The proper geographical name is replaced by a generic river reference.
+huanghelousong_en_L4_tianji,huanghelousong_en,huanghelousong_en_L4,tianji,heaven,en,Visual,,Grieving,Manual,C,BORDERLINE: The spatial boundary is rendered through heaven.
+chan_zh_L1_jie,chan_zh,chan_zh_L1,jie,难饱,zh,Bodily,,Grieving,Manual,C,BORDERLINE: Hunger is treated as an internal bodily state.
+chan_zh_L2_sheng,chan_zh,chan_zh_L2,sheng,声,zh,Auditory,,Grieving,Manual,C,
+chan_zh_L4_shu,chan_zh,chan_zh_L4,shu,一树,zh,Visual,,,Manual,C,
+chan_zh_L5_geng,chan_zh,chan_zh_L5,geng,梗,zh,Visual,,Lonely,Manual,C,BORDERLINE: The drifting stalk metaphorically represents an unsettled life.
+chan_zh_L6_guyuan,chan_zh,chan_zh_L6,guyuan,故园,zh,Visual,,Nostalgic,Manual,C,PRESENCE: Imagined
+chan_zh_L6_wu,chan_zh,chan_zh_L6,wu,芜,zh,Visual,,Desolate,Manual,C,PRESENCE: Imagined
+chan_zh_L7_chan,chan_zh,chan_zh_L7,chan,君,zh,,,Grieving,Manual,C,BORDERLINE: The pronoun refers to the cicada; SYMBOL: integrity.
+chan_zh_L8_ren,chan_zh,chan_zh_L8,ren,我,zh,,,Grieving,Manual,C,BORDERLINE: The first-person pronoun represents the poetic speaker.
+chan_zh_L8_jia,chan_zh,chan_zh_L8,jia,举家,zh,,,Grieving,Manual,C,BORDERLINE: The household is mentioned as a social unit rather than a directly perceived image.
+chan_en_L1_jie,chan_en,chan_en_L1,jie,hungry,en,Bodily,,Grieving,Manual,C,BORDERLINE: Hunger is explicitly expressed.
+chan_en_L2_sheng,chan_en,chan_en_L2,sheng,sung,en,Auditory,,Grieving,Manual,C,
+chan_en_L3_huxi,chan_en,chan_en_L3,huxi,broken indrawn breath,en,Bodily,,Grieving,Manual,C,ADDED; BORDERLINE: The fading sound is rendered through a bodily image.
+chan_en_L4_shu,chan_en,chan_en_L4,shu,green indifferent trees,en,Visual,,,Manual,C,
+chan_en_L5_geng,chan_en,chan_en_L5,geng,driftwood,en,Visual,,Lonely,Manual,C,BORDERLINE: The plant stalk is rendered as driftwood.
+chan_en_L6_guyuan,chan_en,chan_en_L6,guyuan,my garden,en,Visual,,Nostalgic,Manual,C,PRESENCE: Imagined
+chan_en_L6_wu,chan_en,chan_en_L6,wu,weeds,en,Visual,,Desolate,Manual,C,PRESENCE: Imagined
+chan_en_L7_chan,chan_en,chan_en_L7,chan,you,en,,,Grieving,Manual,C,BORDERLINE: The pronoun refers to the cicada.
+chan_en_L7_ren,chan_en,chan_en_L7,ren,I,en,,,Grieving,Manual,C,BORDERLINE: The poetic speaker is explicitly expressed in L7 rather than L8.
+yeyujibei_zh_L1_ren,yeyujibei_zh,yeyujibei_zh_L1,ren,君,zh,,,Lonely,Manual,C,PRESENCE: Remembered; BORDERLINE: The absent addressee is not directly perceived.
+yeyujibei_zh_L2_yu,yeyujibei_zh,yeyujibei_zh_L2,yu,巴山夜雨,zh,Visual,,Lonely,Manual,C,
+yeyujibei_zh_L2_chi,yeyujibei_zh,yeyujibei_zh_L2,chi,秋池,zh,Visual,,Lonely,Manual,C,
+yeyujibei_zh_L3_zhu_candle,yeyujibei_zh,yeyujibei_zh_L3,zhu_candle,西窗烛,zh,Visual,,Joyful,Manual,C,PRESENCE: Imagined
+yeyujibei_zh_L4_yu,yeyujibei_zh,yeyujibei_zh_L4,yu,巴山夜雨,zh,,,Nostalgic,Manual,C,PRESENCE: Imagined; PRESENCE?: Remembered; The present rain becomes the subject of a future recollection.
+yeyujibei_en_L1_ren,yeyujibei_en,yeyujibei_en_L1,ren,You,en,,,Lonely,Manual,C,BORDERLINE: The absent addressee is not directly perceived.
+yeyujibei_en_L2_yu,yeyujibei_en,yeyujibei_en_L2,yu,the rain,en,Visual,,Lonely,Manual,C,PRESENCE: Imagined
+yeyujibei_en_L2_chi,yeyujibei_en,yeyujibei_en_L2,chi,autumn pools,en,Visual,,Lonely,Manual,C,PRESENCE: Imagined
+yeyujibei_en_L3_zhu_candle,yeyujibei_en,yeyujibei_en_L3,zhu_candle,wicks,en,Visual,,Joyful,Manual,C,PRESENCE: Imagined; The candle is represented through its wick.
+yeyujibei_en_L4_yu,yeyujibei_en,yeyujibei_en_L4,yu,the rain,en,,,Nostalgic,Manual,C,PRESENCE: Imagined; Rain becomes part of an anticipated reunion scene.
+yeyujibei_en_L4_sheng,yeyujibei_en,yeyujibei_en_L4,sheng,your voice,en,Auditory,,Nostalgic,Manual,C,PRESENCE: Imagined; ADDED; BORDERLINE: The source expresses speaking while the translation introduces an explicit auditory image.
+yongliu_zh_L1_biyu,yongliu_zh,yongliu_zh_L1,biyu,碧玉,zh,Visual,,Joyful,Manual,C,BORDERLINE: Jade functions as a metaphorical image.
+yongliu_zh_L1_liu,yongliu_zh,yongliu_zh_L1,liu,一树,zh,Visual,,Joyful,Manual,C,SYMBOL: parting; The conventional association is not activated in this context.
+yongliu_zh_L2_sitao,yongliu_zh,yongliu_zh_L2,sitao,绿丝绦,zh,Visual,,Joyful,Manual,C,BORDERLINE: Silk ribbons metaphorically represent willow branches.
+yongliu_zh_L3_ye,yongliu_zh,yongliu_zh_L3,ye,细叶,zh,Visual,,Joyful,Manual,C,
+yongliu_zh_L4_feng_wind,yongliu_zh,yongliu_zh_L4,feng_wind,春风,zh,Tactile,,Joyful,Manual,C,
+yongliu_zh_L4_jiandao,yongliu_zh,yongliu_zh_L4,jiandao,剪刀,zh,Visual,,Joyful,Manual,C,BORDERLINE: Scissors function as the vehicle of an explicit simile.
+yongliu_en_L1_liu,yongliu_en,yongliu_en_L1,liu,willow,en,Visual,,Joyful,Manual,C,
+yongliu_en_L1_biyu,yongliu_en,yongliu_en_L1,biyu,green of jades,en,Visual,,Joyful,Manual,C,BORDERLINE: Jade functions as a metaphorical image.
+yongliu_en_L2_sitao,yongliu_en,yongliu_en_L2,sitao,silken braids,en,Visual,,Joyful,Manual,C,BORDERLINE: Silk ribbons are rendered as silken braids.
+yongliu_en_L3_caifeng,yongliu_en,yongliu_en_L3,caifeng,tailor,en,,,Joyful,Manual,C,ADDED; BORDERLINE: The implicit agent of cutting is made explicit.
+yongliu_en_L3_ye,yongliu_en,yongliu_en_L3,ye,leaves so fine,en,Visual,,Joyful,Manual,C,
+yongliu_en_L4_feng_wind,yongliu_en,yongliu_en_L4,feng_wind,vernal winds,en,Tactile,,Joyful,Manual,C,
+yongliu_en_L4_jiandao,yongliu_en,yongliu_en_L4,jiandao,scissors’ blades,en,Visual,,Joyful,Manual,C,BORDERLINE: The scissors are represented through their blades.
+guohuaqinggong_zh_L1_changan,guohuaqinggong_zh,guohuaqinggong_zh_L1,changan,长安,zh,Visual,,,Manual,C,BORDERLINE: The geographical name may function primarily as a spatial reference.
+guohuaqinggong_zh_L1_jinxiu,guohuaqinggong_zh,guohuaqinggong_zh_L1,jinxiu,绣成堆,zh,Visual,,,Manual,C,BORDERLINE: Brocade metaphorically represents the splendid landscape.
+guohuaqinggong_zh_L2_shan,guohuaqinggong_zh,guohuaqinggong_zh_L2,shan,山顶,zh,Visual,,,Manual,C,
+guohuaqinggong_zh_L2_men,guohuaqinggong_zh,guohuaqinggong_zh_L2,men,千门,zh,Visual,,,Manual,C,
+guohuaqinggong_zh_L3_qizhe,guohuaqinggong_zh,guohuaqinggong_zh_L3,qizhe,一骑,zh,Visual,,,Manual,C,BORDERLINE: The mounted rider is treated as a single composite image.
+guohuaqinggong_zh_L3_chen,guohuaqinggong_zh,guohuaqinggong_zh_L3,chen,红尘,zh,Visual,,,Manual,C,The dust is raised by the approaching horse.
+guohuaqinggong_zh_L3_feizi,guohuaqinggong_zh,guohuaqinggong_zh_L3,feizi,妃子,zh,Visual,,Joyful,Manual,C,The joyful expression belongs to the depicted figure rather than necessarily to the poetic speaker.
+guohuaqinggong_zh_L4_lizhi,guohuaqinggong_zh,guohuaqinggong_zh_L4,lizhi,荔枝,zh,Visual,,,Manual,C,BORDERLINE: The fruit reveals the purpose of the journey and contributes to the ironic effect of the poem.
+guohuaqinggong_en_L1_shan,guohuaqinggong_en,guohuaqinggong_en_L1,shan,hill,en,Visual,,,Manual,C,BORDERLINE: The mountain landscape is explicitly expressed in L1.
+guohuaqinggong_en_L1_jinxiu,guohuaqinggong_en,guohuaqinggong_en_L1,jinxiu,brocade in piles,en,Visual,,,Manual,C,
+guohuaqinggong_en_L2_men,guohuaqinggong_en,guohuaqinggong_en_L2,men,palace doors,en,Visual,,,Manual,C,
+guohuaqinggong_en_L2_shan,guohuaqinggong_en,guohuaqinggong_en_L2,shan,hilltops,en,Visual,,,Manual,C,
+guohuaqinggong_en_L3_qizhe,guohuaqinggong_en,guohuaqinggong_en_L3,qizhe,A steed,en,Visual,,,Manual,C,BORDERLINE: The mounted rider is rendered through the horse alone.
+guohuaqinggong_en_L3_chen,guohuaqinggong_en,guohuaqinggong_en_L3,chen,red dust,en,Visual,,,Manual,C,
+guohuaqinggong_en_L3_feizi,guohuaqinggong_en,guohuaqinggong_en_L3,feizi,fair mistress,en,Visual,,Joyful,Manual,C,
+guohuaqinggong_en_L4_ma,guohuaqinggong_en,guohuaqinggong_en_L4,ma,steeds,en,Visual,,Grieving,Manual,C,ADDED; The horses and their deaths are explicitly introduced in L4.
+guohuaqinggong_en_L4_lizhi,guohuaqinggong_en,guohuaqinggong_en_L4,lizhi,fruit,en,Visual,,,Manual,C,The specific fruit is replaced by a generic expression.
+qiuxi_zh_L1_zhu_candle,qiuxi_zh,qiuxi_zh_L1,zhu_candle,银烛,zh,Visual,,Lonely,Manual,C,
+qiuxi_zh_L1_qiuguang,qiuxi_zh,qiuxi_zh_L1,qiuguang,秋光,zh,Visual,,Lonely,Manual,C,BORDERLINE: Autumn light is treated as an independent visual image.
+qiuxi_zh_L1_huaping,qiuxi_zh,qiuxi_zh_L1,huaping,画屏,zh,Visual,,Lonely,Manual,C,
+qiuxi_zh_L2_shan_fan,qiuxi_zh,qiuxi_zh_L2,shan_fan,轻罗小扇,zh,Visual,,Lonely,Manual,C,SYMBOL: abandonment and loss of imperial favour.
+qiuxi_zh_L2_ying,qiuxi_zh,qiuxi_zh_L2,ying,流萤,zh,Visual,,Lonely,Manual,C,
+qiuxi_zh_L3_jie_step,qiuxi_zh,qiuxi_zh_L3,jie_step,天阶,zh,Visual,,Lonely,Manual,C,
+qiuxi_zh_L3_yese,qiuxi_zh,qiuxi_zh_L3,yese,夜色,zh,Visual,,Lonely,Manual,C,The visual image is associated with a sensation of coldness.
+qiuxi_zh_L3_shui,qiuxi_zh,qiuxi_zh_L3,shui,水,zh,Tactile,,Lonely,Manual,C,BORDERLINE: Water functions as the vehicle of a simile and evokes coolness.
+qiuxi_zh_L4_qianniuzhinvxing,qiuxi_zh,qiuxi_zh_L4,qianniuzhinvxing,牵牛织女星,zh,Visual,,Lonely,Manual,C,SYMBOL: separation and longing for reunion; ALLUSION: The Cowherd and Weaver Girl legend.
+qiuxi_en_L1_zhu_candle,qiuxi_en,qiuxi_en_L1,zhu_candle,candle-light,en,Visual,,Lonely,Manual,C,The candle is represented through its light.
+qiuxi_en_L1_huaping,qiuxi_en,qiuxi_en_L1,huaping,chill bright screen,en,Visual,,Lonely,Manual,C,
+qiuxi_en_L2_shan_fan,qiuxi_en,qiuxi_en_L2,shan_fan,little silk fan,en,Visual,,Lonely,Manual,C,
+qiuxi_en_L2_ying,qiuxi_en,qiuxi_en_L2,ying,fireflies,en,Visual,,Lonely,Manual,C,
+qiuxi_en_L3_jie_step,qiuxi_en,qiuxi_en_L3,jie_step,staircase,en,Visual,,Lonely,Manual,C,
+qiuxi_en_L3_yue,qiuxi_en,qiuxi_en_L3,yue,moon,en,Visual,,Lonely,Manual,C,ADDED; The moon is explicitly introduced in the translation.
+qiuxi_en_L4_qianniuzhinvxing,qiuxi_en,qiuxi_en_L4,qianniuzhinvxing,two stars,en,Visual,,Lonely,Manual,C,The specific mythological identities of the stars are not explicitly retained.
+qiuxi_en_L4_yinhe,qiuxi_en,qiuxi_en_L4,yinhe,River of Heaven,en,Visual,,Lonely,Manual,C,ADDED; BORDERLINE: The celestial river makes the separation of the two stars explicit.
+zaofabaidicheng_zh_L1_baidi,zaofabaidicheng_zh,zaofabaidicheng_zh_L1,baidi,白帝,zh,Visual,,Joyful,Manual,C,BORDERLINE: The geographical name also functions as a spatial reference.
+zaofabaidicheng_zh_L1_yun,zaofabaidicheng_zh,zaofabaidicheng_zh_L1,yun,彩云,zh,Visual,,Joyful,Manual,C,
+zaofabaidicheng_zh_L2_jiangling,zaofabaidicheng_zh,zaofabaidicheng_zh_L2,jiangling,江陵,zh,,,Joyful,Manual,C,BORDERLINE: The geographical name identifies the destination rather than a directly perceived scene.
+zaofabaidicheng_zh_L3_an,zaofabaidicheng_zh,zaofabaidicheng_zh_L3,an,两岸,zh,Visual,,Joyful,Manual,C,
+zaofabaidicheng_zh_L3_yuansheng,zaofabaidicheng_zh,zaofabaidicheng_zh_L3,yuansheng,猿声,zh,Auditory,,Joyful,Manual,C,BORDERLINE: The conventional association with sorrow is not clearly activated in this context.
+zaofabaidicheng_zh_L4_zhou,zaofabaidicheng_zh,zaofabaidicheng_zh_L4,zhou,轻舟,zh,Visual,,Joyful,Manual,C,
+zaofabaidicheng_zh_L4_shan,zaofabaidicheng_zh,zaofabaidicheng_zh_L4,shan,万重山,zh,Visual,,Joyful,Manual,C,
+zaofabaidicheng_en_L1_baidi,zaofabaidicheng_en,zaofabaidicheng_en_L1,baidi,Baidi,en,Visual,,Joyful,Manual,C,
+zaofabaidicheng_en_L1_yun,zaofabaidicheng_en,zaofabaidicheng_en_L1,yun,clouds aglow,en,Visual,,Joyful,Manual,C,
+zaofabaidicheng_en_L2_jiangling,zaofabaidicheng_en,zaofabaidicheng_en_L2,jiangling,Jiangling,en,,,Joyful,Manual,C,BORDERLINE: The geographical name identifies the destination.
+zaofabaidicheng_en_L3_an,zaofabaidicheng_en,zaofabaidicheng_en_L3,an,banks both left and right,en,Visual,,Joyful,Manual,C,
+zaofabaidicheng_en_L3_yuansheng,zaofabaidicheng_en,zaofabaidicheng_en_L3,yuansheng,endless cries of monkeys,en,Auditory,,Joyful,Manual,C,
+zaofabaidicheng_en_L4_zhou,zaofabaidicheng_en,zaofabaidicheng_en_L4,zhou,skiffed,en,,,Joyful,Manual,C,BORDERLINE: The boat image is implicitly conveyed through a verb of movement.
+zaofabaidicheng_en_L4_shan,zaofabaidicheng_en,zaofabaidicheng_en_L4,shan,myriads of mountains,en,Visual,,Joyful,Manual,C,

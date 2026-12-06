@@ -1,0 +1,101 @@
+rendering_id,translation_id,source_realization_id,target_realization_id,outcome,symbolism_lost,symbolism_explained,annotation_method,annotator,note
+shanjuqiuming_r_L1_shan,shanjuqiuming_en,shanjuqiuming_zh_L1_shan,shanjuqiuming_en_L1_shan,Retained,,,Manual,C,
+shanjuqiuming_r_L1_yu,shanjuqiuming_en,shanjuqiuming_zh_L1_yu,shanjuqiuming_en_L1_yu,Retained,,,Manual,C,modifier lost: 新
+shanjuqiuming_r_L2_tianqi,shanjuqiuming_en,shanjuqiuming_zh_L2_tianqi,,Omitted,,,Manual,C,BORDERLINE: The atmospheric condition is expressed adjectivally without an independent weather image.
+shanjuqiuming_r_L3_yue,shanjuqiuming_en,shanjuqiuming_zh_L3_yue,shanjuqiuming_en_L3_yue,Retained,false,false,Manual,C,Moonlight retains the moon reference following the example in Section 7.1.
+shanjuqiuming_r_L3_song,shanjuqiuming_en,shanjuqiuming_zh_L3_song,shanjuqiuming_en_L3_song,Explicated,,false,Manual,C,The grove description adds spatial and collective information.
+shanjuqiuming_r_L4_quan,shanjuqiuming_en,shanjuqiuming_zh_L4_quan,shanjuqiuming_en_L4_quan,Substituted,,,Manual,C,A brook and a spring are different types of natural water features. modifier lost: 清
+shanjuqiuming_r_L4_shi,shanjuqiuming_en,shanjuqiuming_zh_L4_shi,shanjuqiuming_en_L4_shi,Explicated,,,Manual,C,The crystal description adds a visual quality to the stones.
+shanjuqiuming_r_L5_zhu_bamboo,shanjuqiuming_en,shanjuqiuming_zh_L5_zhu_bamboo,shanjuqiuming_en_L5_zhu_bamboo,Retained,,false,Manual,C,The bamboo is retained but its sound changes from noisy activity to a gentle whisper.
+shanjuqiuming_r_L5_huannv,shanjuqiuming_en,shanjuqiuming_zh_L5_huannv,shanjuqiuming_en_L5_huannv,Retained,,,Manual,C,
+shanjuqiuming_r_L6_lian,shanjuqiuming_en,shanjuqiuming_zh_L6_lian,shanjuqiuming_en_L6_lian,Specified,,false,Manual,C,Provisionally classified as Specified because the translation identifies a particular part of the lotus plant.
+shanjuqiuming_r_L6_yuzhou,shanjuqiuming_en,shanjuqiuming_zh_L6_yuzhou,shanjuqiuming_en_L6_yuzhou,Retained,,,Manual,C,
+shanjuqiuming_r_L7_chunfang,shanjuqiuming_en,shanjuqiuming_zh_L7_chunfang,,Omitted,,,Manual,C,The floral imagery is replaced by a temporal reference that does not qualify as an image.
+shanjuqiuming_r_L8_pengyou,shanjuqiuming_en,,shanjuqiuming_en_L8_pengyou,Added,,,Manual,C,BORDERLINE: The addressed friend may be a rhetorical figure rather than an independent image. The source allusion also provides a possible semantic counterpart.
+niaomingjian_r_L1_ren,niaomingjian_en,niaomingjian_zh_L1_ren,niaomingjian_en_L1_ren,Retained,,,Manual,C,The general human figure is rendered through a first-person pronoun.
+niaomingjian_r_L1_guihua,niaomingjian_en,niaomingjian_zh_L1_guihua,niaomingjian_en_L1_guihua,Retained,,,Manual,C,
+niaomingjian_r_L2_shan,niaomingjian_en,niaomingjian_zh_L2_shan,niaomingjian_en_L2_shan,Retained,,,Manual,C,The spring modifier is expressed separately in the same line.
+niaomingjian_r_L3_yue,niaomingjian_en,niaomingjian_zh_L3_yue,niaomingjian_en_L3_yue,Retained,,false,Manual,C,The conventional association with homesickness is uncertain within the aligned English line.
+niaomingjian_r_L3_niao,niaomingjian_en,niaomingjian_zh_L3_niao,niaomingjian_en_L3_niao,Retained,,,Manual,C,The mountain modifier is expressed separately as hill.
+niaomingjian_r_L4_niao,niaomingjian_en,niaomingjian_zh_L4_niao,niaomingjian_en_L4_niao,Retained,,,Manual,C,Intermittent calling becomes continuous calling in the translation.
+niaomingjian_r_L4_jian,niaomingjian_en,niaomingjian_zh_L4_jian,niaomingjian_en_L4_jian,Retained,,,Manual,C,BORDERLINE: Ravine foregrounds the landform rather than the watercourse.
+zhulikuan_r_L1_zuo,zhulikuan_en,zhulikuan_zh_L1_zuo,zhulikuan_en_L1_zuo,Substituted,,,Manual,C,The sitting posture is replaced by leaning.
+zhulikuan_r_L1_zhu,zhulikuan_en,zhulikuan_zh_L1_zhu,zhulikuan_en_L1_zhu,Retained,,false,Manual,C,The conventional association with integrity is uncertain in the English line.
+zhulikuan_r_L2_qin,zhulikuan_en,zhulikuan_zh_L2_qin,zhulikuan_en_L2_qin,Substituted,,false,Manual,C,The Chinese qin is replaced by a lute.
+zhulikuan_r_L2_xiao,zhulikuan_en,zhulikuan_zh_L2_xiao,zhulikuan_en_L2_xiao,Substituted,,,Manual,C,Prolonged whistling is replaced by humming a song.
+zhulikuan_r_L3_lin,zhulikuan_en,zhulikuan_zh_L3_lin,,Omitted,,,Manual,C,The forest has no counterpart in the aligned English line.
+zhulikuan_r_L3_ren,zhulikuan_en,zhulikuan_zh_L3_ren,zhulikuan_en_L3_ren,Retained,,,Manual,C,
+zhulikuan_r_L4_yue,zhulikuan_en,zhulikuan_zh_L4_yue,zhulikuan_en_L4_yue,Explicated,,false,Manual,C,The added expression my comrade explicitly presents the moon as a companion.
+chunxiao_r_L1_mian,chunxiao_en,chunxiao_zh_L1_mian,chunxiao_en_L1_mian,Substituted,,,Manual,C,Sleeping is replaced by waking and a joyful emotional state is made explicit.
+chunxiao_r_L2_niao,chunxiao_en,chunxiao_zh_L2_niao,chunxiao_en_L2_niao,Retained,,,Manual,C,
+chunxiao_r_L3_feng_wind,chunxiao_en,chunxiao_zh_L3_feng_wind,chunxiao_en_L3_feng_wind,Substituted,,,Manual,C,BORDERLINE: Wind and rain are merged into a single weather event.
+chunxiao_r_L3_yu,chunxiao_en,chunxiao_zh_L3_yu,chunxiao_en_L3_yu,Substituted,,,Manual,C,BORDERLINE: Wind and rain are merged into a single weather event.
+chunxiao_r_L3_sheng,chunxiao_en,chunxiao_zh_L3_sheng,,Omitted,,,Manual,C,The auditory content is not explicitly expressed in the translation.
+chunxiao_r_L4_hua,chunxiao_en,chunxiao_zh_L4_hua,chunxiao_en_L4_hua,Retained,,,Manual,C,The flower image is retained but falling is replaced by breaking.
+jiangxue_r_L1_shan,jiangxue_en,jiangxue_zh_L1_shan,jiangxue_en_L1_shan,Retained,,,Manual,C,The numerical modifier changes from a thousand to a hundred.
+jiangxue_r_L1_niao,jiangxue_en,jiangxue_zh_L1_niao,jiangxue_en_L1_niao,Retained,,,Manual,C,The absence of birds is retained.
+jiangxue_r_L2_jing,jiangxue_en,jiangxue_zh_L2_jing,jiangxue_en_L2_jing,Retained,,,Manual,C,The numerical modifier changes from ten thousand to a thousand.
+jiangxue_r_L2_renzong,jiangxue_en,jiangxue_zh_L2_renzong,jiangxue_en_L2_renzong,Specified,,,Manual,C,Human traces are specified as footprints.
+jiangxue_r_L3_zhou,jiangxue_en,jiangxue_zh_L3_zhou,jiangxue_en_L3_zhou,Explicated,,,Manual,C,The size modifier little is added; modifier lost: 孤.
+jiangxue_r_L3_yuweng,jiangxue_en,jiangxue_zh_L3_yuweng,jiangxue_en_L4_yuweng,Retained,,,Manual,C,BORDERLINE: The figure shifts to L4; bamboo cloak is expressed separately in L3; the hat is omitted.
+jiangxue_r_L4_jiang,jiangxue_en,jiangxue_zh_L4_jiang,jiangxue_en_L4_jiang,Retained,,,Manual,C,
+jiangxue_r_L4_xue,jiangxue_en,jiangxue_zh_L4_xue,jiangxue_en_L4_xue,Retained,,,Manual,C,
+huanghelousong_r_L1_guren,huanghelousong_en,huanghelousong_zh_L1_guren,huanghelousong_en_L1_guren,Retained,,,Manual,C,
+huanghelousong_r_L1_huanghelou,huanghelousong_en,huanghelousong_zh_L1_huanghelou,huanghelousong_en_L1_huanghelou,Retained,,,Manual,C,The same geographical landmark is retained under a different English designation.
+huanghelousong_r_L2_yanhua,huanghelousong_en,huanghelousong_zh_L2_yanhua,huanghelousong_en_L2_yanhua,Retained,,,Manual,C,BORDERLINE: The composite image is expanded into a descriptive phrase without introducing a new independent image.
+huanghelousong_r_L2_yangzhou,huanghelousong_en,huanghelousong_zh_L2_yangzhou,huanghelousong_en_L2_yangzhou,Retained,,,Manual,C,
+huanghelousong_r_L3_fan,huanghelousong_en,huanghelousong_zh_L3_fan,huanghelousong_en_L3_fan,Explicated,,,Manual,C,The possessive Your is added; modifier lost: 远.
+huanghelousong_r_L3_kong,huanghelousong_en,huanghelousong_zh_L3_kong,huanghelousong_en_L3_kong,Retained,,,Manual,C,
+huanghelousong_r_L4_changjiang,huanghelousong_en,huanghelousong_zh_L4_changjiang,huanghelousong_en_L4_changjiang,Generalized,,,Manual,C,The specific geographical name is replaced by a generic river reference.
+huanghelousong_r_L4_tianji,huanghelousong_en,huanghelousong_zh_L4_tianji,huanghelousong_en_L4_tianji,Substituted,,,Manual,C,BORDERLINE: The horizon is replaced by heaven.
+chan_r_L1_jie,chan_en,chan_zh_L1_jie,chan_en_L1_jie,Retained,,,Manual,C,Hunger is explicitly retained.
+chan_r_L2_sheng,chan_en,chan_zh_L2_sheng,chan_en_L2_sheng,Specified,,,Manual,C,Sound is specified as singing.
+chan_r_L4_shu,chan_en,chan_zh_L4_shu,chan_en_L4_shu,Retained,,,Manual,C,The singular tree becomes plural while greenness and indifference are retained.
+chan_r_L5_geng,chan_en,chan_zh_L5_geng,chan_en_L5_geng,Substituted,,,Manual,C,The drifting plant stalk is replaced by driftwood.
+chan_r_L6_guyuan,chan_en,chan_zh_L6_guyuan,chan_en_L6_guyuan,Substituted,,,Manual,C,The old home is rendered as a garden.
+chan_r_L6_wu,chan_en,chan_zh_L6_wu,chan_en_L6_wu,Retained,,,Manual,C,
+chan_r_L7_chan,chan_en,chan_zh_L7_chan,chan_en_L7_chan,Retained,true,false,Manual,C,The association with integrity is not recoverable from the aligned English line alone.
+chan_r_L8_ren,chan_en,chan_zh_L8_ren,chan_en_L7_ren,Retained,,,Manual,C,BORDERLINE: The first-person subject is expressed in the preceding English line.
+chan_r_L8_jia,chan_en,chan_zh_L8_jia,,Omitted,,,Manual,C,The household has no explicit counterpart in the translation.
+chan_r_L3_huxi,chan_en,,chan_en_L3_huxi,Added,,,Manual,C,BORDERLINE: Breath is explicitly introduced but may represent the fading cicada sound.
+yeyujibei_r_L1_ren,yeyujibei_en,yeyujibei_zh_L1_ren,yeyujibei_en_L1_ren,Retained,,,Manual,C,
+yeyujibei_r_L2_yu,yeyujibei_en,yeyujibei_zh_L2_yu,yeyujibei_en_L2_yu,Retained,,,Manual,C,The geographical modifier is rendered separately as your mountains; presence changes from Perceived to Imagined.
+yeyujibei_r_L2_chi,yeyujibei_en,yeyujibei_zh_L2_chi,yeyujibei_en_L2_chi,Retained,,,Manual,C,The singular pond becomes plural pools; presence changes from Perceived to Imagined.
+yeyujibei_r_L3_zhu_candle,yeyujibei_en,yeyujibei_zh_L3_zhu_candle,yeyujibei_en_L3_zhu_candle,Substituted,,,Manual,C,BORDERLINE: The candle is represented by its wick; the western window is expressed separately.
+yeyujibei_r_L4_yu,yeyujibei_en,yeyujibei_zh_L4_yu,yeyujibei_en_L4_yu,Retained,,,Manual,C,Modifier lost: 巴山; the rain becomes part of an anticipated reunion rather than the subject of future recollection.
+yeyujibei_r_L4_sheng,yeyujibei_en,,yeyujibei_en_L4_sheng,Added,,,Manual,C,BORDERLINE: An explicit auditory image is introduced through the addressee's voice.
+yongliu_r_L1_biyu,yongliu_en,yongliu_zh_L1_biyu,yongliu_en_L1_biyu,Retained,,,Manual,C,The jade image and its green colour are retained.
+yongliu_r_L1_liu,yongliu_en,yongliu_zh_L1_liu,yongliu_en_L1_liu,Specified,true,false,Manual,C,BORDERLINE: The generic tree is explicitly identified as a willow; the association with parting is not evoked in the aligned English line.
+yongliu_r_L2_sitao,yongliu_en,yongliu_zh_L2_sitao,yongliu_en_L2_sitao,Substituted,,,Manual,C,Silk ribbons are replaced by silken braids.
+yongliu_r_L3_ye,yongliu_en,yongliu_zh_L3_ye,yongliu_en_L3_ye,Retained,,,Manual,C,
+yongliu_r_L4_feng_wind,yongliu_en,yongliu_zh_L4_feng_wind,yongliu_en_L4_feng_wind,Retained,,,Manual,C,
+yongliu_r_L4_jiandao,yongliu_en,yongliu_zh_L4_jiandao,yongliu_en_L4_jiandao,Substituted,,,Manual,C,BORDERLINE: The scissors are represented by their blades; sharpness is made explicit.
+yongliu_r_L3_caifeng,yongliu_en,,yongliu_en_L3_caifeng,Added,,,Manual,C,BORDERLINE: A tailor is introduced as the explicit agent of cutting.
+guohuaqinggong_r_L1_changan,guohuaqinggong_en,guohuaqinggong_zh_L1_changan,,Omitted,,,Manual,C,The geographical name is absent from the aligned English line.
+guohuaqinggong_r_L1_jinxiu,guohuaqinggong_en,guohuaqinggong_zh_L1_jinxiu,guohuaqinggong_en_L1_jinxiu,Retained,,,Manual,C,
+guohuaqinggong_r_L2_shan,guohuaqinggong_en,guohuaqinggong_zh_L2_shan,guohuaqinggong_en_L2_shan,Retained,,,Manual,C,
+guohuaqinggong_r_L2_men,guohuaqinggong_en,guohuaqinggong_zh_L2_men,guohuaqinggong_en_L2_men,Specified,,,Manual,C,The doors are explicitly identified as palace doors.
+guohuaqinggong_r_L3_qizhe,guohuaqinggong_en,guohuaqinggong_zh_L3_qizhe,guohuaqinggong_en_L3_qizhe,Substituted,,,Manual,C,BORDERLINE: The mounted rider is represented by the horse alone.
+guohuaqinggong_r_L3_chen,guohuaqinggong_en,guohuaqinggong_zh_L3_chen,guohuaqinggong_en_L3_chen,Retained,,,Manual,C,
+guohuaqinggong_r_L3_feizi,guohuaqinggong_en,guohuaqinggong_zh_L3_feizi,guohuaqinggong_en_L3_feizi,Generalized,,,Manual,C,The specific imperial status is not explicitly retained.
+guohuaqinggong_r_L4_lizhi,guohuaqinggong_en,guohuaqinggong_zh_L4_lizhi,guohuaqinggong_en_L4_lizhi,Generalized,,,Manual,C,The specific fruit is replaced by a generic term.
+guohuaqinggong_r_L1_shan,guohuaqinggong_en,,guohuaqinggong_en_L1_shan,Added,,,Manual,C,The mountain image is introduced in L1.
+guohuaqinggong_r_L4_ma,guohuaqinggong_en,,guohuaqinggong_en_L4_ma,Added,,,Manual,C,The horses and their deaths are introduced in L4.
+qiuxi_r_L1_zhu_candle,qiuxi_en,qiuxi_zh_L1_zhu_candle,qiuxi_en_L1_zhu_candle,Substituted,,,Manual,C,BORDERLINE: The candle is represented through its emitted light.
+qiuxi_r_L1_qiuguang,qiuxi_en,qiuxi_zh_L1_qiuguang,,Omitted,,,Manual,C,The seasonal light image is not independently retained.
+qiuxi_r_L1_huaping,qiuxi_en,qiuxi_zh_L1_huaping,qiuxi_en_L1_huaping,Generalized,,,Manual,C,The painted screen is rendered without its decorative attribute.
+qiuxi_r_L2_shan_fan,qiuxi_en,qiuxi_zh_L2_shan_fan,qiuxi_en_L2_shan_fan,Retained,true,false,Manual,C,The fan is retained but its conventional association with abandonment is not explicitly conveyed.
+qiuxi_r_L2_ying,qiuxi_en,qiuxi_zh_L2_ying,qiuxi_en_L2_ying,Retained,,,Manual,C,
+qiuxi_r_L3_jie_step,qiuxi_en,qiuxi_zh_L3_jie_step,qiuxi_en_L3_jie_step,Generalized,,,Manual,C,The imperial architectural context is not explicitly retained.
+qiuxi_r_L3_yese,qiuxi_en,qiuxi_zh_L3_yese,,Omitted,,,Manual,C,The night scenery is not independently expressed.
+qiuxi_r_L3_shui,qiuxi_en,qiuxi_zh_L3_shui,,Omitted,,,Manual,C,The water simile is omitted although the sensation of coldness is retained.
+qiuxi_r_L4_qianniuzhinvxing,qiuxi_en,qiuxi_zh_L4_qianniuzhinvxing,qiuxi_en_L4_qianniuzhinvxing,Generalized,false,true,Manual,C,BORDERLINE: The mythological names are omitted but the separation of the two stars is explicitly conveyed.
+qiuxi_r_L3_yue,qiuxi_en,,qiuxi_en_L3_yue,Added,,,Manual,C,The moon is introduced in the aligned English line.
+qiuxi_r_L4_yinhe,qiuxi_en,,qiuxi_en_L4_yinhe,Added,,,Manual,C,BORDERLINE: The celestial river implicit in the mythological allusion is made explicit.
+zaofabaidicheng_r_L1_baidi,zaofabaidicheng_en,zaofabaidicheng_zh_L1_baidi,zaofabaidicheng_en_L1_baidi,Retained,,,Manual,C,
+zaofabaidicheng_r_L1_yun,zaofabaidicheng_en,zaofabaidicheng_zh_L1_yun,zaofabaidicheng_en_L1_yun,Retained,,,Manual,C,The cloud image is retained but its colour is rendered through luminosity.
+zaofabaidicheng_r_L2_jiangling,zaofabaidicheng_en,zaofabaidicheng_zh_L2_jiangling,zaofabaidicheng_en_L2_jiangling,Retained,,,Manual,C,
+zaofabaidicheng_r_L3_an,zaofabaidicheng_en,zaofabaidicheng_zh_L3_an,zaofabaidicheng_en_L3_an,Retained,,,Manual,C,
+zaofabaidicheng_r_L3_yuansheng,zaofabaidicheng_en,zaofabaidicheng_zh_L3_yuansheng,zaofabaidicheng_en_L3_yuansheng,Retained,,,Manual,C,BORDERLINE: The auditory image is retained although the animal designation changes.
+zaofabaidicheng_r_L4_zhou,zaofabaidicheng_en,zaofabaidicheng_zh_L4_zhou,zaofabaidicheng_en_L4_zhou,Retained,,,Manual,C,BORDERLINE: The boat image is implicitly conveyed through a verb of movement rather than an explicit noun.
+zaofabaidicheng_r_L4_shan,zaofabaidicheng_en,zaofabaidicheng_zh_L4_shan,zaofabaidicheng_en_L4_shan,Retained,,,Manual,C,
