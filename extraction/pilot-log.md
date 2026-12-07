@@ -194,6 +194,7 @@ List any tone you needed that is not in the provisional list (`codebook.md` sect
 - Longing for a beloved person (相思): xiangsi_zh_L4 and xiangsi_en_L4 (此物最相思; "a symbol of our love"). Nostalgic covers home and the past, not a person. Cells left empty (annotator B, main annotation).
 - Lingering farewell (惜别): huanghelousong_zh_L3 (孤帆远影, 碧空) and huanghelousong_zh_L4 (长江, 天际). Commentaries call the farewell lingering but not sad, so Lonely and Grieving are too strong. Cells left empty (annotator B, main annotation).
 - Wistful regret for passing spring (惜春): chunxiao_zh_L4 and chunxiao_en_L4 (花, "blossoms"). Grieving used as the nearest value, with a note that the feeling is milder (annotator B, main annotation).
+- Ironic / satirical: guohuaqinggong_zh_L3 (妃子笑). The consort smiles, but the poem satirises her and the emperor; Joyful would misread the line. Cell left empty (B, adjudication of group 3).
 
 ## Annotator B, main annotation (groups 1 and 2)
 
@@ -211,6 +212,7 @@ Poems: 登高, 春望, 月夜忆舍弟, 相思 (group 1, with A); 山居秋暝, 
 | chunxiao_zh_L3, jiangxue_zh_L4, huanghelousong_zh_L3 | 风雨声, 寒江雪, 孤帆远影 | Modifier or coordinate structure? 风雨声 is the sound of wind and rain (modifier); 寒江雪 and 孤帆远影 read both ways | One image each (section 1: when unsure, do not split); BORDERLINE on 寒江雪 and 孤帆远影 |
 | xiangsi_zh_L1-L4, chunxiao_zh_L4 | 红豆, 南国, 枝, 花 | No 思, 忆, 梦 or 欲 in the line, but the things are not in front of the speaker (the south he is not in; flowers he has not seen fall) | `PRESENCE: Imagined` |
 | huanghelousong_zh_L3 | emotional turn | No feeling word in the poem, but the feeling changes from a bright send-off to lingering farewell | Turn marked (change of quality) |
+| Group 3 adjudication (yongliu_zh_L4, yeyujibei_zh_L2, guohuaqinggong_zh_L2) | label_zh of compounds | Codebook section 2 gives the head word as label (风, 雨, 门), but `symbolism` is recorded on the label, so 春风 and 秋风 would share one value | Proposed rule: a compound with a fixed, recognised association that the head word lacks keeps the whole word as label (春风, 夜雨, 千门); modifiers of number, season, colour, size, material or place do not. To apply to B's 孤舟, 孤帆, 空山 and to confirm at the meeting |
 
 ### BORDERLINE items (main annotation, B)
 
