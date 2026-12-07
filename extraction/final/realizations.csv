@@ -4,7 +4,7 @@ denggao_en_L1_feng_wind,denggao_en,denggao_en_L1,feng_wind,sharp gale,en,Tactile
 denggao_zh_L1_tian,denggao_zh,denggao_zh_L1,tian,天高,zh,Visual,,Lofty,HumanVerified,A+B+C,alt Desolate
 denggao_en_L1_tian,denggao_en,denggao_en_L1,tian,wide sky,en,Visual,,Lofty,HumanVerified,A+B+C,
 denggao_zh_L1_yuan,denggao_zh,denggao_zh_L1,yuan,猿啸,zh,Auditory,,Grieving,HumanVerified,A+B+C,"open decision 2: sound in the verb 啸, kept in surface form; 哀 is a feeling, not an image"
-denggao_en_L1_yuan,denggao_en,denggao_en_L1,yuan,apes whimpering,en,Auditory,,Grieving,HumanVerified,A+B+C,
+denggao_en_L1_yuan,denggao_en,denggao_en_L1,yuan,apes are whimpering,en,Auditory,,Grieving,HumanVerified,A+B+C,
 denggao_zh_L2_zhu_islet,denggao_zh,denggao_zh_L2,zhu_islet,渚,zh,Visual,,Desolate,HumanVerified,A+B+C,alt Serene
 denggao_en_L2_zhu_islet,denggao_en,denggao_en_L2,zhu_islet,clear lake,en,Visual,,,HumanVerified,A+B+C,
 denggao_zh_L2_sha,denggao_zh,denggao_zh_L2,sha,沙,zh,Visual,,Desolate,HumanVerified,A+B+C,
@@ -150,9 +150,9 @@ jiangxue_zh_L4_jiang,jiangxue_zh,jiangxue_zh_L4,jiang,寒江,zh,Visual,,Desolate
 jiangxue_en_L4_jiang,jiangxue_en,jiangxue_en_L4,jiang,cold river,en,Visual,,Desolate,HumanVerified,A+B+C,Coldness also suggests tactile perception.
 jiangxue_zh_L4_xue,jiangxue_zh,jiangxue_zh_L4,xue,雪,zh,Visual,,Desolate,HumanVerified,A+B+C,
 jiangxue_en_L4_xue,jiangxue_en,jiangxue_en_L4,xue,snow,en,Visual,,Desolate,HumanVerified,A+B+C,
-huanghelousong_zh_L1_guren,huanghelousong_zh,huanghelousong_zh_L1,guren,故人,zh,Visual,,Grieving,HumanVerified,A+B+C,BORDERLINE: The friend may function primarily as a narrative participant.
+huanghelousong_zh_L1_guren,huanghelousong_zh,huanghelousong_zh_L1,guren,故人,zh,Visual,,,HumanVerified,A+B+C,BORDERLINE: The friend may function primarily as a narrative participant.
 huanghelousong_en_L1_guren,huanghelousong_en,huanghelousong_en_L1,guren,old friend,en,Visual,,Lonely,HumanVerified,A+B+C,BORDERLINE: The friend is a narrative participant.
-huanghelousong_zh_L1_huanghelou,huanghelousong_zh,huanghelousong_zh_L1,huanghelou,黄鹤楼,zh,Visual,,Grieving,HumanVerified,A+B+C,BORDERLINE: place name tied to a legend
+huanghelousong_zh_L1_huanghelou,huanghelousong_zh,huanghelousong_zh_L1,huanghelou,黄鹤楼,zh,Visual,,,HumanVerified,A+B+C,BORDERLINE: place name tied to a legend
 huanghelousong_en_L1_huanghelou,huanghelousong_en,huanghelousong_en_L1,huanghelou,Yellow Crane Terrace,en,Visual,,Grieving,HumanVerified,A+B+C,
 huanghelousong_zh_L2_yanhua,huanghelousong_zh,huanghelousong_zh_L2,yanhua,烟花,zh,Visual,,Joyful,HumanVerified,A+B+C,BORDERLINE: Mist and blossoms are treated as a composite spring image.
 huanghelousong_en_L2_yanhua,huanghelousong_en,huanghelousong_en_L2,yanhua,misty month of flowers,en,Visual,,Joyful,HumanVerified,A+B+C,BORDERLINE: The composite spring image is expanded into a descriptive phrase.
@@ -192,7 +192,7 @@ yeyujibei_en_L4_yeyu,yeyujibei_en,yeyujibei_en_L4,yeyu,the rain,en,Auditory,,Nos
 yeyujibei_en_L4_sheng,yeyujibei_en,yeyujibei_en_L4,sheng,your voice,en,Auditory,,Nostalgic,HumanVerified,A+B+C,PRESENCE: Imagined; ADDED; BORDERLINE: The source expresses speaking while the translation introduces an explicit auditory image.
 yongliu_zh_L1_biyu,yongliu_zh,yongliu_zh_L1,biyu,碧玉,zh,Visual,,Joyful,HumanVerified,A+B+C,BORDERLINE: Jade functions as a metaphorical image.
 yongliu_en_L1_biyu,yongliu_en,yongliu_en_L1,biyu,green of jades,en,Visual,,Joyful,HumanVerified,A+B+C,BORDERLINE: Jade functions as a metaphorical image.
-yongliu_zh_L1_shu_tree,yongliu_zh,yongliu_zh_L1,shu_tree,一树,zh,Visual,,Joyful,HumanVerified,A+B+C,SYMBOL: parting; The conventional association is not activated in this context.
+yongliu_zh_L1_shu_tree,yongliu_zh,yongliu_zh_L1,shu_tree,一树,zh,Visual,,Joyful,HumanVerified,A+B+C,
 yongliu_en_L1_shu_tree,yongliu_en,yongliu_en_L1,shu_tree,willow,en,Visual,,Joyful,HumanVerified,A+B+C,
 yongliu_zh_L2_sitao,yongliu_zh,yongliu_zh_L2,sitao,绿丝绦,zh,Visual,,Joyful,HumanVerified,A+B+C,BORDERLINE: Silk ribbons metaphorically represent willow branches.
 yongliu_en_L2_sitao,yongliu_en,yongliu_en_L2,sitao,silken braids,en,Visual,,Joyful,HumanVerified,A+B+C,BORDERLINE: Silk ribbons are rendered as silken braids.

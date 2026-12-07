@@ -1,7 +1,8 @@
-OK 540, DIFF 8, SKIPPED 12
+OK 536, DIFF 12, SKIPPED 12
 
 | status | source | where | field | expected | actual |
 |---|---|---|---|---|---|
+| DIFF | G1-final | denggao L1 猿（猿啸） | en surface | True | False |
 | DIFF | G1-final | xiangsi L1 南国（BL） | presence_en | Perceived | Imagined |
 | DIFF | G1-final | xiangsi L1 红豆 | presence_en | Perceived | Imagined |
 | DIFF | G1-final | xiangsi L2 枝 | presence_en | Perceived | Imagined |
@@ -9,7 +10,10 @@ OK 540, DIFF 8, SKIPPED 12
 | DIFF | G1-final | xiangsi L4 红豆（此物，BL） | presence_en | Perceived | Imagined |
 | DIFF | G1-final | yueyeyishedi L4 故乡（BL） | presence_en | Perceived | Remembered |
 | DIFF | G1-final | yueyeyishedi L5 弟（BL） | presence_en | Perceived | Remembered |
+| DIFF | G2 | huanghelousong L1 故人 | tone_zh | Grieving |  |
+| DIFF | G2 | huanghelousong L1 黄鹤楼 | tone_zh | Grieving |  |
 | DIFF | G2 | jiangxue L4 寒江雪 / 雪 | borderline_zh | True | False |
+| DIFF | G2-line | jiangxue L4 connection_mode | connection_mode | Connected | Juxtaposed |
 | SKIPPED | G1 | xiangsi L1 L2 枝 |  |  | no matching final entry |
 | SKIPPED | G3 | chan L4 树 target_en |  |  | text/ID decision, checked by hand |
 | SKIPPED | G3 | qiuxi L1 秋光 |  |  | field modality_en, presence_en |
@@ -149,7 +153,6 @@ OK 540, DIFF 8, SKIPPED 12
 | OK | G1-final | denggao L1 天（天高） | tone_en | Lofty | Lofty |
 | OK | G1-final | denggao L1 天（天高） | presence_en | Perceived | Perceived |
 | OK | G1-final | denggao L1 猿（猿啸） | outcome | Retained | Retained |
-| OK | G1-final | denggao L1 猿（猿啸） | en surface | True | True |
 | OK | G1-final | denggao L1 猿（猿啸） | modality_zh | Auditory | Auditory |
 | OK | G1-final | denggao L1 猿（猿啸） | tone_zh | Grieving | Grieving |
 | OK | G1-final | denggao L1 猿（猿啸） | presence_zh | Perceived | Perceived |
@@ -357,9 +360,7 @@ OK 540, DIFF 8, SKIPPED 12
 | OK | G2 | chunxiao L1 眠 / 春眠 | outcome | Substituted | Substituted |
 | OK | G2 | chunxiao L4 花 | tone_zh | Grieving | Grieving |
 | OK | G2 | chunxiao L4 花 | tone_en | Puzzled | Puzzled |
-| OK | G2 | huanghelousong L1 故人 | tone_zh | Grieving | Grieving |
 | OK | G2 | huanghelousong L1 故人 | tone_en | Lonely | Lonely |
-| OK | G2 | huanghelousong L1 黄鹤楼 | tone_zh | Grieving | Grieving |
 | OK | G2 | huanghelousong L1 黄鹤楼 | borderline_zh | True | True |
 | OK | G2 | huanghelousong L1 黄鹤楼 | tone_en | Grieving | Grieving |
 | OK | G2 | huanghelousong L2 扬州 | tone_zh | Joyful | Joyful |
@@ -429,7 +430,6 @@ OK 540, DIFF 8, SKIPPED 12
 | OK | G2-line | huanghelousong L3 has_emotional_turn | has_emotional_turn | True | True |
 | OK | G2-line | huanghelousong L3 line_renderings | merged row | true/becomes one with/false | true/becomes one with/false |
 | OK | G2-line | jiangxue L3 juxtaposition_broken | juxtaposition_broken | false | false |
-| OK | G2-line | jiangxue L4 connection_mode | connection_mode | Connected | Connected |
 | OK | G2-line | niaomingjian L4 connection_mode | connection_mode | Connected | Connected |
 | OK | G2-line | shanjuqiuming L5 connection_mode | connection_mode | Juxtaposed | Juxtaposed |
 | OK | G2-line | shanjuqiuming L6 connection_mode | connection_mode | Juxtaposed | Juxtaposed |

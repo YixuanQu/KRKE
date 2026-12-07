@@ -74,7 +74,7 @@ jiangxue_r_L1_shan,jiangxue_en,jiangxue_zh_L1_shan,jiangxue_en_L1_shan,Retained,
 jiangxue_r_L1_niao,jiangxue_en,jiangxue_zh_L1_niao,jiangxue_en_L1_niao,Retained,,,HumanVerified,A+B+C,The absence of birds is retained.
 jiangxue_r_L2_jing,jiangxue_en,jiangxue_zh_L2_jing,jiangxue_en_L2_jing,Retained,,,HumanVerified,A+B+C,The numerical modifier changes from ten thousand to a thousand.
 jiangxue_r_L2_renzong,jiangxue_en,jiangxue_zh_L2_renzong,jiangxue_en_L2_renzong,Specified,,,HumanVerified,A+B+C,Specified (adjudicated): a footprint is one kind of human trace.
-jiangxue_r_L3_zhou,jiangxue_en,jiangxue_zh_L3_zhou,jiangxue_en_L3_zhou,Generalized,,,HumanVerified,A+B+C,Generalized: this is the value in the record's decision table; the record's own summary says Retained. To be confirmed.
+jiangxue_r_L3_zhou,jiangxue_en,jiangxue_zh_L3_zhou,jiangxue_en_L3_zhou,Generalized,,,HumanVerified,A+B+C,"Generalized (adjudicated, confirmed in the review of the final version): little replaces 孤 and the head word is boat."
 jiangxue_r_L3_weng,jiangxue_en,jiangxue_zh_L3_weng,jiangxue_en_L4_weng,Retained,true,false,HumanVerified,A+B+C,BORDERLINE: The figure shifts to L4; bamboo cloak is expressed separately in L3; the hat is omitted.
 jiangxue_r_L4_jiang,jiangxue_en,jiangxue_zh_L4_jiang,jiangxue_en_L4_jiang,Retained,,,HumanVerified,A+B+C,
 jiangxue_r_L4_xue,jiangxue_en,jiangxue_zh_L4_xue,jiangxue_en_L4_xue,Retained,,,HumanVerified,A+B+C,

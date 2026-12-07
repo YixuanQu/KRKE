@@ -36,7 +36,7 @@ python3 extraction/review_final.py
 
 - `check_data.py`：787 行，0 错误。
 - `review_final.py`：无结构问题（见第 5 节的待办）。
-- `verify_final.py`：对照记录的 560 个检查点，**540 个通过，8 个有差异，12 个无法自动解析**。
+- `verify_final.py`：对照记录的 560 个检查点，**536 个通过，12 个有差异，12 个无法自动解析**。有差异的 12 个中，8 个见下表，另外 4 个是复核后有意改动的（见第 3.1 节）。
 
 ### 8 个差异
 
@@ -55,9 +55,16 @@ python3 extraction/review_final.py
 - **`qiuxi` 秋光、夜色**（2 条）：英文一侧按记录处理（秋光无英文对应；夜色对应 the moon，不再另算 Added）。
 - **`xiangsi` L1–L2 枝**：只是位置写法特殊，数值与记录一致。
 
-### 记录里的一处自相矛盾
+### 3.1 对最终版本复核后的改动
 
-**江雪 L3 孤舟**：第 2 组决定表的 outcome 是 `Generalized`，而同一份记录里的理由摘要写 `Retained`。我取了表里的值（Generalized），并在 rendering 的 note 里写明"待确认"。
+| 位置 | 改动 | 与记录的关系 |
+|---|---|---|
+| 登高 L1 猿 英文 surface | 写回原句 `apes are whimpering` | 记录最终表写 `apes whimpering`，但 surface 必须是原句里连续的文字 |
+| 江雪 L3 孤舟 outcome | 确认为 Generalized | 记录的决定表与理由摘要曾互相矛盾，现已定 |
+| 江雪 L4 connection_mode | 改为 Juxtaposed，补一行 line_renderings（juxtaposition_broken=false） | 记录写 Connected。钓 的主语在 L3，不在本句，按守则第 8 节是并置 |
+| 黄鹤楼 L1 黄鹤楼、故人 的汉语 tone | 留空 | 记录的"一方空采另一方"规则本来会填 Grieving。L3、L4 仍保留 Grieving；L1 英文一栏未动（故人 Lonely，黄鹤楼 Grieving） |
+| 咏柳 L1 树 备注 | 清掉 `SYMBOL: parting` | 意象已定 NoSymbolism |
+| 过华清宫 L3、江雪 L3 的 line_renderings 备注 | 改成与取值一致的理由 | 原备注与取值矛盾 |
 
 ## 4. 记录没规定，我自行处理的地方
 
@@ -65,7 +72,7 @@ python3 extraction/review_final.py
 - 山居秋暝 L6 莲、竹里馆 L1 幽篁 的 `symbolism_lost`：记录只写"需补"，我填了 `false`（意象保留）。
 - 过华清宫 L2 山顶 的 presence 保持 Perceived（记录只列了 门、红尘、妃子、骑、荔枝）。
 - 新增意象的 `label_en`（鸣 call、风雨声 sound of wind and rain、翁 old man、千门 palace gates 等）是我拟的。
-- 第 2 组"一方空采另一方"的机械规则使 黄鹤楼 L1、L3、L4 的汉语 tone 成为 Grieving，春芳 的 modality、tone 取 B 的值。
+- 第 2 组"一方空采另一方"的机械规则使 黄鹤楼 L1、L3、L4 的汉语 tone 成为 Grieving，春芳 的 modality、tone 取 B 的值（黄鹤楼 L1 的汉语 tone 已按复核改为留空）。
 
 ## 5. 仍待办
 
