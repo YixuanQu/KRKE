@@ -1,0 +1,29 @@
+line_rendering_id,translation_id,source_line_id,target_line_id,juxtaposition_broken,added_connective,turn_lost,parallelism_lost,annotation_method,annotator,note
+denggao_lr_L1,denggao_en,denggao_zh_L1,denggao_en_L1,true,in; from,,,HumanVerified,A+B+C,the English places the apes in the gale coming from the sky
+denggao_lr_L2,denggao_en,denggao_zh_L2,denggao_en_L2,true,over,,,HumanVerified,A+B+C,birds fly over the lake and sand
+denggao_lr_L5,denggao_en,denggao_zh_L5,denggao_en_L5,,,false,,HumanVerified,A+B+C,Sad now with autumn keeps the first stated grief
+denggao_lr_L6,denggao_en,denggao_zh_L6,denggao_en_L6,true,with,,,HumanVerified,A+B+C,BORDERLINE: depends on counting 多病 as an image
+chunwang_lr_L1,chunwang_en,chunwang_zh_L1,chunwang_en_L1,true,though,,,HumanVerified,A+B+C,the English makes the two clauses a concession. BORDERLINE: though (a conjunction) states a concessive relation; not one of the kinds listed in section 8. Also depends on counting 国 as an image
+chunwang_lr_L2,chunwang_en,chunwang_zh_L2,chunwang_en_L2,false,,,,HumanVerified,A+B+C,城 is omitted; grasses and trees are joined only by and
+chunwang_lr_L3,chunwang_en,chunwang_zh_L3,chunwang_en_L3,,,false,,HumanVerified,A+B+C,"感时 is not rendered: the line only says petals fell like tears; grief is first stated in L4, and as the birds' grief"
+yueyeyishedi_lr_L4,yueyeyishedi_en,yueyeyishedi_zh_L4,yueyeyishedi_en_L4,,,false,,HumanVerified,A+B+C,How much brighter the moonlight is at home keeps the longing
+xiangsi_lr_L4,xiangsi_en,xiangsi_zh_L4,xiangsi_en_L4,,,false,,HumanVerified,A+B+C,"the feeling is stated (our love), but 相思 (longing) becomes love"
+shanjuqiuming_lr_L5,shanjuqiuming_en,shanjuqiuming_zh_L5,shanjuqiuming_en_L5,true,whisper of,,,HumanVerified,A+B+C,the bamboos whisper about the girls: a relation is stated
+shanjuqiuming_lr_L6,shanjuqiuming_en,shanjuqiuming_zh_L6,shanjuqiuming_en_L6,true,before,,,HumanVerified,A+B+C,the lotus-leaves yield before the boat: a relation is stated
+shanjuqiuming_lr_L7,shanjuqiuming_en,shanjuqiuming_zh_L7,shanjuqiuming_en_L7,,,false,,HumanVerified,A+B+C,The translation retains the acceptance of seasonal change and the willingness to remain in the mountains.
+niaomingjian_lr_L1,niaomingjian_en,niaomingjian_zh_L1,niaomingjian_en_L1,true,as,,,HumanVerified,A+B+C,The temporal conjunction as explicitly connects the human state with the falling flowers.
+zhulikuan_lr_L2,zhulikuan_en,zhulikuan_zh_L2,zhulikuan_en_L2,false,,,,HumanVerified,A+B+C,"only 'and' joins the lute and the whistling, which states no relation"
+zhulikuan_lr_L3,zhulikuan_en,zhulikuan_zh_L3,zhulikuan_en_L3,false,,,,HumanVerified,A+B+C,BORDERLINE: The forest image is omitted so the original juxtaposition cannot be assessed as retained or explicitly connected.
+chunxiao_lr_L4,chunxiao_en,chunxiao_zh_L4,chunxiao_en_L4,,,false,,HumanVerified,A+B+C,The emotional shift from springtime pleasure to concern about damaged blossoms is retained.
+jiangxue_lr_L1,jiangxue_en,jiangxue_zh_L1,jiangxue_en_L1,false,,,,HumanVerified,A+B+C,The conjunction and only coordinates the images without stating their relation.
+jiangxue_lr_L2,jiangxue_en,jiangxue_zh_L2,jiangxue_en_L2,true,without,,,HumanVerified,A+B+C,The preposition without explicitly relates the paths to the absence of footprints.
+jiangxue_lr_L3,jiangxue_en,jiangxue_zh_L3,jiangxue_en_L3,false,,,,HumanVerified,A+B+C,BORDERLINE: The human figure shifts to L4 so the original juxtaposition cannot be assessed within the aligned line.
+huanghelousong_lr_L2,huanghelousong_en,huanghelousong_zh_L2,huanghelousong_en_L2,true,in,,,HumanVerified,A+B+C,in the misty month of flowers: the time setting is joined to the journey
+huanghelousong_lr_L3,huanghelousong_en,huanghelousong_zh_L3,huanghelousong_en_L3,true,becomes one with,false,,HumanVerified,A+B+C,The translation explicitly connects the sail and the sky through a verbal expression of merging.
+chan_lr_L6,chan_en,chan_zh_L6,chan_en_L6,true,fill with,,,HumanVerified,A+B+C,'fill with' relates the garden to the weeds
+chan_lr_L7,chan_en,chan_zh_L7,chan_en_L7,,,false,,HumanVerified,A+B+C,'I bless you for your true advice' keeps the shift to shared purity
+yeyujibei_lr_L3,yeyujibei_en,yeyujibei_zh_L3,yeyujibei_en_L3,,,false,,HumanVerified,A+B+C,The anticipation of a future reunion is retained although the contrast between present perception and imagined reunion is weakened by the earlier introduction of dreaming in L2.
+guohuaqinggong_lr_L2,guohuaqinggong_en,guohuaqinggong_zh_L2,guohuaqinggong_en_L2,true,on,,,HumanVerified,A+B+C,'on hilltops' locates the doors
+guohuaqinggong_lr_L3,guohuaqinggong_en,guohuaqinggong_zh_L3,guohuaqinggong_en_L3,true,raised; won,,,HumanVerified,A+B+C,The juxtaposed images are connected through a relative clause and an explicit causal relationship.
+guohuaqinggong_lr_L4,guohuaqinggong_en,guohuaqinggong_zh_L4,guohuaqinggong_en_L4,,,false,,HumanVerified,A+B+C,BORDERLINE: The ironic revelation is transformed into explicit criticism through the deaths of the horses.
+qiuxi_lr_L4,qiuxi_en,qiuxi_zh_L4,qiuxi_en_L4,true,parted by,,,HumanVerified,A+B+C,'parted by the River of Heaven' relates the two stars
